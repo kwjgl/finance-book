@@ -51,13 +51,13 @@ def mini_dial(s, cx, cy, r, pos):
 # 1. 보고서 한 호의 쪽 배치(가상의 예)
 def issue_map():
     s = mf.Svg(W, 576, "보고서 한 호의 쪽 배치",
-               "보고서 한 호의 여덟 쪽을 작게 줄여 두 줄로 놓았습니다. 1쪽 첫 장(경제 날씨 다섯 줄과 계기판), 2쪽부터 6쪽까지 금리, 물가, "
+               "보고서 한 호의 여덟 쪽을 작게 줄여 두 줄로 놓았습니다. 1쪽 첫 장(경제 날씨 다섯 줄, 계기판, 맨 아래 흐름 읽기 세 줄 칸), 2쪽부터 6쪽까지 금리, 물가, "
                "환율, 경기와 일자리, 집 꼭지, 7쪽 점선 테두리의 우리 집 점검, 8쪽 판정표입니다. 쪽 아래에는 쪽 이름과 보는 숫자가 있고, "
                "맨 아래 띠는 토요일 아침 30분을 첫 장 5분, 여섯 꼭지 18분, 판정표 2분, 의심 문장 표시 5분으로 나눕니다.")
     pw, ph, gx = 128, 168, 28
     x0 = (W - (4 * pw + 3 * gx)) / 2
     rows_y = [16, 262]
-    pages = [("1쪽 첫 장", "날씨 다섯 줄, 계기판", "front"),
+    pages = [("1쪽 첫 장", "날씨, 계기판, 흐름 칸", "front"),
              ("2쪽 금리", "기준금리, 국고채 3년", "금리"),
              ("3쪽 물가", "소비자물가, 근원물가", "물가"),
              ("4쪽 환율", "원/달러 매매기준율", "환율"),
@@ -74,17 +74,22 @@ def issue_map():
             s.rect(x, y, pw, 22, fill=K15, stroke=K100, sw=1.2, rx=3)
             s.text(x + pw / 2, y + 15, "첫 장", 11, "bold", "middle")
             for j, k in enumerate(["up", "flat", "down", "flat", "up"]):
-                yy = y + 36 + j * 13
-                sign(s, ix + 4, yy, k)
-                s.rect(ix + 14, yy - 2, iw - 18 - (j % 3) * 12, 4, fill=K40, stroke=None)
+                yy = y + 32 + j * 10
+                sign(s, ix + 4, yy, k, 3.5)
+                s.rect(ix + 14, yy - 1.5, iw - 18 - (j % 3) * 12, 3, fill=K40, stroke=None)
             for j, pos in enumerate([2, 2, 0, None, 1, 2]):
-                cx, cy = ix + 18 + (j % 3) * 36, y + 122 + (j // 3) * 30
+                cx, cy = ix + 18 + (j % 3) * 36, y + 100 + (j // 3) * 26
                 if pos is None:  # 경기순환시계 네 칸(11장 첫 장과 같은 자리)
                     for q in range(4):
                         s.rect(cx - 14 + (q % 2) * 14, cy - 14 + (q // 2) * 8, 14, 8, fill=WHITE, stroke=K100, sw=0.7)
                     s.circle(cx + 7, cy - 10, 2.2, fill=K100)
                 else:
-                    mini_dial(s, cx, cy, 13, pos)
+                    mini_dial(s, cx, cy, 12, pos)
+            # 흐름 읽기 세 줄 칸(11장): 계기판 아래, 한 달에 한 번 고쳐 씀
+            s.rect(ix - 4, y + 134, iw + 8, 28, fill=K5, stroke=K100, sw=0.8, rx=2)
+            s.text(ix + 1, y + 152, "흐름 세 줄", 11, "bold")
+            for j in range(3):
+                s.rect(ix + 64, y + 140 + j * 7.5, iw - 68 - (j == 1) * 10, 3, fill=K40, stroke=None)
         elif kind == "verdict":
             s.text(x + pw / 2, y + 18, "판정표", 11, "bold", "middle")
             cw, rh, gx0, gy0 = 22, 20, ix + 14, y + 30

@@ -2,6 +2,8 @@
 """11장 "AI와 함께 쓰는 우리 집 경제 주간 보고서" 개념도. 실행: python3 book/tools/make_charts.py 11
 make_figures.py 의 Svg 클래스를 쓴다(make_figures.py 는 고치지 않는다). 결과는 book/figures/ch11-*.svg.
 보고서 첫 장(front_page)과 판정표 4주(verdict_weeks)의 숫자와 화살표는 가상의 예이다.
+흐름 읽기 칸(flow_lines)과 속도 고르기 표(pace_table)의 내용은 현우와 수아의 가상의 예이며, 이 책의 정답 기준이 아니다.
+경기순환시계의 네 칸 이름(상승, 둔화, 하강, 회복)은 국가데이터처(옛 통계청)가 붙인 공식 이름이다.
 검증 예시(fact_check)의 원자료 숫자는 book/data/ 의 ECOS 일별 자료(환율, 국고채 3년)에서 확인한 실제 값이다.
 """
 import math
@@ -433,6 +435,102 @@ def rules_loop():
     s.save("ch11-rules-loop.svg")
 
 
+# 12. 흐름 읽기 칸(가상의 예): 경기의 자리, 돈의 흐름, 시장의 열기
+def flow_lines():
+    s = mf.Svg(W, 372, "흐름 읽기 칸",
+               "보고서 첫 장 아래에 두는 세 줄 칸의 가상의 예입니다. 경기의 자리(경기순환시계 칸과 동행지수 순환변동치 방향), "
+               "돈의 흐름(기준금리 방향과 장단기 금리차), 시장의 열기(투자자 예탁금, 거래대금, 소비자심리지수)를 한 줄씩 옮겨 적습니다. "
+               "줄마다 왼쪽에 이름과 배운 장, 가운데에 보는 숫자, 오른쪽에 옮겨 적은 예가 있습니다.")
+    s.rect(20, 10, 600, 352, fill=WHITE, stroke=K100, sw=1.6, rx=4)
+    s.text(40, 42, "흐름 읽기 세 줄", 15, "bold")
+    s.text(176, 42, "한 달에 한 번, 월말 발표 뒤에 고쳐 씁니다", 11.5, "normal", "start", K70)
+    s.text(600, 42, "가상의 예", 11.5, "bold", "end", K70)
+    s.line(40, 54, 600, 54, stroke=K100, sw=1.2)
+    s.text(52, 76, "줄", 11, "normal", "start", K70)
+    s.text(186, 76, "보는 숫자", 11, "normal", "start", K70)
+    s.text(386, 76, "옮겨 적은 예", 11, "normal", "start", K70)
+    rows = [("경기의 자리", "5장", ["경기순환시계 칸", "(국가데이터처 화면 그대로)", "동행지수 순환변동치 방향"],
+             [("clock", "시계 칸: 회복(화면 옮김)"), ("up", "순환변동치 지난달보다 늘어남")]),
+            ("돈의 흐름", "2장, 5장", ["기준금리 최근 결정의 방향", "장단기 금리차", "(국고채 10년 - 3년)"],
+             [("flat", "기준금리 지난 결정: 그대로"), ("flat", "금리차 0.4%p, 지난달과 비슷")]),
+            ("시장의 열기", "6장", ["투자자 예탁금, 거래대금", "소비자심리지수", "(1년 전과 비교)"],
+             [("up", "예탁금, 거래대금 1년 전의 2배 넘음"), ("up", "심리지수 112, 지난달보다 오름")])]
+    y = 86
+    rh = 76
+    for i, (name, ch, nums, ex) in enumerate(rows):
+        s.rect(40, y, 560, rh, fill=K5 if i % 2 == 0 else WHITE, stroke=K40, sw=0.8, rx=4)
+        s.text(52, y + 32, name, 13.5, "bold")
+        s.text(52, y + 52, ch, 11, "normal", "start", K70)
+        for j, t in enumerate(nums):
+            s.text(186, y + 24 + j * 18, t, 11.5, "normal", "start", K70 if t.startswith("(") else K100)
+        for j, (kind, t) in enumerate(ex):
+            yy = y + 28 + j * 26
+            if kind == "clock":
+                for q in range(4):
+                    s.rect(386 + (q % 2) * 9, yy - 9 + (q // 2) * 6, 9, 6, fill=WHITE, stroke=K100, sw=0.8)
+                s.circle(386 + 13.5, yy, 2.2, fill=K100)
+            else:
+                sign(s, 395, yy - 2, kind, 6)
+            s.text(412, yy + 3, t, 11.5, "normal")
+        y += rh + 8
+    s.text(40, 348, "자료: 국가데이터처, 한국은행 ECOS   |   최근 값은 바뀔 수 있음   |   판정이나 신호가 아닙니다", 10.5,
+           "normal", "start", K70)
+    s.save("ch11-flow-lines.svg")
+
+
+# 13. 속도 고르기 표(가상의 예): 미리 적어 둔 경우와 고른 속도
+def pace_table():
+    s = mf.Svg(W, 436, "속도 고르기 표",
+               "현우와 수아가 조용한 날 미리 적어 둔 속도 고르기 표의 가상의 예입니다. 왼쪽 칸은 흐름 세 줄이 어떤 모습일 때인지, "
+               "가운데 칸은 고른 속도(평소대로, 천천히, 멈추고 점검), 오른쪽 칸은 그때 할 일과 원칙 카드의 줄 번호입니다. "
+               "표에 없는 조합은 평소대로이고, 맨 아래에는 어느 속도에서도 하지 않을 일이 적혀 있습니다.")
+    s.text(24, 26, "현우와 수아의 속도 고르기 표", 14, "bold")
+    s.text(616, 26, "가상의 예, 정답 기준이 아닙니다", 11.5, "bold", "end", K70)
+    x0, x1, x2, x3 = 24, 268, 392, 616
+    s.line(x0, 40, x3, 40, stroke=K100, sw=1.4)
+    s.text(x0 + 8, 60, "흐름 세 줄이 이럴 때", 11.5, "bold", "start", K70)
+    s.text((x1 + x2) / 2, 60, "고른 속도", 11.5, "bold", "middle", K70)
+    s.text(x2 + 12, 60, "할 일(원칙 카드의 줄)", 11.5, "bold", "start", K70)
+    s.line(x0, 70, x3, 70, stroke=K40, sw=0.8)
+    rows = [(["세 줄 모두 지난달과 비슷"], "평소대로", ["월급날 적립 그대로(3)"]),
+            (["시장의 열기: 예탁금과 거래대금이", "1년 전의 두 배를 넘음"], "천천히",
+             ["새로 들어온 큰돈은 한 번에 넣지 않고", "6개월에 나눠 넣음(2, 3)"]),
+            (["경기의 자리: 시계 칸이 하강에", "석 달째, 실업률도 오름"], "멈추고 점검",
+             ["새 투자보다 비상금이 몇 달 치인지", "먼저 확인(1)"]),
+            (["돈의 흐름: 기준금리가 두 번", "잇달아 오름"], "멈추고 점검",
+             ["전세대출 이자 다시 계산, 투자 비율", "상한 확인(1, 2)"]),
+            (["위의 어느 것에도 맞지 않음"], "평소대로", ["다음 달 회의에서 다시 봄"])]
+    y = 70
+    rh = 58
+    for i, (cond, pace, todo) in enumerate(rows):
+        last = i == len(rows) - 1
+        top = y + 6
+        for j, t in enumerate(cond):
+            s.text(x0 + 8, top + rh / 2 - 6 * len(cond) + 10 + j * 18, t, 12, "normal", "start", K70 if last else K100)
+        bw, bh = 108, 30
+        bx, by = (x1 + x2) / 2 - bw / 2, y + rh / 2 - bh / 2
+        if pace == "평소대로":
+            s.rect(bx, by, bw, bh, fill=WHITE, stroke=K100, sw=1.0, rx=15)
+        elif pace == "천천히":
+            s.rect(bx, by, bw, bh, fill=K15, stroke=K100, sw=1.0, rx=15)
+        else:
+            s.rect(bx, by, bw, bh, fill=WHITE, stroke=K100, sw=2.4, rx=15)
+        s.text(bx + bw / 2, by + 19.5, pace, 12.5, "bold", "middle")
+        arrow_to(s, x1 - 14, y + rh / 2, bx - 4, y + rh / 2, sw=1.0, stroke=K70)
+        for j, t in enumerate(todo):
+            s.text(x2 + 12, top + rh / 2 - 6 * len(todo) + 10 + j * 18, t, 12, "normal")
+        y += rh
+        s.line(x0, y, x3, y, stroke=K40 if not last else K100, sw=0.8 if not last else 1.4,
+               dash="4 3" if i == len(rows) - 2 else None)
+    # 어느 속도에서도 하지 않을 일
+    yb = y + 18
+    s.rect(x0, yb, x3 - x0, 50, fill=K5, stroke=K100, sw=1.0, rx=6)
+    s.text(x0 + 14, yb + 21, "어느 속도에서도 하지 않을 일", 12, "bold")
+    s.text(x0 + 14, yb + 40, "월급날 적립 끊기, 투자 비율 상한 넘기기, 혼자 밤에 정하기, 남이 알려 준 것 사기", 11.5,
+           "normal", "start", K70)
+    s.save("ch11-pace-table.svg")
+
+
 def main():
     front_page()
     sections()
@@ -445,6 +543,8 @@ def main():
     verify_checklist()
     glossary_note()
     rules_loop()
+    flow_lines()
+    pace_table()
 
 
 if __name__ == "__main__":

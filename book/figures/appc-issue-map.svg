@@ -1,47 +1,52 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 576" width="640" height="576" role="img">
 <title>보고서 한 호의 쪽 배치</title>
-<desc>보고서 한 호의 여덟 쪽을 작게 줄여 두 줄로 놓았습니다. 1쪽 첫 장(경제 날씨 다섯 줄과 계기판), 2쪽부터 6쪽까지 금리, 물가, 환율, 경기와 일자리, 집 꼭지, 7쪽 점선 테두리의 우리 집 점검, 8쪽 판정표입니다. 쪽 아래에는 쪽 이름과 보는 숫자가 있고, 맨 아래 띠는 토요일 아침 30분을 첫 장 5분, 여섯 꼭지 18분, 판정표 2분, 의심 문장 표시 5분으로 나눕니다.</desc>
+<desc>보고서 한 호의 여덟 쪽을 작게 줄여 두 줄로 놓았습니다. 1쪽 첫 장(경제 날씨 다섯 줄, 계기판, 맨 아래 흐름 읽기 세 줄 칸), 2쪽부터 6쪽까지 금리, 물가, 환율, 경기와 일자리, 집 꼭지, 7쪽 점선 테두리의 우리 집 점검, 8쪽 판정표입니다. 쪽 아래에는 쪽 이름과 보는 숫자가 있고, 맨 아래 띠는 토요일 아침 30분을 첫 장 5분, 여섯 꼭지 18분, 판정표 2분, 의심 문장 표시 5분으로 나눕니다.</desc>
 <rect x="0" y="0" width="640" height="576" fill="#ffffff"/>
 <rect x="22.0" y="16" width="128" height="168" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
 <rect x="22.0" y="16" width="128" height="22" rx="3" fill="#d9d9d9" stroke="#000000" stroke-width="1.2"/>
 <text x="86.0" y="31" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#000000">첫 장</text>
-<polygon points="36.0,48 32.0,54.8 40.0,54.8" fill="#000000"/>
-<rect x="46.0" y="50" width="90" height="4" rx="0" fill="#999999"/>
-<rect x="32.0" y="63.5" width="8" height="3" rx="0" fill="#4d4d4d"/>
-<rect x="46.0" y="63" width="78" height="4" rx="0" fill="#999999"/>
-<polygon points="36.0,82 32.0,75.2 40.0,75.2" fill="#ffffff" stroke="#000000" stroke-width="1"/>
-<rect x="46.0" y="76" width="66" height="4" rx="0" fill="#999999"/>
-<rect x="32.0" y="89.5" width="8" height="3" rx="0" fill="#4d4d4d"/>
-<rect x="46.0" y="89" width="90" height="4" rx="0" fill="#999999"/>
-<polygon points="36.0,100 32.0,106.8 40.0,106.8" fill="#000000"/>
-<rect x="46.0" y="102" width="78" height="4" rx="0" fill="#999999"/>
-<path d="M 50.0 138 L 37.0 138.0 A 13 13 0 0 1 43.5 126.7 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
-<path d="M 50.0 138 L 43.5 126.7 A 13 13 0 0 1 56.5 126.7 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
-<path d="M 50.0 138 L 56.5 126.7 A 13 13 0 0 1 63.0 138.0 Z" fill="#d9d9d9" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
-<line x1="50.0" y1="138" x2="59.52627944162883" y2="132.5" stroke="#000000" stroke-width="1.4"/>
-<path d="M 86.0 138 L 73.0 138.0 A 13 13 0 0 1 79.5 126.7 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
-<path d="M 86.0 138 L 79.5 126.7 A 13 13 0 0 1 92.5 126.7 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
-<path d="M 86.0 138 L 92.5 126.7 A 13 13 0 0 1 99.0 138.0 Z" fill="#d9d9d9" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
-<line x1="86.0" y1="138" x2="95.52627944162883" y2="132.5" stroke="#000000" stroke-width="1.4"/>
-<path d="M 122.0 138 L 109.0 138.0 A 13 13 0 0 1 115.5 126.7 Z" fill="#d9d9d9" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
-<path d="M 122.0 138 L 115.5 126.7 A 13 13 0 0 1 128.5 126.7 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
-<path d="M 122.0 138 L 128.5 126.7 A 13 13 0 0 1 135.0 138.0 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
-<line x1="122.0" y1="138" x2="112.47372055837117" y2="132.5" stroke="#000000" stroke-width="1.4"/>
-<rect x="36.0" y="154" width="14" height="8" rx="0" fill="#ffffff" stroke="#000000" stroke-width="0.7"/>
-<rect x="50.0" y="154" width="14" height="8" rx="0" fill="#ffffff" stroke="#000000" stroke-width="0.7"/>
-<rect x="36.0" y="162" width="14" height="8" rx="0" fill="#ffffff" stroke="#000000" stroke-width="0.7"/>
-<rect x="50.0" y="162" width="14" height="8" rx="0" fill="#ffffff" stroke="#000000" stroke-width="0.7"/>
-<circle cx="57.0" cy="158" r="2.2" fill="#000000"/>
-<path d="M 86.0 168 L 73.0 168.0 A 13 13 0 0 1 79.5 156.7 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
-<path d="M 86.0 168 L 79.5 156.7 A 13 13 0 0 1 92.5 156.7 Z" fill="#d9d9d9" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
-<path d="M 86.0 168 L 92.5 156.7 A 13 13 0 0 1 99.0 168.0 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
-<line x1="86.0" y1="168" x2="86.0" y2="157.0" stroke="#000000" stroke-width="1.4"/>
-<path d="M 122.0 168 L 109.0 168.0 A 13 13 0 0 1 115.5 156.7 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
-<path d="M 122.0 168 L 115.5 156.7 A 13 13 0 0 1 128.5 156.7 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
-<path d="M 122.0 168 L 128.5 156.7 A 13 13 0 0 1 135.0 168.0 Z" fill="#d9d9d9" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
-<line x1="122.0" y1="168" x2="131.52627944162882" y2="162.5" stroke="#000000" stroke-width="1.4"/>
+<polygon points="36.0,44.5 32.5,50.45 39.5,50.45" fill="#000000"/>
+<rect x="46.0" y="46.5" width="90" height="3" rx="0" fill="#999999"/>
+<rect x="32.5" y="56.5" width="7.0" height="3" rx="0" fill="#4d4d4d"/>
+<rect x="46.0" y="56.5" width="78" height="3" rx="0" fill="#999999"/>
+<polygon points="36.0,71.5 32.5,65.55 39.5,65.55" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="46.0" y="66.5" width="66" height="3" rx="0" fill="#999999"/>
+<rect x="32.5" y="76.5" width="7.0" height="3" rx="0" fill="#4d4d4d"/>
+<rect x="46.0" y="76.5" width="90" height="3" rx="0" fill="#999999"/>
+<polygon points="36.0,84.5 32.5,90.45 39.5,90.45" fill="#000000"/>
+<rect x="46.0" y="86.5" width="78" height="3" rx="0" fill="#999999"/>
+<path d="M 50.0 116 L 38.0 116.0 A 12 12 0 0 1 44.0 105.6 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M 50.0 116 L 44.0 105.6 A 12 12 0 0 1 56.0 105.6 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M 50.0 116 L 56.0 105.6 A 12 12 0 0 1 62.0 116.0 Z" fill="#d9d9d9" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<line x1="50.0" y1="116" x2="58.66025403784439" y2="111.0" stroke="#000000" stroke-width="1.4"/>
+<path d="M 86.0 116 L 74.0 116.0 A 12 12 0 0 1 80.0 105.6 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M 86.0 116 L 80.0 105.6 A 12 12 0 0 1 92.0 105.6 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M 86.0 116 L 92.0 105.6 A 12 12 0 0 1 98.0 116.0 Z" fill="#d9d9d9" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<line x1="86.0" y1="116" x2="94.66025403784438" y2="111.0" stroke="#000000" stroke-width="1.4"/>
+<path d="M 122.0 116 L 110.0 116.0 A 12 12 0 0 1 116.0 105.6 Z" fill="#d9d9d9" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M 122.0 116 L 116.0 105.6 A 12 12 0 0 1 128.0 105.6 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M 122.0 116 L 128.0 105.6 A 12 12 0 0 1 134.0 116.0 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<line x1="122.0" y1="116" x2="113.33974596215562" y2="111.0" stroke="#000000" stroke-width="1.4"/>
+<rect x="36.0" y="128" width="14" height="8" rx="0" fill="#ffffff" stroke="#000000" stroke-width="0.7"/>
+<rect x="50.0" y="128" width="14" height="8" rx="0" fill="#ffffff" stroke="#000000" stroke-width="0.7"/>
+<rect x="36.0" y="136" width="14" height="8" rx="0" fill="#ffffff" stroke="#000000" stroke-width="0.7"/>
+<rect x="50.0" y="136" width="14" height="8" rx="0" fill="#ffffff" stroke="#000000" stroke-width="0.7"/>
+<circle cx="57.0" cy="132" r="2.2" fill="#000000"/>
+<path d="M 86.0 142 L 74.0 142.0 A 12 12 0 0 1 80.0 131.6 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M 86.0 142 L 80.0 131.6 A 12 12 0 0 1 92.0 131.6 Z" fill="#d9d9d9" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M 86.0 142 L 92.0 131.6 A 12 12 0 0 1 98.0 142.0 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<line x1="86.0" y1="142" x2="86.0" y2="132.0" stroke="#000000" stroke-width="1.4"/>
+<path d="M 122.0 142 L 110.0 142.0 A 12 12 0 0 1 116.0 131.6 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M 122.0 142 L 116.0 131.6 A 12 12 0 0 1 128.0 131.6 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M 122.0 142 L 128.0 131.6 A 12 12 0 0 1 134.0 142.0 Z" fill="#d9d9d9" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<line x1="122.0" y1="142" x2="130.6602540378444" y2="137.0" stroke="#000000" stroke-width="1.4"/>
+<rect x="28.0" y="150" width="116" height="28" rx="2" fill="#f2f2f2" stroke="#000000" stroke-width="0.8"/>
+<text x="33.0" y="168" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="bold" text-anchor="start" fill="#000000">흐름 세 줄</text>
+<rect x="96.0" y="156.0" width="40" height="3" rx="0" fill="#999999"/>
+<rect x="96.0" y="163.5" width="30" height="3" rx="0" fill="#999999"/>
+<rect x="96.0" y="171.0" width="40" height="3" rx="0" fill="#999999"/>
 <text x="86.0" y="204" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">1쪽 첫 장</text>
-<text x="86.0" y="221" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">날씨 다섯 줄, 계기판</text>
+<text x="86.0" y="221" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">날씨, 계기판, 흐름 칸</text>
 <rect x="178.0" y="16" width="128" height="168" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
 <text x="242.0" y="34" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#000000">금리</text>
 <rect x="189.0" y="44" width="32.0" height="14" rx="0" fill="#f2f2f2" stroke="#999999" stroke-width="0.6"/>
