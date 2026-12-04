@@ -1,0 +1,14 @@
+<script>
+// 캡션과 상호참조를 "[그림 1-1]" 형식으로 바꾼다(Quarto 기본은 "그림 1.1:").
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll("figcaption, caption").forEach(function (el) {
+    var n = el.firstChild;
+    while (n && n.nodeType !== 3) n = n.firstChild;   // 첫 글자 노드
+    if (!n) return;
+    n.nodeValue = n.nodeValue.replace(/^\s*(그림|표)[\s ]*(\d+)\.(\d+):\s*/, "[$1 $2-$3] ");
+  });
+  document.querySelectorAll("a.quarto-xref").forEach(function (a) {
+    a.textContent = a.textContent.replace(/(그림|표)[\s ]*(\d+)\.(\d+)/, "$1 $2-$3");
+  });
+});
+</script>

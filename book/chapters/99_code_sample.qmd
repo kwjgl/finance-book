@@ -1,0 +1,78 @@
+<!--
+이 파일이 하는 일: 코드 실행 견본 장(R). 기본 장 목록에는 들어 있지 않습니다.
+쓰는 법: README의 "코드를 쓰는 책으로 바꾸기"를 따라 book/requirements-r.txt 를 만들고,
+  _quarto.yml 의 chapters 목록에 이 파일을 넣습니다.
+필요 패키지: ggplot2, knitr, rmarkdown (book/requirements-r.txt).
+-->
+
+# 코드 실행 견본 {#sec-ch99}
+
+```{=html}
+<p class="chapter-scene">코드를 실행하는 책에서 쓰는 장 구조 견본</p>
+```
+
+```{=typst}
+#chapter-scene[코드를 실행하는 책에서 쓰는 장 구조 견본]
+```
+
+```{r}
+#| label: setup
+#| include: false
+source("../R/helpers.R")
+```
+
+::: {.callout-note title="이 장에서 배울 것" icon=false}
+- 코드 상자와 실행 결과 상자가 어떻게 보이는지 확인합니다.
+- "코드 한 줄씩 읽기" 상자와 정답 도우미 `ans()`를 쓰는 법을 봅니다.
+:::
+
+## 코드와 결과 {#sec-code-output}
+
+아래 코드는 값 다섯 개의 평균을 계산합니다.
+
+```{r}
+#| label: mean
+values <- c(12, 8, 20, 15, 10)
+mean(values)
+```
+
+::: {.callout-note title="코드 한 줄씩 읽기" icon=false}
+| 코드 | 뜻 |
+|--------------|--------------------------|
+| `values <- c(...)` | 값 다섯 개를 묶어 `values`라는 이름을 붙입니다 |
+| `mean(values)` | 평균을 계산합니다 |
+:::
+
+## 그림 {#sec-code-figure}
+
+```{r}
+#| label: fig-sample-bar
+#| fig-cap: "견본 막대그래프"
+#| fig-height: 3
+df <- data.frame(item = c("A", "B", "C"), value = c(12, 8, 20))
+ggplot(df, aes(x = item, y = value)) +
+  geom_col(fill = book_colors[["primary"]], width = 0.6) +
+  labs(x = "Item", y = "Value")
+```
+
+@fig-sample-bar 의 글자는 영어로 씁니다. 설명은 본문에서 한국어로 풉니다.
+
+## 마무리 퀴즈 {#sec-ch99-quiz}
+
+::: {.callout-caution title="퀴즈: 계산"}
+**1.** 값 12, 8, 20, 15, 10의 평균을 쓰세요.
+:::
+
+```{r}
+#| label: ans-1
+#| echo: false
+#| output: asis
+ans("1", "13입니다. 다섯 값의 합 65를 5로 나눕니다.")
+```
+
+```{r}
+#| label: print-ans
+#| echo: false
+#| output: asis
+print_answers()
+```

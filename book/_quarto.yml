@@ -1,0 +1,96 @@
+# Quarto 책 설정
+# 렌더(저장소 맨 위 폴더에서):  quarto render book            (HTML + PDF 모두)
+#                              quarto render book --to html  (HTML만)
+#                              quarto render book --to typst (PDF만)
+# 새 장을 추가할 때: chapters/ 에 파일을 만들고 아래 chapters 목록에 줄을 더한다.
+# PDF의 표제지, 판권면, 제작 과정 쪽, 분책 설정은 typst/book-info.typ 에서 고친다.
+project:
+  type: book
+  output-dir: _book
+  resources:
+    - fonts
+
+book:
+  title: "책 제목"
+  subtitle: "부제를 적는 자리"
+  author: "지은이 이름"
+  date: today
+  language: ko
+  chapters:
+    - index.qmd
+    - part: "1부. 부 제목"
+      chapters:
+        - chapters/01_sample.qmd                    # 1장 견본 장 하나
+        - chapters/02_sample.qmd                    # 2장 견본 장 둘
+        # 코드 실행 견본 장. 코드를 쓰는 책에서만 아래 줄 가운데 하나의 # 를 지운다
+        # (README의 "코드를 쓰는 책으로 바꾸기"). R 책은 첫째 줄, Python 책은 둘째 줄.
+        # - chapters/99_code_sample.qmd
+        # - chapters/99_code_sample_python.qmd
+    # 부록: Quarto의 appendices는 책 맨 끝에만 붙으므로, "부록" 부의 번호 없는 장({.unnumbered})으로 넣는다.
+    # 두 권으로 나누는 책이면 권마다 끝에 "부록" 부를 하나씩 둘 수 있다.
+    - part: "부록"
+      chapters:
+        - appendices/a_sample.qmd                   # 부록 A. 견본 부록
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    include-after-body: caption-fix.html
+    highlight-style: code.theme
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    number-depth: 3
+    code-copy: true
+    code-overflow: wrap
+    fig-dpi: 110
+    fig-width: 6.5
+    fig-height: 4
+  typst:
+    # 판형, 여백, 글꼴, 장 시작 쪽은 typst-show.typ 와 typst/book-design.typ 가 정한다(B5, 안쪽 24mm / 바깥 16mm)
+    template-partials:
+      - typst-show.typ
+    highlight-style: code.theme
+    toc: true
+    toc-depth: 2
+    number-sections: true
+    section-numbering: "1.1.1"
+    # 글꼴(고운 바탕 / IBM Plex Sans KR / IBM Plex Mono)은 book/fonts/ 에 들어 있다. 설치 불필요.
+    font-paths:
+      - fonts
+    include-in-header:
+      - typst-style.typ
+    fig-dpi: 200
+    fig-width: 6.5
+    fig-height: 4
+
+lang: ko
+callout-icon: false
+
+crossref:
+  chapters: true
+  fig-title: "그림"
+  tbl-title: "표"
+  fig-prefix: "그림"
+  tbl-prefix: "표"
+  sec-prefix: "절"
+  eq-prefix: "식"
+
+# ---------------------------------------------------------------------------------
+# 코드 실행 (기본은 꺼짐)
+# 기본 설정에서는 원고의 코드를 실행하지 않는다. 실행할 코드 상자({r}, {python})가 없으면
+# Quarto는 R이나 Python 없이 렌더한다. ```r 처럼 중괄호 없는 코드 상자는 모양만 보여 준다.
+#
+# 코드를 실행하는 책으로 바꾸려면(README의 "코드를 쓰는 책으로 바꾸기"):
+#   1. 장 원고에 실행할 코드 상자를 쓴다. R은 ```{r}, Python은 ```{python}.
+#      Quarto가 코드 상자를 보고 R(knitr)이나 Python(jupyter)을 알아서 고른다. 한 장에는 한 언어만 쓴다.
+#   2. CI가 R이나 Python을 설치하도록 패키지 목록 파일을 만든다.
+#      R: book/requirements-r.txt (한 줄에 패키지 하나)   Python: book/requirements.txt (pip 형식)
+#   3. 아래 execute 블록의 # 를 지운다(선택. 경고 문구 숨기기 등).
+#
+# execute:
+#   warning: false     # 경고 문구를 책에 찍지 않는다
+#   message: false     # 패키지 불러오기 안내 문구를 책에 찍지 않는다
+#   echo: true         # 코드를 책에 보여 준다
+# ---------------------------------------------------------------------------------

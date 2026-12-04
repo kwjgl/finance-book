@@ -1,0 +1,20 @@
+# Quarto 렌더 결과와 임시 파일
+_book/
+.quarto/
+_freeze/
+*_files/
+/.luarc.json
+
+# 시험용 파일
+book/_test*
+book/tools/src/
+
+# Python, R, 편집기
+__pycache__/
+*.pyc
+.Rproj.user/
+.Rhistory
+.RData
+.ipynb_checkpoints/
+.DS_Store
+.vscode/

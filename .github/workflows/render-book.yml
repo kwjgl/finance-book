@@ -1,0 +1,90 @@
+# 책(book/)을 Quarto로 렌더해서 HTML과 PDF를 내려받을 수 있게 올린다.
+# book/ 안의 파일이 바뀌어 푸시되면 자동 실행. Actions 탭에서 직접(Run workflow) 실행도 가능.
+#
+# 코드 실행은 기본으로 꺼져 있다. 아래 두 파일이 있을 때만 R이나 Python을 설치한다.
+#   book/requirements-r.txt : R 패키지 이름 목록(한 줄에 하나). 있으면 R과 그 패키지를 설치한다.
+#   book/requirements.txt   : Python 패키지 목록(pip 형식). 있으면 Python과 jupyter, 그 패키지를 설치한다.
+# 둘 다 없으면 Quarto와 글꼴만으로 렌더한다(코드 없는 책).
+#
+# 두 권 분책은 book/typst/book-info.typ 의 split-volumes 가 true 일 때만 한다.
+name: render-book
+
+on:
+  push:
+    paths:
+      - "book/**"
+      - ".github/workflows/render-book.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  LANG: C.UTF-8      # R이 한글 출력을 깨뜨리지 않게 한다
+  LC_ALL: C.UTF-8
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # 최신 정식판 Quarto를 쓴다(원본 책과 같은 방식). Typst 책(부 표지, 부록)은 Quarto 1.9 이상이 필요하다.
+      - uses: quarto-dev/quarto-actions/setup@v2
+
+      - name: 코드 실행 여부 확인
+        id: code
+        run: |
+          if [ -f book/requirements-r.txt ]; then echo "r=true" >> "$GITHUB_OUTPUT"; echo "R 패키지 목록이 있어 R을 설치합니다."; fi
+          if [ -f book/requirements.txt ]; then echo "python=true" >> "$GITHUB_OUTPUT"; echo "Python 패키지 목록이 있어 Python을 설치합니다."; fi
+
+      # ----- R (book/requirements-r.txt 가 있을 때만) -----
+      - uses: r-lib/actions/setup-r@v2
+        if: steps.code.outputs.r == 'true'
+        with:
+          use-public-rspm: true
+
+      - name: R 패키지 설치
+        if: steps.code.outputs.r == 'true'
+        run: |
+          Rscript -e 'p <- trimws(sub("#.*", "", readLines("book/requirements-r.txt"))); p <- unique(c("rmarkdown", "knitr", p[p != ""])); install.packages(p)'
+
+      # ----- Python (book/requirements.txt 가 있을 때만) -----
+      - uses: actions/setup-python@v5
+        if: steps.code.outputs.python == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Python 패키지 설치
+        if: steps.code.outputs.python == 'true'
+        run: python -m pip install jupyter -r book/requirements.txt
+
+      - name: 한글 글꼴 설치 (대체 글꼴. 책 글꼴은 book/fonts/ 에 있음)
+        run: sudo apt-get update && sudo apt-get install -y fonts-noto-cjk
+
+      - name: 렌더 (HTML + PDF)
+        run: quarto render book
+
+      # 두 권 분책(선택). split-volumes 가 false 면 "분책 안 함"을 알리고 넘어간다.
+      - name: PDF를 두 권으로 나누기 (분책을 켰을 때만)
+        run: |
+          pip install pypdf
+          for f in book/_book/*.pdf; do
+            python book/tools/split_volumes.py "$f" book/_book
+          done
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: book-rendered
+          path: book/_book
+
+      # 렌더 결과(HTML, PDF)를 book-rendered 브랜치에도 올린다. GitHub 저장소 화면에서 바로 내려받을 수 있다.
+      - name: 결과를 book-rendered 브랜치에 올리기
+        run: |
+          cd book/_book
+          git init -q -b book-rendered
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -q -m "render book from ${GITHUB_SHA}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" book-rendered
