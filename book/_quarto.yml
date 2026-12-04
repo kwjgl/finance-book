@@ -65,7 +65,7 @@ format:
       - typst-show.typ
     highlight-style: code.theme
     toc: true
-    toc-depth: 2
+    toc-depth: 1
     number-sections: true
     section-numbering: "1.1.1"
     # 글꼴(고운 바탕 / IBM Plex Sans KR / IBM Plex Mono)은 book/fonts/ 에 들어 있다. 설치 불필요.
