@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", function () {
     n.nodeValue = n.nodeValue.replace(/^\s*(그림|표)[\s ]*(\d+)\.(\d+):\s*/, "[$1 $2-$3] ");
   });
   document.querySelectorAll("a.quarto-xref").forEach(function (a) {
-    a.textContent = a.textContent.replace(/(그림|표)[\s ]*(\d+)\.(\d+)/, "$1 $2-$3");
+    a.textContent = a.textContent.replace(/(그림|표)[\s ]*(\d+)\.(\d+)/, "[$1 $2-$3]");
   });
 });
 </script>

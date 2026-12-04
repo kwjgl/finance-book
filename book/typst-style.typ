@@ -37,24 +37,24 @@
   ]
   if kind == "warn" {
     // 굵은 왼쪽 선 + 가는 나머지 테두리
-    block(breakable: false, width: 100%, above: 1.2em, below: 1.2em, radius: (right: 4pt),
+    block(breakable: true, width: 100%, above: 1.2em, below: 1.2em, radius: (right: 4pt),
       stroke: (left: 4pt + ink, rest: 0.9pt + ink), inset: (left: 12pt, rest: 9pt), inner)
   } else if kind == "tip" {
     // 점선
-    block(breakable: false, width: 100%, above: 1.2em, below: 1.2em, radius: 5pt,
+    block(breakable: true, width: 100%, above: 1.2em, below: 1.2em, radius: 5pt,
       stroke: (paint: ink, thickness: 0.8pt, dash: "dotted"), inset: (x: 10pt, y: 9pt), inner)
   } else if kind == "quiz" {
     // 이중선: 바깥 선과 안쪽 선
-    block(breakable: false, width: 100%, above: 1.2em, below: 1.2em, radius: 5pt,
+    block(breakable: true, width: 100%, above: 1.2em, below: 1.2em, radius: 5pt,
       stroke: 0.6pt + ink, inset: 2.2pt,
       block(width: 100%, radius: 3pt, stroke: 0.6pt + ink, inset: (x: 9pt, y: 8pt), inner))
   } else if kind == "def" {
     // 굵은 실선
-    block(breakable: false, width: 100%, above: 1.2em, below: 1.2em, radius: 5pt,
+    block(breakable: true, width: 100%, above: 1.2em, below: 1.2em, radius: 5pt,
       stroke: 1.2pt + ink, inset: (x: 10pt, y: 9pt), inner)
   } else {
     // 노트: 가는 실선
-    block(breakable: false, width: 100%, above: 1.2em, below: 1.2em, radius: 5pt,
+    block(breakable: true, width: 100%, above: 1.2em, below: 1.2em, radius: 5pt,
       stroke: 0.5pt + ink, inset: (x: 10pt, y: 9pt), inner)
   }
 }
