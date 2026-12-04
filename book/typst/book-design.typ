@@ -170,6 +170,7 @@
   set figure.caption(position: bottom)
   show figure: set align(center)
   show figure: it => { it; v(1.6em, weak: true) }
+  show figure.where(kind: "quarto-float-fig"): set figure(placement: auto, scope: "column")
   show figure.caption: set text(size: 0.9em, fill: muted)
   // 캡션 모양: "[그림 1-1] 설명" (콜론 없이 대괄호)
   show figure.caption: it => context [\[#it.supplement~#it.counter.display(it.numbering)\]~#it.body]
