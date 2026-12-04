@@ -1,0 +1,10 @@
+{
+ "fetched": "2026-12-04",
+ "name": "8.1.2. 경기종합지수 / 선행지수순환변동치",
+ "org": "한국은행 경제통계시스템",
+ "rows": 682,
+ "series": "901Y067 I16E",
+ "source": "ECOS",
+ "unit": "2020=100",
+ "url": "https://ecos.bok.or.kr"
+}
