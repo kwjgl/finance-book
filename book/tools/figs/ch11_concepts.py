@@ -405,6 +405,34 @@ def glossary_note():
     s.save("ch11-glossary-note.svg")
 
 
+# 11. 우리 집 투자 원칙 점검과 결정 일지의 고리
+def rules_loop():
+    s = mf.Svg(W, 330, "원칙 점검과 결정 일지의 고리",
+               "원칙 카드를 기준으로 행동(샀음, 팔았음, 하지 않음)을 하고, 결정 일지에 한 줄을 남기고, 보고서와 한 달 회의의 원칙 점검표로 "
+               "지켰는지 확인합니다. 시장 분위기와 권유는 점선 상자에서 행동 쪽으로 들어옵니다. 원칙을 고치는 것은 1년에 한 번 조용한 날입니다.")
+    # 위 줄: 원칙 카드, 행동, 바깥의 분위기
+    box(s, 30, 30, 210, 90, "원칙 카드", "차분할 때 적은 약속\n목적, 기간, 상한, 나눠 담기", sw=2.2)
+    box(s, 310, 30, 180, 90, "행동", "샀음, 팔았음,\n하지 않음")
+    box(s, 528, 40, 96, 70, "분위기", "단톡방, 권유,\n뉴스", dash="5 4", size=12.5, sub_size=11)
+    s.arrow(244, 75, 306)
+    s.text(275, 66, "기준", 11, "normal", "middle", K70)
+    arrow_to(s, 526, 75, 494, 75, sw=1.2, stroke=K70, dash="4 3")
+    # 아래 줄: 원칙 점검표, 결정 일지
+    box(s, 30, 200, 210, 90, "원칙 점검표", "지켰음, 어겼음, 해당 없음\n매주 보고서, 매달 회의", fill=K15)
+    box(s, 310, 200, 180, 90, "결정 일지", "근거한 원칙 줄,\n그때의 기분, 다시 볼 날")
+    arrow_to(s, 460, 122, 460, 198)
+    arrow_to(s, 308, 245, 244, 245)
+    arrow_to(s, 200, 198, 200, 122, sw=1.2, dash="4 3")
+    s.text(212, 156, "원칙을 고치는 것은", 11, "normal", "start", K70)
+    s.text(212, 172, "1년에 한 번, 조용한 날", 11, "normal", "start", K70)
+    # 맡는 손
+    s.text(135, 138, "사람", 11.5, "bold", "middle")
+    s.text(400, 138, "사람", 11.5, "bold", "middle")
+    s.text(400, 310, "사람이 쓰고 AI가 표로 정리", 11.5, "normal", "middle", K70)
+    s.text(135, 310, "AI가 어긋난 줄 표시, 사람이 확인", 11.5, "normal", "middle", K70)
+    s.save("ch11-rules-loop.svg")
+
+
 def main():
     front_page()
     sections()
@@ -416,6 +444,7 @@ def main():
     fact_check()
     verify_checklist()
     glossary_note()
+    rules_loop()
 
 
 if __name__ == "__main__":

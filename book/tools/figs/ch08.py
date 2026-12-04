@@ -220,7 +220,7 @@ def cycle_returns(s=None):
 # ---------------------------------------------------------------------------------------------
 # 그림
 # ---------------------------------------------------------------------------------------------
-SRC_ALL = ECOS + "(한국부동산원 아파트 지수 포함), FRED(OECD 미국 주가지수). 지은이 계산"
+SRC_ALL = ECOS + "(한국부동산원 아파트 지수 포함), FRED(OECD 미국 주가지수)"
 
 
 def fmt(v):
@@ -431,7 +431,7 @@ def fig_2008(s):
     date_axis(ax, every=1)
     ax.spines["right"].set_visible(False)
     unit(ax, "(2007년 12월 = 100, 월평균)")
-    save(fig, "ch08-2008", ECOS + "(KOSPI, 원/달러, 금 값, 정기예금 금리), FRED(OECD 미국 주가지수). 지은이 계산")
+    save(fig, "ch08-2008", ECOS + "(KOSPI, 원/달러, 금 값, 정기예금 금리), FRED(OECD 미국 주가지수)")
 
 
 def fig_basket(ret):
@@ -492,7 +492,7 @@ def fig_fx_split(ret, us_usd, fxr):
     ax.text(0.57, 0.945, "원화로 본 수익률", transform=ax.transAxes, va="center", fontsize=7.2)
     ax.set_ylim(-45, 70)
     unit(ax, "(%)")
-    save(fig, "ch08-fx-split", "FRED(OECD 미국 주가지수), " + ECOS + "(원/달러). 지은이 계산")
+    save(fig, "ch08-fx-split", "FRED(OECD 미국 주가지수), " + ECOS + "(원/달러)")
 
 
 def report(ret, s):

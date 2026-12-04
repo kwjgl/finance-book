@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 576" width="640" height="576" role="img">
+<title>보고서 한 호의 쪽 배치</title>
+<desc>보고서 한 호의 여덟 쪽을 작게 줄여 두 줄로 놓았습니다. 1쪽 첫 장(경제 날씨 다섯 줄과 계기판), 2쪽부터 6쪽까지 금리, 물가, 환율, 경기와 일자리, 집 꼭지, 7쪽 점선 테두리의 우리 집 점검, 8쪽 판정표입니다. 쪽 아래에는 쪽 이름과 보는 숫자가 있고, 맨 아래 띠는 토요일 아침 30분을 첫 장 5분, 여섯 꼭지 18분, 판정표 2분, 의심 문장 표시 5분으로 나눕니다.</desc>
+<rect x="0" y="0" width="640" height="576" fill="#ffffff"/>
+<rect x="22.0" y="16" width="128" height="168" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<rect x="22.0" y="16" width="128" height="22" rx="3" fill="#d9d9d9" stroke="#000000" stroke-width="1.2"/>
+<text x="86.0" y="31" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#000000">첫 장</text>
+<polygon points="36.0,48 32.0,54.8 40.0,54.8" fill="#000000"/>
+<rect x="46.0" y="50" width="90" height="4" rx="0" fill="#999999"/>
+<rect x="32.0" y="63.5" width="8" height="3" rx="0" fill="#4d4d4d"/>
+<rect x="46.0" y="63" width="78" height="4" rx="0" fill="#999999"/>
+<polygon points="36.0,82 32.0,75.2 40.0,75.2" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="46.0" y="76" width="66" height="4" rx="0" fill="#999999"/>
+<rect x="32.0" y="89.5" width="8" height="3" rx="0" fill="#4d4d4d"/>
+<rect x="46.0" y="89" width="90" height="4" rx="0" fill="#999999"/>
+<polygon points="36.0,100 32.0,106.8 40.0,106.8" fill="#000000"/>
+<rect x="46.0" y="102" width="78" height="4" rx="0" fill="#999999"/>
+<path d="M 50.0 138 L 37.0 138.0 A 13 13 0 0 1 43.5 126.7 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M 50.0 138 L 43.5 126.7 A 13 13 0 0 1 56.5 126.7 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M 50.0 138 L 56.5 126.7 A 13 13 0 0 1 63.0 138.0 Z" fill="#d9d9d9" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<line x1="50.0" y1="138" x2="59.52627944162883" y2="132.5" stroke="#000000" stroke-width="1.4"/>
+<path d="M 86.0 138 L 73.0 138.0 A 13 13 0 0 1 79.5 126.7 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M 86.0 138 L 79.5 126.7 A 13 13 0 0 1 92.5 126.7 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M 86.0 138 L 92.5 126.7 A 13 13 0 0 1 99.0 138.0 Z" fill="#d9d9d9" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<line x1="86.0" y1="138" x2="95.52627944162883" y2="132.5" stroke="#000000" stroke-width="1.4"/>
+<path d="M 122.0 138 L 109.0 138.0 A 13 13 0 0 1 115.5 126.7 Z" fill="#d9d9d9" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M 122.0 138 L 115.5 126.7 A 13 13 0 0 1 128.5 126.7 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M 122.0 138 L 128.5 126.7 A 13 13 0 0 1 135.0 138.0 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<line x1="122.0" y1="138" x2="112.47372055837117" y2="132.5" stroke="#000000" stroke-width="1.4"/>
+<rect x="36.0" y="154" width="14" height="8" rx="0" fill="#ffffff" stroke="#000000" stroke-width="0.7"/>
+<rect x="50.0" y="154" width="14" height="8" rx="0" fill="#ffffff" stroke="#000000" stroke-width="0.7"/>
+<rect x="36.0" y="162" width="14" height="8" rx="0" fill="#ffffff" stroke="#000000" stroke-width="0.7"/>
+<rect x="50.0" y="162" width="14" height="8" rx="0" fill="#ffffff" stroke="#000000" stroke-width="0.7"/>
+<circle cx="57.0" cy="158" r="2.2" fill="#000000"/>
+<path d="M 86.0 168 L 73.0 168.0 A 13 13 0 0 1 79.5 156.7 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M 86.0 168 L 79.5 156.7 A 13 13 0 0 1 92.5 156.7 Z" fill="#d9d9d9" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M 86.0 168 L 92.5 156.7 A 13 13 0 0 1 99.0 168.0 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<line x1="86.0" y1="168" x2="86.0" y2="157.0" stroke="#000000" stroke-width="1.4"/>
+<path d="M 122.0 168 L 109.0 168.0 A 13 13 0 0 1 115.5 156.7 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M 122.0 168 L 115.5 156.7 A 13 13 0 0 1 128.5 156.7 Z" fill="#ffffff" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M 122.0 168 L 128.5 156.7 A 13 13 0 0 1 135.0 168.0 Z" fill="#d9d9d9" stroke="#000000" stroke-width="0.7" stroke-linejoin="round"/>
+<line x1="122.0" y1="168" x2="131.52627944162882" y2="162.5" stroke="#000000" stroke-width="1.4"/>
+<text x="86.0" y="204" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">1쪽 첫 장</text>
+<text x="86.0" y="221" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">날씨 다섯 줄, 계기판</text>
+<rect x="178.0" y="16" width="128" height="168" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="242.0" y="34" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#000000">금리</text>
+<rect x="189.0" y="44" width="32.0" height="14" rx="0" fill="#f2f2f2" stroke="#999999" stroke-width="0.6"/>
+<rect x="225.0" y="44" width="32.0" height="14" rx="0" fill="#f2f2f2" stroke="#999999" stroke-width="0.6"/>
+<rect x="261.0" y="44" width="32.0" height="14" rx="0" fill="#f2f2f2" stroke="#999999" stroke-width="0.6"/>
+<rect x="188.0" y="64" width="108" height="46" rx="0" fill="#ffffff" stroke="#999999" stroke-width="0.6"/>
+<polyline points="192.0,75.2 203.1,78.3 214.2,84.6 225.3,91.1 236.4,94.7 247.6,93.7 258.7,88.7 269.8,81.9 280.9,76.6 292.0,75.2" fill="none" stroke="#000000" stroke-width="1.2"/>
+<rect x="188.0" y="118" width="108" height="4" rx="0" fill="#999999"/>
+<rect x="188.0" y="127" width="108" height="4" rx="0" fill="#999999"/>
+<rect x="188.0" y="136" width="82" height="4" rx="0" fill="#999999"/>
+<rect x="188.0" y="148" width="108" height="12" rx="2" fill="#d9d9d9"/>
+<line x1="188.0" y1="170" x2="296.0" y2="170" stroke="#999999" stroke-width="0.6"/>
+<rect x="188.0" y="174" width="64.8" height="3" rx="0" fill="#999999"/>
+<text x="242.0" y="204" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">2쪽 금리</text>
+<text x="242.0" y="221" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">기준금리, 국고채 3년</text>
+<rect x="334.0" y="16" width="128" height="168" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="398.0" y="34" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#000000">물가</text>
+<rect x="345.0" y="44" width="32.0" height="14" rx="0" fill="#f2f2f2" stroke="#999999" stroke-width="0.6"/>
+<rect x="381.0" y="44" width="32.0" height="14" rx="0" fill="#f2f2f2" stroke="#999999" stroke-width="0.6"/>
+<rect x="417.0" y="44" width="32.0" height="14" rx="0" fill="#f2f2f2" stroke="#999999" stroke-width="0.6"/>
+<rect x="344.0" y="64" width="108" height="46" rx="0" fill="#ffffff" stroke="#999999" stroke-width="0.6"/>
+<polyline points="348.0,87.5 359.1,93.1 370.2,94.9 381.3,92.0 392.4,85.8 403.6,79.3 414.7,75.4 425.8,76.1 436.9,80.9 448.0,87.7" fill="none" stroke="#000000" stroke-width="1.2"/>
+<rect x="344.0" y="118" width="108" height="4" rx="0" fill="#999999"/>
+<rect x="344.0" y="127" width="108" height="4" rx="0" fill="#999999"/>
+<rect x="344.0" y="136" width="82" height="4" rx="0" fill="#999999"/>
+<rect x="344.0" y="148" width="108" height="12" rx="2" fill="#d9d9d9"/>
+<line x1="344.0" y1="170" x2="452.0" y2="170" stroke="#999999" stroke-width="0.6"/>
+<rect x="344.0" y="174" width="64.8" height="3" rx="0" fill="#999999"/>
+<text x="398.0" y="204" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">3쪽 물가</text>
+<text x="398.0" y="221" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">소비자물가, 근원물가</text>
+<rect x="490.0" y="16" width="128" height="168" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="554.0" y="34" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#000000">환율</text>
+<rect x="501.0" y="44" width="32.0" height="14" rx="0" fill="#f2f2f2" stroke="#999999" stroke-width="0.6"/>
+<rect x="537.0" y="44" width="32.0" height="14" rx="0" fill="#f2f2f2" stroke="#999999" stroke-width="0.6"/>
+<rect x="573.0" y="44" width="32.0" height="14" rx="0" fill="#f2f2f2" stroke="#999999" stroke-width="0.6"/>
+<rect x="500.0" y="64" width="108" height="46" rx="0" fill="#ffffff" stroke="#999999" stroke-width="0.6"/>
+<polyline points="504.0,94.2 515.1,89.6 526.2,82.9 537.3,77.1 548.4,75.1 559.6,77.7 570.7,83.8 581.8,90.4 592.9,94.5 604.0,94.1" fill="none" stroke="#000000" stroke-width="1.2"/>
+<rect x="500.0" y="118" width="108" height="4" rx="0" fill="#999999"/>
+<rect x="500.0" y="127" width="108" height="4" rx="0" fill="#999999"/>
+<rect x="500.0" y="136" width="82" height="4" rx="0" fill="#999999"/>
+<rect x="500.0" y="148" width="108" height="12" rx="2" fill="#d9d9d9"/>
+<line x1="500.0" y1="170" x2="608.0" y2="170" stroke="#999999" stroke-width="0.6"/>
+<rect x="500.0" y="174" width="64.8" height="3" rx="0" fill="#999999"/>
+<text x="554.0" y="204" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">4쪽 환율</text>
+<text x="554.0" y="221" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">원/달러 매매기준율</text>
+<rect x="22.0" y="262" width="128" height="168" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="86.0" y="280" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#000000">경기와 일자리</text>
+<rect x="33.0" y="290" width="32.0" height="14" rx="0" fill="#f2f2f2" stroke="#999999" stroke-width="0.6"/>
+<rect x="69.0" y="290" width="32.0" height="14" rx="0" fill="#f2f2f2" stroke="#999999" stroke-width="0.6"/>
+<rect x="105.0" y="290" width="32.0" height="14" rx="0" fill="#f2f2f2" stroke="#999999" stroke-width="0.6"/>
+<rect x="32.0" y="310" width="108" height="46" rx="0" fill="#ffffff" stroke="#999999" stroke-width="0.6"/>
+<polyline points="36.0,326.1 47.1,321.7 58.2,321.7 69.3,326.0 80.4,332.7 91.6,338.6 102.7,340.9 113.8,338.5 124.9,332.6 136.0,326.0" fill="none" stroke="#000000" stroke-width="1.2"/>
+<rect x="32.0" y="364" width="108" height="4" rx="0" fill="#999999"/>
+<rect x="32.0" y="373" width="108" height="4" rx="0" fill="#999999"/>
+<rect x="32.0" y="382" width="82" height="4" rx="0" fill="#999999"/>
+<rect x="32.0" y="394" width="108" height="12" rx="2" fill="#d9d9d9"/>
+<line x1="32.0" y1="416" x2="140.0" y2="416" stroke="#999999" stroke-width="0.6"/>
+<rect x="32.0" y="420" width="64.8" height="3" rx="0" fill="#999999"/>
+<text x="86.0" y="450" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">5쪽 경기와 일자리</text>
+<text x="86.0" y="467" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">순환변동치, 실업률</text>
+<rect x="178.0" y="262" width="128" height="168" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="242.0" y="280" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#000000">집</text>
+<rect x="189.0" y="290" width="32.0" height="14" rx="0" fill="#f2f2f2" stroke="#999999" stroke-width="0.6"/>
+<rect x="225.0" y="290" width="32.0" height="14" rx="0" fill="#f2f2f2" stroke="#999999" stroke-width="0.6"/>
+<rect x="261.0" y="290" width="32.0" height="14" rx="0" fill="#f2f2f2" stroke="#999999" stroke-width="0.6"/>
+<rect x="188.0" y="310" width="108" height="46" rx="0" fill="#ffffff" stroke="#999999" stroke-width="0.6"/>
+<polyline points="192.0,323.1 203.1,328.8 214.2,335.5 225.3,340.1 236.4,340.4 247.6,336.3 258.7,329.7 269.8,323.7 280.9,321.1 292.0,323.2" fill="none" stroke="#000000" stroke-width="1.2"/>
+<rect x="188.0" y="364" width="108" height="4" rx="0" fill="#999999"/>
+<rect x="188.0" y="373" width="108" height="4" rx="0" fill="#999999"/>
+<rect x="188.0" y="382" width="82" height="4" rx="0" fill="#999999"/>
+<rect x="188.0" y="394" width="108" height="12" rx="2" fill="#d9d9d9"/>
+<line x1="188.0" y1="416" x2="296.0" y2="416" stroke="#999999" stroke-width="0.6"/>
+<rect x="188.0" y="420" width="64.8" height="3" rx="0" fill="#999999"/>
+<text x="242.0" y="450" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">6쪽 집</text>
+<text x="242.0" y="467" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">전세대출 금리, 전셋값</text>
+<rect x="334.0" y="262" width="128" height="168" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="398.0" y="280" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#000000">우리 집 점검</text>
+<rect x="344.0" y="296" width="11" height="11" rx="1" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="362.0" y="306" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#000000">이자</text>
+<line x1="406.0" y1="306" x2="452.0" y2="306" stroke="#999999" stroke-width="0.8" stroke-dasharray="2 2"/>
+<rect x="344.0" y="322" width="11" height="11" rx="1" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="362.0" y="332" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#000000">저축</text>
+<line x1="406.0" y1="332" x2="452.0" y2="332" stroke="#999999" stroke-width="0.8" stroke-dasharray="2 2"/>
+<rect x="344.0" y="348" width="11" height="11" rx="1" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="362.0" y="358" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#000000">비상금</text>
+<line x1="406.0" y1="358" x2="452.0" y2="358" stroke="#999999" stroke-width="0.8" stroke-dasharray="2 2"/>
+<rect x="344.0" y="388" width="108" height="24" rx="2" fill="#d9d9d9"/>
+<text x="398.0" y="404" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#000000">우리 집 한 줄</text>
+<text x="398.0" y="450" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">7쪽 우리 집 점검</text>
+<text x="398.0" y="467" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">이자, 저축, 비상금</text>
+<rect x="490.0" y="262" width="128" height="168" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="554.0" y="280" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#000000">판정표</text>
+<rect x="500.0" y="296" width="10" height="12" rx="0" fill="#999999"/>
+<rect x="514.0" y="292" width="22" height="20" rx="0" fill="#ffffff" stroke="#999999" stroke-width="0.6"/>
+<rect x="521.5" y="300.5" width="7.0" height="3" rx="0" fill="#4d4d4d"/>
+<rect x="536.0" y="292" width="22" height="20" rx="0" fill="#d9d9d9" stroke="#999999" stroke-width="0.6"/>
+<polygon points="547.0,298.5 543.5,304.45 550.5,304.45" fill="#000000"/>
+<rect x="558.0" y="292" width="22" height="20" rx="0" fill="#ffffff" stroke="#999999" stroke-width="0.6"/>
+<polygon points="569.0,298.5 565.5,304.45 572.5,304.45" fill="#000000"/>
+<rect x="580.0" y="292" width="22" height="20" rx="0" fill="#d9d9d9" stroke="#999999" stroke-width="0.6"/>
+<rect x="587.5" y="300.5" width="7.0" height="3" rx="0" fill="#4d4d4d"/>
+<rect x="500.0" y="316" width="10" height="12" rx="0" fill="#999999"/>
+<rect x="514.0" y="312" width="22" height="20" rx="0" fill="#ffffff" stroke="#999999" stroke-width="0.6"/>
+<rect x="521.5" y="320.5" width="7.0" height="3" rx="0" fill="#4d4d4d"/>
+<rect x="536.0" y="312" width="22" height="20" rx="0" fill="#ffffff" stroke="#999999" stroke-width="0.6"/>
+<rect x="543.5" y="320.5" width="7.0" height="3" rx="0" fill="#4d4d4d"/>
+<rect x="558.0" y="312" width="22" height="20" rx="0" fill="#ffffff" stroke="#999999" stroke-width="0.6"/>
+<rect x="565.5" y="320.5" width="7.0" height="3" rx="0" fill="#4d4d4d"/>
+<rect x="580.0" y="312" width="22" height="20" rx="0" fill="#d9d9d9" stroke="#999999" stroke-width="0.6"/>
+<polygon points="591.0,325.5 587.5,319.55 594.5,319.55" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="500.0" y="336" width="10" height="12" rx="0" fill="#999999"/>
+<rect x="514.0" y="332" width="22" height="20" rx="0" fill="#ffffff" stroke="#999999" stroke-width="0.6"/>
+<polygon points="525.0,338.5 521.5,344.45 528.5,344.45" fill="#000000"/>
+<rect x="536.0" y="332" width="22" height="20" rx="0" fill="#d9d9d9" stroke="#999999" stroke-width="0.6"/>
+<polygon points="547.0,345.5 543.5,339.55 550.5,339.55" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="558.0" y="332" width="22" height="20" rx="0" fill="#d9d9d9" stroke="#999999" stroke-width="0.6"/>
+<rect x="565.5" y="340.5" width="7.0" height="3" rx="0" fill="#4d4d4d"/>
+<rect x="580.0" y="332" width="22" height="20" rx="0" fill="#d9d9d9" stroke="#999999" stroke-width="0.6"/>
+<polygon points="591.0,345.5 587.5,339.55 594.5,339.55" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="500.0" y="356" width="10" height="12" rx="0" fill="#999999"/>
+<rect x="514.0" y="352" width="22" height="20" rx="0" fill="#ffffff" stroke="#999999" stroke-width="0.6"/>
+<rect x="521.5" y="360.5" width="7.0" height="3" rx="0" fill="#4d4d4d"/>
+<rect x="536.0" y="352" width="22" height="20" rx="0" fill="#ffffff" stroke="#999999" stroke-width="0.6"/>
+<rect x="543.5" y="360.5" width="7.0" height="3" rx="0" fill="#4d4d4d"/>
+<rect x="558.0" y="352" width="22" height="20" rx="0" fill="#ffffff" stroke="#999999" stroke-width="0.6"/>
+<rect x="565.5" y="360.5" width="7.0" height="3" rx="0" fill="#4d4d4d"/>
+<rect x="580.0" y="352" width="22" height="20" rx="0" fill="#ffffff" stroke="#999999" stroke-width="0.6"/>
+<rect x="587.5" y="360.5" width="7.0" height="3" rx="0" fill="#4d4d4d"/>
+<rect x="500.0" y="376" width="10" height="12" rx="0" fill="#999999"/>
+<rect x="514.0" y="372" width="22" height="20" rx="0" fill="#ffffff" stroke="#999999" stroke-width="0.6"/>
+<polygon points="525.0,378.5 521.5,384.45 528.5,384.45" fill="#000000"/>
+<rect x="536.0" y="372" width="22" height="20" rx="0" fill="#ffffff" stroke="#999999" stroke-width="0.6"/>
+<polygon points="547.0,378.5 543.5,384.45 550.5,384.45" fill="#000000"/>
+<rect x="558.0" y="372" width="22" height="20" rx="0" fill="#ffffff" stroke="#999999" stroke-width="0.6"/>
+<polygon points="569.0,378.5 565.5,384.45 572.5,384.45" fill="#000000"/>
+<rect x="580.0" y="372" width="22" height="20" rx="0" fill="#ffffff" stroke="#999999" stroke-width="0.6"/>
+<polygon points="591.0,378.5 587.5,384.45 594.5,384.45" fill="#000000"/>
+<rect x="500.0" y="396" width="10" height="12" rx="0" fill="#999999"/>
+<rect x="514.0" y="392" width="22" height="20" rx="0" fill="#ffffff" stroke="#999999" stroke-width="0.6"/>
+<rect x="521.5" y="400.5" width="7.0" height="3" rx="0" fill="#4d4d4d"/>
+<rect x="536.0" y="392" width="22" height="20" rx="0" fill="#ffffff" stroke="#999999" stroke-width="0.6"/>
+<rect x="543.5" y="400.5" width="7.0" height="3" rx="0" fill="#4d4d4d"/>
+<rect x="558.0" y="392" width="22" height="20" rx="0" fill="#d9d9d9" stroke="#999999" stroke-width="0.6"/>
+<polygon points="569.0,405.5 565.5,399.55 572.5,399.55" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="580.0" y="392" width="22" height="20" rx="0" fill="#ffffff" stroke="#999999" stroke-width="0.6"/>
+<polygon points="591.0,405.5 587.5,399.55 594.5,399.55" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="554.0" y="450" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">8쪽 판정표</text>
+<text x="554.0" y="467" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">지난주와 바뀐 칸</text>
+<line x1="172.0" y1="236" x2="618.0" y2="236" stroke="#999999" stroke-width="1.0"/>
+<line x1="22.0" y1="484" x2="468.0" y2="484" stroke="#999999" stroke-width="1.0"/>
+<text x="476.0" y="488" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#4d4d4d">꼭지 여섯 개</text>
+<text x="30" y="520" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="start" fill="#000000">읽는 시간: 토요일 아침 30분</text>
+<rect x="30" y="528" width="96.66666666666666" height="22" rx="0" fill="#d9d9d9" stroke="#000000" stroke-width="1.0"/>
+<text x="78.33333333333333" y="543.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#000000">5분</text>
+<text x="78.33333333333333" y="566" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">첫 장</text>
+<rect x="126.66666666666666" y="528" width="348.0" height="22" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="300.66666666666663" y="543.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#000000">18분</text>
+<text x="300.66666666666663" y="566" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">여섯 꼭지(한 꼭지 3분)</text>
+<rect x="474.66666666666663" y="528" width="38.666666666666664" height="22" rx="0" fill="#d9d9d9" stroke="#000000" stroke-width="1.0"/>
+<text x="493.99999999999994" y="543.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#000000">2분</text>
+<text x="493.99999999999994" y="566" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">판정표</text>
+<rect x="513.3333333333333" y="528" width="96.66666666666666" height="22" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="561.6666666666666" y="543.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#000000">5분</text>
+<text x="561.6666666666666" y="566" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">의심 문장 표시</text>
+</svg>

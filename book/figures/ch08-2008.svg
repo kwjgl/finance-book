@@ -452,7 +452,7 @@ L 376.56 177.308
    </g>
   </g>
   <g id="text_20">
-   <text style="font-size: 6.8px; font-family: 'IBM Plex Sans KR'; text-anchor: start; fill: #4d4d4d" x="3.852" y="206.722187" transform="rotate(-0 3.852 206.722187)">자료: 한국은행 ECOS(KOSPI, 원/달러, 금 값, 정기예금 금리), FRED(OECD 미국 주가지수). 지은이 계산</text>
+   <text style="font-size: 6.8px; font-family: 'IBM Plex Sans KR'; text-anchor: start; fill: #4d4d4d" x="3.852" y="206.722187" transform="rotate(-0 3.852 206.722187)">자료: 한국은행 ECOS(KOSPI, 원/달러, 금 값, 정기예금 금리), FRED(OECD 미국 주가지수)</text>
   </g>
  </g>
  <defs>
