@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" width="640" height="230" role="img">
+<title>기다리는 값과 빌리는 값</title>
+<desc>맡기는 사람은 지금 쓰지 않고 기다린 대가로 예금 이자를 받고, 빌리는 사람은 지금 쓰는 대가로 대출 이자를 냅니다. 은행은 가운데서 두 금리의 차이를 남깁니다.</desc>
+<rect x="0" y="0" width="640" height="230" fill="#ffffff"/>
+<rect x="20" y="60" width="170" height="92" rx="8" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="105.0" y="102.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000000">맡기는 사람</text>
+<text x="105.0" y="121.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">지금 100만 원을 쓰지 않고</text>
+<text x="105.0" y="136.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">1년을 기다림</text>
+<rect x="235" y="60" width="170" height="92" rx="8" fill="#d9d9d9" stroke="#000000" stroke-width="1.4"/>
+<text x="320.0" y="102.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000000">은행</text>
+<text x="320.0" y="121.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">두 금리의 차이로</text>
+<text x="320.0" y="136.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">비용과 이익을 충당</text>
+<rect x="450" y="60" width="170" height="92" rx="8" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="535.0" y="102.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000000">빌리는 사람</text>
+<text x="535.0" y="121.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">지금 100만 원을 쓰고</text>
+<text x="535.0" y="136.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">1년 뒤에 갚음</text>
+<line x1="194" y1="88" x2="224" y2="88" stroke="#000000" stroke-width="1.6"/>
+<polygon points="231,88 222,83 222,93" fill="#000000"/>
+<line x1="409" y1="88" x2="439" y2="88" stroke="#000000" stroke-width="1.6"/>
+<polygon points="446,88 437,83 437,93" fill="#000000"/>
+<text x="212" y="80" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">돈</text>
+<text x="427" y="80" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">돈</text>
+<line x1="446" y1="128" x2="416" y2="128" stroke="#4d4d4d" stroke-width="1.6"/>
+<polygon points="409,128 418,123 418,133" fill="#4d4d4d"/>
+<line x1="231" y1="128" x2="201" y2="128" stroke="#4d4d4d" stroke-width="1.6"/>
+<polygon points="194,128 203,123 203,133" fill="#4d4d4d"/>
+<text x="105" y="185" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">1년 뒤 103만 원을 받음</text>
+<text x="105" y="205" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4d4d4d">기다리는 값: 예금 금리 연 3%</text>
+<text x="535" y="185" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">1년 뒤 105만 원을 갚음</text>
+<text x="535" y="205" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4d4d4d">빌리는 값: 대출 금리 연 5%</text>
+<text x="320" y="185" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">차이 2%p</text>
+<text x="320" y="205" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4d4d4d">예대금리차</text>
+<text x="320" y="34" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4d4d4d">같은 100만 원, 같은 1년 (숫자는 가상의 예)</text>
+</svg>

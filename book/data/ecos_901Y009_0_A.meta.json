@@ -1,0 +1,10 @@
+{
+ "fetched": "2026-12-04",
+ "name": "4.2.1. 소비자물가지수 / 총지수",
+ "org": "한국은행 경제통계시스템",
+ "rows": 61,
+ "series": "901Y009 0",
+ "source": "ECOS",
+ "unit": "2020=100",
+ "url": "https://ecos.bok.or.kr"
+}
