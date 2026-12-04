@@ -15,44 +15,45 @@
 #let title-lines = auto
 
 // 제목 아래 작은 영문 제목. 줄을 나누려면 \n 을 넣습니다. 비우면 찍지 않습니다.
-#let english-title = "Book Title in English:\nSubtitle in English"
+#let english-title = "The Economics of Household:\nInterest Rates, Exchange Rates, and Cycles\nfor Your First Ten Years Together"
 
 // 지은이 줄: [지은이][뒤에 붙일 말] [역할]  예: "홍길동 with Claude.ai 지음"
 #let author-name = auto          // auto 면 _quarto.yml 의 author
-#let author-suffix = ""          // 예: " with Claude.ai"
+#let author-suffix = " with Claude.ai"          // 예: " with Claude.ai"
 #let author-role = "지음"        // 예: "지음", "엮음", "옮김"
 
 // 표제지 맨 아래 출판사 이름(로고 대신 글자). 비우면 찍지 않습니다.
-#let publisher-mark = "PUBLISHER"
+#let publisher-mark = ""        // 출판사가 정해지면 적습니다
 
 
 // ----- 판권면 -----
 
 // 판권면 맨 위에 넣는 안내 문장. 비우면 찍지 않습니다.
-#let colophon-notice = "이 책의 예제는 모두 가상의 자료입니다."
+#let colophon-notice = "이 책의 인물과 살림 숫자는 모두 가상입니다. 공개 통계와 역사 사건은 출처를 밝혀 실었습니다.\n이 책은 특정 금융상품을 권하거나 사고팔 때를 말하지 않습니다."
 
 // 판권면 항목 (항목 이름, 값). 값이 "" 이면 그 줄을 생략합니다. auto 는 _quarto.yml 의 author.
 // 줄을 더하거나 빼거나 순서를 바꿔도 됩니다. 두 묶음 사이에는 빈 줄이 하나 들어갑니다.
 #let colophon-items = (
-  ("발행일", "0000년 0월 0일"),
-  ("지은이", auto),
-  ("디자인", "디자인한 사람"),
-  ("편집", "편집한 사람"),
-  ("발행처", "출판사 이름"),
-  ("출판등록", "제000-0000-000호 (0000년 00월 00일)"),
-  ("주소", "출판사 주소"),
-  ("대표전화", "000-0000-0000"),
-  ("홈페이지", "www.example.com"),
+  // 아직 정하지 않은 항목은 "" 로 두어 찍지 않습니다. 정해지면 값을 적습니다.
+  ("발행일", ""),
+  ("지은이", "이준유 with Claude.ai"),
+  ("디자인", ""),
+  ("편집", ""),
+  ("발행처", ""),
+  ("출판등록", ""),
+  ("주소", ""),
+  ("대표전화", ""),
+  ("홈페이지", ""),
 )
 #let colophon-contact-items = (
-  ("문의", "contact\@example.com"),
-  ("저자 홈페이지", "example.com"),
+  ("문의", ""),
+  ("저자 홈페이지", ""),
   ("글꼴", "IBM Plex Sans KR, 고운 바탕, IBM Plex Mono (SIL Open Font License 1.1)"),
 )
 
 // 저작권 표시: "ⓒ 저작권자 연도" 다음 줄에 저작권 문구. 저작권자를 비우면 ⓒ 줄을 찍지 않습니다.
 #let copyright-holder = auto     // auto 면 _quarto.yml 의 author
-#let copyright-year = "0000"
+#let copyright-year = "2026"
 #let copyright-text = "본 책 내용의 전부 또는 일부를 재사용하려면\n반드시 저작권자의 동의를 받으셔야 합니다."
 
 
@@ -67,9 +68,9 @@
 
 // 위쪽 세 칸의 원칙 (제목, 설명). 비우면 () 로 둡니다. 칸 수는 1~3개를 권합니다.
 #let making-principles = (
-  ("원칙 하나", "첫째 원칙을 한두 문장으로 설명합니다."),
-  ("원칙 둘", "둘째 원칙을 한두 문장으로 설명합니다."),
-  ("원칙 셋", "셋째 원칙을 한두 문장으로 설명합니다."),
+  ("가상의 살림, 실제 통계", "현우와 수아의 살림은 가상이고, 그림에 쓴 경제 통계는 공개 자료에서 출처를 밝혀 가져왔습니다."),
+  ("종목을 말하지 않습니다", "이론은 세상이 움직이는 방식을 설명하는 데만 쓰고, 상품 이름과 사고팔 때는 쓰지 않았습니다."),
+  ("사람이 확인합니다", "AI가 쓴 초안은 지은이가 숫자와 출처를 대조하고 고쳐서 확정했습니다."),
 )
 
 // 단계 목록. 번호는 순서대로 자동으로 붙습니다.
@@ -81,19 +82,19 @@
 #let making-loop-note = "기준에 이를 때까지 되풀이"
 #let making-steps = (
   (name: "기획", who: "지은이", what: "주제, 장 구성, 집필 규칙", tag: "사람", kind: "human"),
-  (name: "계획", who: "도구 이름", what: "장을 나누어 맡김", kind: "gray"),
-  (name: "원고 작성", who: "도구 이름", what: "장 원고와 예제", loop: true),
+  (name: "계획", who: "Claude.ai", what: "장을 나누어 맡김", kind: "gray"),
+  (name: "원고 작성", who: "Claude.ai", what: "장 원고와 예제", loop: true),
   (name: "자동 검사", who: "check_chapter.py", what: "금지 표현, 문체, 캡션", loop: true),
-  (name: "원고 검토", who: "검토한 사람", what: "사실 관계와 설명의 빈틈", loop: true),
-  (name: "디자인", who: "도구 이름", what: "개념도(SVG), 판형, 쪽 디자인", kind: "gray"),
+  (name: "원고 검토", who: "지은이", what: "사실 관계, 출처, 설명의 빈틈", loop: true),
+  (name: "디자인", who: "Claude.ai", what: "통계 그래프와 개념도(SVG), 판형, 쪽 디자인", kind: "gray"),
   (name: "렌더", who: "GitHub", what: "원고 보관과 PDF 자동 생성", kind: "light"),
   (name: "편집과 수정", who: "지은이", what: "전체 원고를 읽고 고쳐서 확정", tag: "사람", kind: "human"),
 )
 
 // 단계 목록 아래 작은 글씨 안내. 비우면 찍지 않습니다.
-#let making-note = "잘못이 보이면 알려 주세요(contact\@example.com)."
+#let making-note = ""            // 문의처가 정해지면 적습니다. 예: "잘못이 보이면 알려 주세요(contact\@example.com)."
 // 쪽 맨 아래 가운데 한 줄. 비우면 찍지 않습니다.
-#let making-closing = "책을 맺는 한 줄을 적습니다."
+#let making-closing = "숫자를 읽는 습관이 두 사람의 살림을 지킵니다."
 
 
 // ----- 분책 (두 권으로 나누어 제본할 때만) -----

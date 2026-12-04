@@ -1,4 +1,17 @@
-# 책 틀 (Quarto 교재 템플릿)
+# 살림의 경제학
+
+**「살림의 경제학: 금리와 환율, 경기로 읽는 두 사람의 첫 10년」** 원고 저장소입니다. 청년과 신혼부부를 위한 경제 교양서(B5, 흑백, 약 370쪽 예상)이고, 이준유 with Claude.ai 지음입니다.
+
+- 구성: 3부 11장과 부록 3개. 장 목록은 `book/_quarto.yml`에 있습니다.
+- 코드를 실행하지 않는 책입니다. 통계 그래프와 개념도는 미리 SVG로 만들어 넣습니다.
+- 문체, 자료, 쓰지 않을 말의 규칙은 `book/WRITING_GUIDE.md`에 있습니다.
+- 작업 순서: 브랜치를 만들어 고치고 → 풀 리퀘스트(PR)를 엽니다 → PR에서 렌더 검사가 성공하면 → main에 병합합니다. 병합하면 PDF가 `book-rendered` 브랜치에 올라갑니다.
+
+아래는 이 저장소를 만든 템플릿(book-template)의 설명입니다.
+
+---
+
+## 책 틀 (Quarto 교재 템플릿)
 
 한국어 교재를 **HTML과 인쇄용 PDF(B5, 흑백)** 로 만드는 빈 틀입니다. 원고는 마크다운(`.qmd`)으로 쓰고, GitHub에 올리면 자동으로 PDF가 만들어집니다.
 
@@ -11,13 +24,13 @@
 
 1. **저장소 만들기**: GitHub에서 이 저장소 화면의 초록색 **Use this template** 버튼 → **Create a new repository**. 새 저장소 이름을 정합니다.
 2. **책 정보 고치기**: `book/_quarto.yml` 맨 위의 `title`(제목), `subtitle`(부제), `author`(지은이)를 고칩니다. 그다음 `book/typst/book-info.typ`에서 표제지, 판권면(발행일, 출판사 등), 제작 과정 쪽을 고칩니다. 값을 `""`로 비우면 그 줄은 PDF에 찍히지 않습니다.
-3. **장 목록 고치기**: `book/_quarto.yml`의 `chapters:` 목록에 부와 장 파일을 적습니다. 견본 장(`chapters/01_sample.qmd`, `02_sample.qmd`)과 견본 부록(`appendices/a_sample.qmd`)은 고쳐 쓰거나 지웁니다.
+3. **장 목록 고치기**: `book/_quarto.yml`의 `chapters:` 목록에 부와 장 파일을 적습니다. 견본 장과 견본 부록은 `book/_samples/`에 참고용으로 옮겨 두었습니다(렌더되지 않습니다).
 4. **원고 쓰기**: `book/WRITING_GUIDE.md`(문체와 디자인 규칙)를 먼저 읽고, 견본 장을 복사해서 씁니다. 다 쓴 장은 검사합니다.
    ```
    python3 book/tools/check_chapter.py book/chapters/*.qmd
    ```
    "0건"이 나오면 통과입니다.
-5. **올리기**: 고친 내용을 GitHub에 올리거나(push) 풀 리퀘스트를 병합하면, GitHub Actions가 자동으로 HTML과 PDF를 만듭니다(몇 분 걸립니다).
+5. **올리기**: 풀 리퀘스트를 열면 GitHub Actions가 렌더가 되는지 검사합니다. main에 병합하면 HTML과 PDF를 만들어 `book-rendered` 브랜치에 올립니다(몇 분 걸립니다).
 
 ## 결과 PDF 받는 곳
 
@@ -60,7 +73,7 @@
    ```
    ggplot2
    ```
-2. `book/_quarto.yml`의 `chapters` 목록에서 `# - chapters/99_code_sample.qmd` 줄의 `# `를 지워 견본 장을 넣고, 렌더 결과를 확인합니다. 확인한 뒤에는 그 줄을 다시 지우고 실제 장을 씁니다.
+2. 코드 견본 장(`99_code_sample.qmd`)은 이 저장소에서 지웠습니다. 필요하면 book-template 저장소에서 가져와 `chapters` 목록에 넣고 렌더 결과를 확인합니다.
 3. 장 맨 앞 setup 코드 상자에서 `source("../R/helpers.R")`로 도우미를 불러옵니다. 그림의 흑백 모양(`theme_book()`, `book_colors`)과 퀴즈 정답 도우미(`ans()`, `print_answers()`)가 들어 있습니다.
 4. (선택) `_quarto.yml` 맨 아래 `execute:` 블록의 `#`를 지워 경고 문구를 숨깁니다.
 5. 내 컴퓨터에서 렌더하려면 R과 RStudio, 그리고 같은 패키지를 설치합니다.
@@ -71,7 +84,7 @@
    ```
    matplotlib
    ```
-2. `book/_quarto.yml`의 `chapters` 목록에서 `# - chapters/99_code_sample_python.qmd` 줄의 `# `를 지워 견본 장을 확인합니다.
+2. 코드 견본 장(`99_code_sample_python.qmd`)은 이 저장소에서 지웠습니다. 필요하면 book-template 저장소에서 가져옵니다.
 3. 장 맨 앞 setup 코드 상자에서 `python/book_helpers.py`를 불러옵니다(견본 장 참고). 흑백 그림 모양(`use_book_style()`)과 정답 도우미(`ans()`, `print_answers()`)가 들어 있습니다.
 4. 한 장에는 한 언어만 씁니다(R 장과 Python 장을 섞는 것은 됩니다).
 
@@ -95,7 +108,8 @@ README.md                    이 문서
 book/
   _quarto.yml                책 설정(제목, 장 목록, 출력 형식)
   index.qmd                  머리말
-  chapters/                  장 원고 (01_sample.qmd, 02_sample.qmd, 코드 견본 99_*.qmd)
+  chapters/                  장 원고 (01_news.qmd ~ 11_weekly_report.qmd)
+  _samples/                  템플릿 견본 장과 견본 부록(참고용, 렌더되지 않음)
   appendices/                부록 원고
   figures/                   개념도 SVG (make_figures.py가 만든다)
   typst/book-info.typ        책 정보(표제지, 판권면, 제작 과정, 분책)

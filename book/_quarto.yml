@@ -11,26 +11,37 @@ project:
     - fonts
 
 book:
-  title: "책 제목"
-  subtitle: "부제를 적는 자리"
-  author: "지은이 이름"
+  title: "살림의 경제학"
+  subtitle: "금리와 환율, 경기로 읽는 두 사람의 첫 10년"
+  author: "이준유"
   date: today
   language: ko
   chapters:
     - index.qmd
-    - part: "1부. 부 제목"
+    - part: "1부. 경제 숫자 읽기"
       chapters:
-        - chapters/01_sample.qmd                    # 1장 견본 장 하나
-        - chapters/02_sample.qmd                    # 2장 견본 장 둘
-        # 코드 실행 견본 장. 코드를 쓰는 책에서만 아래 줄 가운데 하나의 # 를 지운다
-        # (README의 "코드를 쓰는 책으로 바꾸기"). R 책은 첫째 줄, Python 책은 둘째 줄.
-        # - chapters/99_code_sample.qmd
-        # - chapters/99_code_sample_python.qmd
+        - chapters/01_news.qmd                      # 1장 경제 뉴스를 우리 집 말로 읽기
+        - chapters/02_interest.qmd                  # 2장 금리: 돈의 가격
+        - chapters/03_prices.qmd                    # 3장 물가: 월급의 진짜 크기
+        - chapters/04_dollar.qmd                    # 4장 미국 달러와 환율
+    - part: "2부. 경기와 시장의 파도"
+      chapters:
+        - chapters/05_cycle.qmd                     # 5장 경기의 리듬
+        - chapters/06_crowd.qmd                     # 6장 사람의 마음이 만드는 파도
+        - chapters/07_crises.qmd                    # 7장 거품과 위기의 역사: 미국과 한국
+    - part: "3부. 우리 집 돈 계획"
+      chapters:
+        - chapters/08_assets.qmd                    # 8장 자산의 지도
+        - chapters/09_before_investing.qmd          # 9장 투자를 시작하기 전에
+        - chapters/10_home.qmd                      # 10장 집, 그리고 우리 집 계획
+        - chapters/11_weekly_report.qmd             # 11장 AI와 함께 쓰는 우리 집 경제 주간 보고서
     # 부록: Quarto의 appendices는 책 맨 끝에만 붙으므로, "부록" 부의 번호 없는 장({.unnumbered})으로 넣는다.
-    # 두 권으로 나누는 책이면 권마다 끝에 "부록" 부를 하나씩 둘 수 있다.
+    # 퀴즈 정답은 장마다 끝에 두므로 정답 부록은 따로 두지 않는다.
     - part: "부록"
       chapters:
-        - appendices/a_sample.qmd                   # 부록 A. 견본 부록
+        - appendices/a_glossary.qmd                 # 부록 A. 용어집
+        - appendices/b_data_sources.qmd             # 부록 B. 데이터 찾는 곳
+        - appendices/c_report_templates.qmd         # 부록 C. 주간 보고서 양식과 지시문
 
 format:
   html:
