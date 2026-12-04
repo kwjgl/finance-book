@@ -239,8 +239,8 @@ def shade_of(v):
     return WHITE, K100
 
 
-def fig_table(ret, years, name):
-    fig, ax = plt.subplots(figsize=(WIDTH, 4.1))
+def fig_table(ret, years, name, legend=True):
+    fig, ax = plt.subplots(figsize=(WIDTH, 3.55 if legend else 3.1))
     n = len(years)
     ax.set_xlim(0, n)
     ax.set_ylim(len(ASSETS), -0.9)
@@ -257,6 +257,10 @@ def fig_table(ret, years, name):
     for r in range(len(ASSETS)):
         ax.text(-0.08, r + 0.5, f"{r + 1}위", ha="right", va="center", fontsize=7.2, color=K70)
     ax.set_xlim(-0.45, n)
+    if not legend:
+        ax.set_ylim(7.05, -0.9)
+        save(fig, name, SRC_ALL)
+        return
     # 명암 안내(그림 아래)
     keys = [(K70, "20% 이상"), (K40, "10~20%"), (K15, "0~10%"), (WHITE, "0% 미만")]
     x = 0.0
@@ -526,7 +530,7 @@ def main(verbose=False):
     us_usd, fxr, cpi = extra_annual(s)
     if verbose:
         report(ret, s)
-    fig_table(ret, list(range(2006, 2016)), "ch08-table-a")
+    fig_table(ret, list(range(2006, 2016)), "ch08-table-a", legend=False)
     fig_table(ret, list(range(2016, 2026)), "ch08-table-b")
     fig_growth(ret, cpi)
     fig_ranks(ret)
