@@ -44,10 +44,10 @@
     block(breakable: true, width: 100%, above: 1.2em, below: 1.2em, radius: 5pt,
       stroke: (paint: ink, thickness: 0.8pt, dash: "dotted"), inset: (x: 10pt, y: 9pt), inner)
   } else if kind == "quiz" {
-    // 이중선: 바깥 선과 안쪽 선
+    // 이중선: 바깥 선과 안쪽 선. 퀴즈와 정답은 양쪽 정렬을 끈다(OX 괄호가 다음 줄로 내려갈 때 앞 줄이 벌어지지 않게).
     block(breakable: true, width: 100%, above: 1.2em, below: 1.2em, radius: 5pt,
       stroke: 0.6pt + ink, inset: 2.2pt,
-      block(width: 100%, radius: 3pt, stroke: 0.6pt + ink, inset: (x: 9pt, y: 8pt), inner))
+      block(width: 100%, radius: 3pt, stroke: 0.6pt + ink, inset: (x: 9pt, y: 8pt), { set par(justify: false); inner }))
   } else if kind == "def" {
     // 굵은 실선
     block(breakable: true, width: 100%, above: 1.2em, below: 1.2em, radius: 5pt,
