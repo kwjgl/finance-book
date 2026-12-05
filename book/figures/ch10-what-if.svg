@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" width="640" height="470" role="img">
+<title>'만약에' 시나리오 네 가지</title>
+<desc>네 칸 표. 금리 급등: 전세자금대출 금리가 연 4%에서 6%로 오르면 월 이자 60만 원이 90만 원으로 늘어납니다. 실직: 한 사람의 소득이 끊기면 월 소득 660만 원이 340만 원 또는 320만 원으로 줄고, 필수 지출 220만 원은 낼 수 있습니다. 물가 급등: 물가를 따라 움직이는 지출 250만 원이 1년에 6% 오르면 월 15만 원이 늘어납니다. 환율 급등: 원/달러 환율이 1,200원에서 1,400원으로 오르면 달러로 사는 물건값이 약 17% 오릅니다. 칸마다 아래에 미리 해 둘 일을 적었습니다.</desc>
+<rect x="0" y="0" width="640" height="470" fill="#ffffff"/>
+<rect x="15" y="15" width="300" height="205" rx="8" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<rect x="15" y="15" width="300" height="54" rx="8" fill="#d9d9d9" stroke="#000000" stroke-width="1.4"/>
+<rect x="16" y="55" width="298" height="14" rx="0" fill="#d9d9d9"/>
+<line x1="15" y1="69" x2="315" y2="69" stroke="#000000" stroke-width="1.4"/>
+<text x="29" y="40" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="#000000">금리 급등</text>
+<text x="29" y="59" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4d4d4d">전세자금대출 연 4% → 6%</text>
+<text x="29" y="93" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#000000">우리 집에 오는 일</text>
+<text x="29" y="113" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">월 이자 60만 원 → 90만 원</text>
+<text x="29" y="130" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">한 달 30만 원 더 냄</text>
+<line x1="29" y1="150" x2="301" y2="150" stroke="#999999" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="29" y="172" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#000000">미리 할 일</text>
+<text x="29" y="192" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#4d4d4d">금리 +2%p를 견디는 상환액인지</text>
+<text x="29" y="209" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#4d4d4d">미리 계산해 두기</text>
+<rect x="325" y="15" width="300" height="205" rx="8" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<rect x="325" y="15" width="300" height="54" rx="8" fill="#d9d9d9" stroke="#000000" stroke-width="1.4"/>
+<rect x="326" y="55" width="298" height="14" rx="0" fill="#d9d9d9"/>
+<line x1="325" y1="69" x2="625" y2="69" stroke="#000000" stroke-width="1.4"/>
+<text x="339" y="40" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="#000000">실직</text>
+<text x="339" y="59" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4d4d4d">한 사람의 소득이 끊김</text>
+<text x="339" y="93" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#000000">우리 집에 오는 일</text>
+<text x="339" y="113" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">월 소득 660만 원 → 340만 원(또는 320만 원)</text>
+<text x="339" y="130" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">필수 지출 220만 원은 낼 수 있음</text>
+<line x1="339" y1="150" x2="611" y2="150" stroke="#999999" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="339" y="172" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#000000">미리 할 일</text>
+<text x="339" y="192" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#4d4d4d">비상금 6개월 치 채우기</text>
+<text x="339" y="209" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#4d4d4d">고용보험과 실업급여 조건 알아 두기</text>
+<rect x="15" y="245" width="300" height="205" rx="8" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<rect x="15" y="245" width="300" height="54" rx="8" fill="#d9d9d9" stroke="#000000" stroke-width="1.4"/>
+<rect x="16" y="285" width="298" height="14" rx="0" fill="#d9d9d9"/>
+<line x1="15" y1="299" x2="315" y2="299" stroke="#000000" stroke-width="1.4"/>
+<text x="29" y="270" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="#000000">물가 급등</text>
+<text x="29" y="289" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4d4d4d">물가상승률 연 6%</text>
+<text x="29" y="323" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#000000">우리 집에 오는 일</text>
+<text x="29" y="343" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">물가 따라 움직이는 지출 250만 원</text>
+<text x="29" y="360" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">1년 뒤 한 달 15만 원 더 듦</text>
+<line x1="29" y1="380" x2="301" y2="380" stroke="#999999" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="29" y="402" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#000000">미리 할 일</text>
+<text x="29" y="422" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#4d4d4d">선택 지출 목록을 미리 정하기</text>
+<text x="29" y="439" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#4d4d4d">고정비(통신, 보험) 다시 보기</text>
+<rect x="325" y="245" width="300" height="205" rx="8" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<rect x="325" y="245" width="300" height="54" rx="8" fill="#d9d9d9" stroke="#000000" stroke-width="1.4"/>
+<rect x="326" y="285" width="298" height="14" rx="0" fill="#d9d9d9"/>
+<line x1="325" y1="299" x2="625" y2="299" stroke="#000000" stroke-width="1.4"/>
+<text x="339" y="270" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="#000000">환율 급등</text>
+<text x="339" y="289" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4d4d4d">원/달러 1,200원 → 1,400원</text>
+<text x="339" y="323" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#000000">우리 집에 오는 일</text>
+<text x="339" y="343" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">달러로 사는 물건값 약 17% 오름</text>
+<text x="339" y="360" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">직구, 해외여행, 수입 물가로 번짐</text>
+<line x1="339" y1="380" x2="611" y2="380" stroke="#999999" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="339" y="402" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#000000">미리 할 일</text>
+<text x="339" y="422" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#4d4d4d">달러로 낼 큰돈은 일정을 미리 보기</text>
+<text x="339" y="439" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#4d4d4d">물가 칸과 함께 대비</text>
+<text x="625" y="466" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#4d4d4d">숫자는 가상의 예</text>
+</svg>

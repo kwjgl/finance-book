@@ -1,0 +1,10 @@
+{
+ "fetched": "2026-12-04",
+ "name": "4.4.1.1. 주택매매가격지수(KB) / 아파트",
+ "org": "한국은행 경제통계시스템",
+ "rows": 491,
+ "series": "901Y062 P63AC",
+ "source": "ECOS",
+ "unit": "2026.01=100",
+ "url": "https://ecos.bok.or.kr"
+}
