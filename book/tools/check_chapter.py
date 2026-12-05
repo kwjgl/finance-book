@@ -10,7 +10,8 @@
 고친 뒤 다시 실행해 줄어드는지 본다. 판단이 필요한 항목(개념도가 필요한 곳, 사족 등)은 사람이 읽고 정한다.
 
 검사는 모든 장에 하는 것과, 실행할 코드 상자({r} 또는 {python})가 있는 장에만 하는 것으로 나뉜다.
-  모든 장: 금지 표현, 다른 강의 용어, 해라체와 해요체, 지시문, 캡션 사족, 색 이름, 상자 제목 첫 낱말, 장면 소개, 장 제목 꼴
+  모든 장: 금지 표현, 다른 강의 용어, 해라체와 해요체, 지시문, 캡션 사족, 색 이름, 상자 제목 첫 낱말, 장면 소개, 장 제목 꼴,
+          꾸밈 기호와 괄호 뒤 조사(은/는, 이/가 등)
   코드가 있는 장만: 코드 줄 너비, 직접 쓴 색, 그림 속 한글, 도우미 불러오기와 정답 모음(아래 R_REQUIRED, PY_REQUIRED)
 부록처럼 번호 없는 장({.unnumbered})은 장 제목 꼴 검사를 하지 않는다.
 """
@@ -20,7 +21,7 @@ import unicodedata
 from collections import Counter
 
 BANNED = ["갈린", "흐른", "걷는", "첫걸음", "여정", "핵심은", "가운데점", "·", "∙", "•", "길잡이", "뼈대", "토대", "발판", "징검다리", "밑거름",
-          "녹아 있", "맞닿", "아우른", "되새긴", "스며든", "비로소", "탄탄", "차근차근", "한층", "살펴보자", "알아보자"]
+          "녹아 있", "맞닿", "아우른", "되새긴", "스며든", "비로소", "탄탄", "차근차근", "한층", "살펴보자", "알아보자", "지은이 계산", "몇 년 간"]
 SENTENCE_FILLER = ["(검은 점", "음영 친", "번호를 붙", "분석 단위입니다", "나타냈습니다", "보여 줍니다)"]
 # 본문에 쓰면 안 되는 이름(실존 회사, 상품 등). 책에 맞게 채운다. 예: ["어느회사", "어느상품"]
 FORBIDDEN_NAMES = ["시투", "시나리오 투자법"]
@@ -41,6 +42,70 @@ HASIO = re.compile(r"[가-힣](시오|십시오)[.?!]?")   # 문제 지시문은
 QUIZ_Q = re.compile(r"^(\*\*\(?\d+\)?\.?\*\*|\d+\.)\s.*[가-힣]\?\s*$")   # 문항이 "~는가?", "~은?"처럼 물음으로 끝남
 PLAIN_STYLE = re.compile(r"[가-힣](?<!니)(?<!시)다\.(?=\s|$)")   # "~이다." "~한다." 같은 해라체(입니다, 합시다는 제외)
 
+
+# ---- 조사 검사: 굵은 글씨, 따옴표, 괄호, 그림 참조 뒤의 은/는, 이/가, 을/를, 과/와, 으로/로 ----
+# 2026-12-05 「살림의 경제학」에서 "**2장 금리: 돈의 가격**는"처럼 꾸밈 기호 뒤 조사가 틀린 일이 있어 더했다.
+# 괄호는 괄호 앞 낱말을 기준으로 본다("물가(월평균)가" → "물가"+가). 영문 약어(NBER, R-ONE)는 읽는 법에 따라
+# 달라서 검사하지 않는다(사람이 확인).
+JOSA_PAIR = {"은": 1, "는": 0, "이": 1, "가": 0, "을": 1, "를": 0, "과": 1, "와": 0}
+JOSA_AFTER_MARK = re.compile(r'(\*\*|\*|"|”|’|」|』|\)|\]|`)(으로|은|는|이|가|을|를|과|와|로)(?=[\s,.!?)]|$)')
+DIGIT_BATCHIM = {"0": 1, "1": 1, "2": 0, "3": 1, "4": 0, "5": 0, "6": 1, "7": 1, "8": 1, "9": 0}
+
+
+def _batchim(ch):
+    """한글 글자의 받침: None(한글 아님), 0(없음), 8(ㄹ), 그 밖의 숫자(있음)."""
+    o = ord(ch) - 0xAC00
+    return None if not 0 <= o < 11172 else o % 28
+
+
+def _josa_wrong(josa, b):
+    if josa in ("로", "으로"):
+        return (josa == "로" and b not in (0, 8)) or (josa == "으로" and b in (0, 8))
+    return (JOSA_PAIR[josa] == 1) != (b != 0)
+
+
+def josa_problems(ln):
+    """꾸밈 기호 뒤 조사가 앞 글자 받침과 안 맞는 곳. 괄호가 끼면 괄호 앞 낱말과 괄호 안 끝 글자
+    가운데 어느 쪽으로 읽어도 틀릴 때만 알린다("물가(월평균)가", "국고채(3년)을" 둘 다 통과)."""
+    out = []
+    for m in JOSA_AFTER_MARK.finditer(ln):
+        k = m.start(1)
+        cands = []                        # 조사가 붙을 수 있는 글자 후보
+        while k >= 0:
+            ch = ln[k]
+            if ch == ")":
+                if k > 0:
+                    cands.append(ln[k - 1])   # 괄호 안 끝 글자
+                depth = 0
+                while k >= 0:
+                    if ln[k] == ")":
+                        depth += 1
+                    elif ln[k] == "(":
+                        depth -= 1
+                        if depth == 0:
+                            break
+                    k -= 1
+                k -= 1
+                continue
+            if ch in '*"”’」』]`[':
+                k -= 1
+                continue
+            break
+        if k >= 0:
+            cands.append(ln[k])
+        verdicts = []
+        if not cands or (_batchim(cands[-1]) is None and cands[-1] not in DIGIT_BATCHIM):
+            continue                      # 앞 낱말이 영문이나 기호(ETF, 15.4%)면 읽는 법을 알 수 없어 건너뛴다
+        for c in cands:
+            bt = _batchim(c)
+            if bt is None and c in DIGIT_BATCHIM:
+                bt = DIGIT_BATCHIM[c]
+                bt = 0 if bt == 0 else (8 if c in "178" else 1)   # 일, 칠, 팔은 ㄹ 받침
+            if bt is not None:
+                verdicts.append(_josa_wrong(m.group(2), bt))
+        if verdicts and all(verdicts):
+            out.append(ln[max(0, k - 15):m.end() + 2].strip())
+    return out
 
 def width(s):
     return sum(2 if unicodedata.east_asian_width(ch) in "WF" else 1 for ch in s)
@@ -109,6 +174,10 @@ def check(path):
             found.append((no, "그림 참조 꼴([@fig-…]조사)", ln.strip()[:60]))
         if ln.lstrip().startswith("|") and re.search(r"\([^()\s|,]{1,6} [^()\s|,]{1,6}\)", ln):
             found.append((no, "표 괄호 안 띄어쓰기(&nbsp;로)", ln.strip()[:60]))
+        for frag in josa_problems(ln):
+            found.append((no, "조사 의심(받침과 안 맞음)", frag[:60]))
+        if re.search(r"\\@", ln):
+            found.append((no, "메일 주소 \\@(그대로 찍힘)", ln.strip()[:60]))
         if re.search(r"맞으면\s*O.*틀리면\s*X", ln):
             found.append((no, "퀴즈 풀이 안내 문구(지움)", ln.strip()[:60]))
         for w in AVOID_TERMS:
