@@ -145,6 +145,18 @@
   after-part or before-part
 }
 
+// 표 칸의 글자만 뽑는다(표 정렬 판단용).
+#let tbl-plain(c) = {
+  if type(c) == str { c }
+  else if type(c) == content {
+    if c.has("text") { c.text }
+    else if c.has("children") { (c.children.map(tbl-plain) + ("",)).join() }
+    else if c.has("body") { tbl-plain(c.body) }
+    else { " " }
+  } else { "" }
+}
+#let tbl-sentence-cols = state("tbl-sentence-cols", ())
+
 #let book(
   title: "", subtitle: "", author: "", date: "", lang: "ko",
   main-color: ink, outline-depth: 3, body,
@@ -159,6 +171,9 @@
   // 한글 줄바꿈을 어절(띄어쓰기) 단위로: Typst는 한글을 글자 사이에서도 끊으므로, 띄어쓰기로 나뉜 덩어리를 한 상자로 묶어 중간에서 끊기지 않게 한다.
   // 한글이 든 덩어리만 묶는다. 모든 덩어리를 묶으면 수식 안의 글자까지 상자에 들어가 루트, 윗줄(x̄), 기울임이 깨진다.
   show regex("\\S*\\p{Hangul}\\S*"): box
+  // OX 문항의 답 괄호 "( )": "( O / X )"로 바꿔 오른쪽 끝에 붙이고, 줄에 자리가 모자라면 괄호째 다음 줄 오른쪽으로 내린다.
+  // 괄호 묶음 앞 최소 간격 1.5em. 단어 잇기(wj)로 괄호가 쪼개지거나 다음 줄 왼쪽에 붙지 않게 한다.
+  show regex("\\(\\s\\)"): it => [ #box(width: 1.5em)#sym.wj#h(1fr)#sym.wj#box[(#h(0.6em)O#h(0.5em)/#h(0.5em)X#h(0.6em))]]
   set par(leading: 0.98em, spacing: 1.3em, justify: true)
   set list(marker: ([•], [–]), indent: 0.5em, body-indent: 0.7em)
   set enum(indent: 0.5em, body-indent: 0.7em)
@@ -185,6 +200,49 @@
     if rows <= 12 { block(breakable: false, it) } else { it }
   }
   show table: set par(leading: 0.75em, justify: false)
+  // 표 정렬: 문장이 들어가는 열(본문 칸 글 길이 평균이 12자 이상)은 왼쪽 맞춤 + 양쪽 정렬,
+  // 개념 이름, 숫자처럼 짧은 열과 머리행은 가운데 정렬. 좁은 칸에서 낱말 사이가 크게 벌어지면
+  // 열 너비(구분선 줄표 수)를 다시 나누거나 글을 줄여 한 줄에 들어가게 한다(WRITING_GUIDE "표 규칙").
+  show table: it => {
+    let nc = if type(it.columns) == array { it.columns.len() } else if type(it.columns) == int { it.columns } else { 1 }
+    let cells = it.children.filter(c => c.func() == table.cell)
+    let total = range(nc).map(_ => 0)
+    let count = range(nc).map(_ => 0)
+    let i = 0
+    for c in cells {
+      if i >= nc {                      // 머리행(첫 nc칸)은 세지 않는다
+        let col = calc.rem(i, nc)
+        total.at(col) += str(tbl-plain(c.body)).clusters().len()
+        count.at(col) += 1
+      }
+      i += 1
+    }
+    tbl-sentence-cols.update(range(nc).map(k => count.at(k) > 0 and total.at(k) / count.at(k) >= 12))
+    it
+  }
+  show table.cell: it => context {
+    let cols = tbl-sentence-cols.get()
+    if it.y > 0 and it.x < cols.len() and cols.at(it.x) {
+      set align(left)
+      // 양쪽 정렬은 한 줄에 낱말이 넉넉할 때(줄마다 평균 24자 이상, 곧 넓은 칸)만 한다. 좁은 칸에서 낱말 두세 개로
+      // 줄을 채우면 낱말 사이가 크게 벌어지기 때문이다. 숫자를 늘어놓은 칸(숫자가 글자의 12% 넘게)도 하지 않는다.
+      layout(size => {
+        let t = str(tbl-plain(it.body))
+        let ch = t.clusters()
+        let digits = ch.filter(c => c.match(regex("[0-9]")) != none).len()
+        let lead = 0.75em.to-absolute()
+        let one = measure([가]).height
+        let h = measure(block(width: size.width, { set par(justify: false); it.body })).height
+        let lines = calc.max(1, calc.round((h + lead) / (one + lead)))
+        let j = lines >= 2 and ch.len() / lines >= 24 and (ch.len() == 0 or digits / ch.len() <= 0.12)
+        { set par(justify: j); it }
+      })
+    } else {
+      set align(center)
+      it
+    }
+  }
+
   show heading: set par(justify: false)
   show figure.caption: set par(justify: false)
   show link: set text(fill: ink)
