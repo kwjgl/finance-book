@@ -1,0 +1,10 @@
+{
+ "fetched": "2026-12-04",
+ "name": "1.5.1.4. 증시주변자금동향 / 투자자 예탁금",
+ "org": "한국은행 경제통계시스템",
+ "rows": 342,
+ "series": "901Y056 S23A",
+ "source": "ECOS",
+ "unit": "원",
+ "url": "https://ecos.bok.or.kr"
+}

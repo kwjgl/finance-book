@@ -109,6 +109,8 @@ def check(path):
             found.append((no, "그림 참조 꼴([@fig-…]조사)", ln.strip()[:60]))
         if ln.lstrip().startswith("|") and re.search(r"\([^()\s|,]{1,6} [^()\s|,]{1,6}\)", ln):
             found.append((no, "표 괄호 안 띄어쓰기(&nbsp;로)", ln.strip()[:60]))
+        if re.search(r"맞으면\s*O.*틀리면\s*X", ln):
+            found.append((no, "퀴즈 풀이 안내 문구(지움)", ln.strip()[:60]))
         for w in AVOID_TERMS:
             if w in ln:
                 found.append((no, "다른 강의 용어", f"'{w}': {ln.strip()[:60]}"))

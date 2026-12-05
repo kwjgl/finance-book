@@ -1,0 +1,10 @@
+{
+ "fetched": "2026-12-04",
+ "name": "1.5.1.2. 주식시장(월,년) / KOSPI_거래대금",
+ "org": "한국은행 경제통계시스템",
+ "rows": 262,
+ "series": "901Y014 1060000",
+ "source": "ECOS",
+ "unit": "천원",
+ "url": "https://ecos.bok.or.kr"
+}

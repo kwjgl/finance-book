@@ -87,8 +87,6 @@ $$ {#eq-mean}
 
 ### OX 문제 {.unnumbered}
 
-맞으면 O, 틀리면 X를 쓰세요.
-
 ::: {.callout-caution title="퀴즈: OX"}
 **1.** 정의 상자는 굵은 실선으로 그립니다. ( )
 
