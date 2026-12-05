@@ -45,7 +45,7 @@
   ("홈페이지", "www.kyobobook.co.kr"),
 )
 #let colophon-contact-items = (
-  ("문의", "koinobia.admin\@gmail.com"),
+  ("문의", "koinobia.admin@gmail.com"),
   ("저자 홈페이지", "koinobia.com"),
 )
 
