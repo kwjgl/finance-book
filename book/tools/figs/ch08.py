@@ -220,7 +220,7 @@ def cycle_returns(s=None):
 # ---------------------------------------------------------------------------------------------
 # 그림
 # ---------------------------------------------------------------------------------------------
-SRC_ALL = ECOS + "(한국부동산원 아파트 지수 포함), FRED(OECD 미국 주가지수). 지은이 계산"
+SRC_ALL = ECOS + "(한국부동산원 아파트 지수 포함), FRED(OECD 미국 주가지수)"
 
 
 def fmt(v):
@@ -239,8 +239,10 @@ def shade_of(v):
     return WHITE, K100
 
 
-def fig_table(ret, years, name):
-    fig, ax = plt.subplots(figsize=(WIDTH, 4.1))
+def fig_table(ret, years, name, legend=True, ax=None):
+    standalone = ax is None
+    if standalone:
+        fig, ax = plt.subplots(figsize=(WIDTH, 3.55 if legend else 3.1))
     n = len(years)
     ax.set_xlim(0, n)
     ax.set_ylim(len(ASSETS), -0.9)
@@ -257,6 +259,11 @@ def fig_table(ret, years, name):
     for r in range(len(ASSETS)):
         ax.text(-0.08, r + 0.5, f"{r + 1}위", ha="right", va="center", fontsize=7.2, color=K70)
     ax.set_xlim(-0.45, n)
+    if not legend:
+        ax.set_ylim(7.05, -0.9)
+        if standalone:
+            save(fig, name, SRC_ALL)
+        return
     # 명암 안내(그림 아래)
     keys = [(K70, "20% 이상"), (K40, "10~20%"), (K15, "0~10%"), (WHITE, "0% 미만")]
     x = 0.0
@@ -266,7 +273,15 @@ def fig_table(ret, years, name):
         x += 1.6
     ax.text(n, 7.41, "칸 아래 숫자: 그해 수익률(%)", ha="right", va="center", fontsize=7, color=K70)
     ax.set_ylim(7.75, -0.9)
-    save(fig, name, SRC_ALL)
+    if standalone:
+        save(fig, name, SRC_ALL)
+
+
+def fig_table_both(ret):
+    fig, (a1, a2) = plt.subplots(2, 1, figsize=(WIDTH, 7.8), gridspec_kw={"height_ratios": [7.95, 8.65], "hspace": 0.08})
+    fig_table(ret, list(range(2006, 2016)), None, legend=False, ax=a1)
+    fig_table(ret, list(range(2016, 2026)), None, legend=True, ax=a2)
+    save(fig, "ch08-table", SRC_ALL)
 
 
 def fig_growth(ret, cpi):
@@ -416,7 +431,7 @@ def fig_2008(s):
     date_axis(ax, every=1)
     ax.spines["right"].set_visible(False)
     unit(ax, "(2007년 12월 = 100, 월평균)")
-    save(fig, "ch08-2008", ECOS + "(KOSPI, 원/달러, 금 값, 정기예금 금리), FRED(OECD 미국 주가지수). 지은이 계산")
+    save(fig, "ch08-2008", ECOS + "(KOSPI, 원/달러, 금 값, 정기예금 금리), FRED(OECD 미국 주가지수)")
 
 
 def fig_basket(ret):
@@ -477,7 +492,7 @@ def fig_fx_split(ret, us_usd, fxr):
     ax.text(0.57, 0.945, "원화로 본 수익률", transform=ax.transAxes, va="center", fontsize=7.2)
     ax.set_ylim(-45, 70)
     unit(ax, "(%)")
-    save(fig, "ch08-fx-split", "FRED(OECD 미국 주가지수), " + ECOS + "(원/달러). 지은이 계산")
+    save(fig, "ch08-fx-split", "FRED(OECD 미국 주가지수), " + ECOS + "(원/달러)")
 
 
 def report(ret, s):
@@ -526,8 +541,7 @@ def main(verbose=False):
     us_usd, fxr, cpi = extra_annual(s)
     if verbose:
         report(ret, s)
-    fig_table(ret, list(range(2006, 2016)), "ch08-table-a")
-    fig_table(ret, list(range(2016, 2026)), "ch08-table-b")
+    fig_table_both(ret)
     fig_growth(ret, cpi)
     fig_ranks(ret)
     fig_range(ret)

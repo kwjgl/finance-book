@@ -18,6 +18,7 @@ book:
   language: ko
   chapters:
     - index.qmd
+    - about.qmd
     - part: "1부. 경제 숫자 읽기"
       chapters:
         - chapters/01_news.qmd                      # 1장 경제 뉴스를 우리 집 말로 읽기

@@ -170,6 +170,7 @@
   set figure.caption(position: bottom)
   show figure: set align(center)
   show figure: it => { it; v(1.6em, weak: true) }
+  show figure.where(kind: "quarto-float-fig"): set figure(placement: auto, scope: "column")
   show figure.caption: set text(size: 0.9em, fill: muted)
   // 캡션 모양: "[그림 1-1] 설명" (콜론 없이 대괄호)
   show figure.caption: it => context [\[#it.supplement~#it.counter.display(it.numbering)\]~#it.body]
@@ -193,7 +194,8 @@
   show raw: set text(font: mono-font, size: 0.88em)
   show raw.where(block: true): set par(leading: 0.62em)
   // Quarto는 코드를 #Skylighting(색 입힌 상자)로, 결과를 #block[...]으로 감싸 낸다. 둘 사이 간격을 좁힌다.
-  show block.where(fill: code-bg): set block(above: 0.5em, below: 0.5em)
+  show block.where(fill: code-bg): set block(above: 1.2em, below: 1.2em)
+  show block.where(fill: code-bg): set par(leading: 0.6em, justify: false)
   show block.where(fill: none, stroke: none, inset: 0pt, width: auto): set block(above: 0.5em, below: 0.5em)
   show raw.where(block: true): it => block(width: 100%, fill: code-bg, inset: (x: 9pt, y: 7pt), radius: 4pt, breakable: true, above: 0.9em, below: 0.9em, it)
 

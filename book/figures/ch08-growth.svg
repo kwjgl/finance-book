@@ -2526,7 +2526,7 @@ L 371.117401 226.192
    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: start; fill: #4d4d4d" x="3.852" y="11.344" transform="rotate(-0 3.852 11.344)">(2005년 12월 = 100, 로그 눈금)</text>
   </g>
   <g id="text_40">
-   <text style="font-size: 6.8px; font-family: 'IBM Plex Sans KR'; text-anchor: start; fill: #4d4d4d" x="3.852" y="256.863812" transform="rotate(-0 3.852 256.863812)">자료: 한국은행 ECOS(한국부동산원 아파트 지수 포함), FRED(OECD 미국 주가지수). 지은이 계산, 국가데이터처 소비자물가지수</text>
+   <text style="font-size: 6.8px; font-family: 'IBM Plex Sans KR'; text-anchor: start; fill: #4d4d4d" x="3.852" y="256.863812" transform="rotate(-0 3.852 256.863812)">자료: 한국은행 ECOS(한국부동산원 아파트 지수 포함), FRED(OECD 미국 주가지수), 국가데이터처 소비자물가지수</text>
   </g>
  </g>
  <defs>

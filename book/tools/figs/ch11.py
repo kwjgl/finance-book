@@ -13,6 +13,7 @@
   ecos_901Y067_I16D_M.csv, ..._I16E_M.csv  경기종합지수 동행, 선행 순환변동치(원자료는 국가데이터처)
   ecos_901Y027_I61BC_I28B_M.csv    실업률(계절조정, 원자료는 국가데이터처)
   ecos_121Y006_BECBLA0302_M.csv, ..._BECBLA03041_M.csv  예금은행 주택담보대출, 전세자금대출 금리(신규취급액)
+  ecos_901Y063_P64AC_M.csv, ecos_901Y062_P63AC_M.csv  아파트 전세가격지수, 매매가격지수(KB, 10장과 같은 자료)
 주간 묶음은 그 주(월~일)의 마지막 거래일 값이다.
 """
 import datetime as dt
@@ -98,13 +99,14 @@ def six_panels():
     panels.append((a, "일자리: 실업률(계절조정)", "(%)"))
 
     a = axes[1][2]
-    hx, hy = load("ecos_121Y006_BECBLA0302_M.csv", start=start)
-    jx, jy = load("ecos_121Y006_BECBLA03041_M.csv", start=start)
-    a.plot(hx, hy, **STYLES[0])
-    a.plot(jx, jy, **STYLES[1])
-    a.set_ylim(3.5, 5.5)
-    a.text(hx[0], 5.25, "주담대(실선), 전세대출(파선)", fontsize=6.8, color=K70)
-    panels.append((a, "집: 대출 금리", "(연 %)"))
+    jx, jy = yoy_series("ecos_901Y063_P64AC_M.csv", start)
+    sx, sy = yoy_series("ecos_901Y062_P63AC_M.csv", start)
+    a.plot(jx, jy, **STYLES[0])
+    a.plot(sx, sy, **STYLES[1])
+    a.axhline(0, color=K70, lw=0.6)
+    a.set_ylim(-2, 7)
+    a.text(jx[0], 6.1, "전셋값(실선), 집값(파선)", fontsize=6.8, color=K70)
+    panels.append((a, "집: 아파트 전셋값과 집값", "(전년 동월 대비, %)"))
 
     for a, title, u in panels:
         a.set_title(title, loc="left", fontsize=8, pad=14)
@@ -113,7 +115,7 @@ def six_panels():
         a.xaxis.set_major_locator(mdates.MonthLocator(bymonth=[1, 7]))
         a.xaxis.set_major_formatter(mdates.DateFormatter("%y.%m"))
         a.tick_params(labelsize=6.8)
-    save(fig, "ch11-six-panels", ECOS + "(기준금리, 시장금리, 소비자물가, 환율, 경기종합지수, 실업률, 대출금리)")
+    save(fig, "ch11-six-panels", ECOS + "(기준금리, 시장금리, 소비자물가, 환율, 경기종합지수, 실업률, 주택전세가격지수와 주택매매가격지수(KB))")
 
 
 # 2. 원/달러 환율(일별)과 주간 마감 값
