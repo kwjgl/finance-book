@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img">
+<title>달러 스마일</title>
+<desc>가로축은 세계 경제 상황, 세로축은 달러 가치. 세계가 위기일 때와 미국 경제가 홀로 강할 때 달러 가치가 높고, 미국 경기가 미지근하고 세계가 고르게 성장할 때 달러 가치가 낮은 U자 곡선</desc>
+<rect x="0" y="0" width="640" height="320" fill="#ffffff"/>
+<line x1="70" y1="250" x2="70.0" y2="37.0" stroke="#000000" stroke-width="1.2"/>
+<polygon points="70.0,30.0 65.0,39.0 75.0,39.0" fill="#000000"/>
+<line x1="70" y1="250" x2="603.0" y2="250.0" stroke="#000000" stroke-width="1.2"/>
+<polygon points="610.0,250.0 601.0,245.0 601.0,255.0" fill="#000000"/>
+<text x="60" y="38" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="end" fill="#000000">달러</text>
+<text x="60" y="54" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="end" fill="#000000">가치</text>
+<text x="60" y="246" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#4d4d4d">낮음</text>
+<path d="M 95 60 C 190 250, 470 250, 585 60" fill="none" stroke="#000000" stroke-width="2.6" stroke-linejoin="round"/>
+<circle cx="115" cy="92" r="5" fill="#000000"/>
+<circle cx="340" cy="205" r="5" fill="#000000"/>
+<circle cx="565" cy="92" r="5" fill="#000000"/>
+<text x="150" y="70" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#000000">세계가 불안할 때</text>
+<text x="150" y="87" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4d4d4d">위기, 공포</text>
+<text x="150" y="102" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4d4d4d">안전한 달러로 몰림</text>
+<text x="530" y="70" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="end" fill="#000000">미국 경제가 홀로 강할 때</text>
+<text x="530" y="87" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="end" fill="#4d4d4d">미국 성장, 높은 금리</text>
+<text x="530" y="102" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="end" fill="#4d4d4d">미국에 투자하려 몰림</text>
+<text x="340" y="150" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">미국 경기가 미지근할 때</text>
+<text x="340" y="167" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">세계가 고르게 성장</text>
+<text x="340" y="182" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">달러 밖으로 돈이 나감</text>
+<text x="115" y="274" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">세계 위기</text>
+<text x="340" y="274" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">고른 성장</text>
+<text x="565" y="274" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">미국 홀로 강함</text>
+<text x="340" y="300" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#000000">세계 경제의 상황</text>
+</svg>

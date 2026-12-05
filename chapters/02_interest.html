@@ -1,0 +1,1844 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko" xml:lang="ko"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>2&nbsp; 금리: 돈의 가격 – 살림의 경제학</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/03_prices.html" rel="next">
+<link href="../chapters/01_news.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c10138048a8ca24865a7d148cb7a9d54.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-7e7e1a5dd2f3751b0751f49ec1ad0359.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "일치 없음",
+    "search-matching-documents-text": "일치된 문서",
+    "search-copy-link-title": "검색 링크 복사",
+    "search-hide-matches-text": "추가 검색 결과 숨기기",
+    "search-more-match-text": "추가 검색결과",
+    "search-more-matches-text": "추가 검색결과",
+    "search-clear-button-title": "제거",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "취소",
+    "search-submit-button-title": "검색",
+    "search-label": "검색"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="도구 모음">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="사이드바 전환" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="사이트 이동 경로"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/01_news.html">1부. 경제 숫자 읽기</a></li><li class="breadcrumb-item"><a href="../chapters/02_interest.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">금리: 돈의 가격</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="검색" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="웹사이트">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">살림의 경제학</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="검색"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">머리말</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../about.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">이 책에 대하여</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">1부. 경제 숫자 읽기</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/01_news.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">경제 뉴스를 우리 집 말로 읽기</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/02_interest.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">금리: 돈의 가격</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/03_prices.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">물가: 월급의 진짜 크기</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/04_dollar.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">미국 달러와 환율</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">2부. 경기와 시장의 파도</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/05_cycle.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">경기의 리듬</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/06_crowd.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">사람의 마음이 만드는 파도</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/07_crises.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">거품과 위기의 역사: 미국과 한국</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">3부. 우리 집 돈 계획</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/08_assets.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">자산의 지도</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/09_before_investing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">투자를 시작하기 전에</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/10_home.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">집, 그리고 우리 집 계획</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/11_weekly_report.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">AI와 함께 쓰는 우리 집 경제 주간 보고서</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">부록</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/a_glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">부록 A. 용어집</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/b_data_sources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">부록 B. 데이터 찾는 곳</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/c_report_templates.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">부록 C. 주간 보고서 양식과 지시문</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">목차</h2>
+   
+  <ul>
+  <li><a href="#sec-ch2-what" id="toc-sec-ch2-what" class="nav-link active" data-scroll-target="#sec-ch2-what"><span class="header-section-number">2.1</span> 금리란 무엇인가</a>
+  <ul class="collapse">
+  <li><a href="#돈을-빌리는-값-기다리는-값" id="toc-돈을-빌리는-값-기다리는-값" class="nav-link" data-scroll-target="#돈을-빌리는-값-기다리는-값"><span class="header-section-number">2.1.1</span> 돈을 빌리는 값, 기다리는 값</a></li>
+  <li><a href="#명목금리와-실질금리" id="toc-명목금리와-실질금리" class="nav-link" data-scroll-target="#명목금리와-실질금리"><span class="header-section-number">2.1.2</span> 명목금리와 실질금리</a></li>
+  </ul></li>
+  <li><a href="#sec-ch2-policy" id="toc-sec-ch2-policy" class="nav-link" data-scroll-target="#sec-ch2-policy"><span class="header-section-number">2.2</span> 기준금리는 누가, 왜 정하나</a>
+  <ul class="collapse">
+  <li><a href="#한국은행-금융통화위원회" id="toc-한국은행-금융통화위원회" class="nav-link" data-scroll-target="#한국은행-금융통화위원회"><span class="header-section-number">2.2.1</span> 한국은행 금융통화위원회</a></li>
+  <li><a href="#금리를-올리고-내리는-이유" id="toc-금리를-올리고-내리는-이유" class="nav-link" data-scroll-target="#금리를-올리고-내리는-이유"><span class="header-section-number">2.2.2</span> 금리를 올리고 내리는 이유</a></li>
+  </ul></li>
+  <li><a href="#sec-ch2-layers" id="toc-sec-ch2-layers" class="nav-link" data-scroll-target="#sec-ch2-layers"><span class="header-section-number">2.3</span> 기준금리에서 내 대출까지: 금리의 세 층</a>
+  <ul class="collapse">
+  <li><a href="#기준금리에서-시장금리국고채-cd-cofix를-거쳐-대출금리로" id="toc-기준금리에서-시장금리국고채-cd-cofix를-거쳐-대출금리로" class="nav-link" data-scroll-target="#기준금리에서-시장금리국고채-cd-cofix를-거쳐-대출금리로"><span class="header-section-number">2.3.1</span> 기준금리에서 시장금리(국고채, CD, COFIX)를 거쳐 대출금리로</a></li>
+  <li><a href="#가산금리와-신용점수" id="toc-가산금리와-신용점수" class="nav-link" data-scroll-target="#가산금리와-신용점수"><span class="header-section-number">2.3.2</span> 가산금리와 신용점수</a></li>
+  </ul></li>
+  <li><a href="#sec-ch2-fixed" id="toc-sec-ch2-fixed" class="nav-link" data-scroll-target="#sec-ch2-fixed"><span class="header-section-number">2.4</span> 고정이냐 변동이냐</a>
+  <ul class="collapse">
+  <li><a href="#손으로-해-보기-금리-1p가-월-상환액에-미치는-영향" id="toc-손으로-해-보기-금리-1p가-월-상환액에-미치는-영향" class="nav-link" data-scroll-target="#손으로-해-보기-금리-1p가-월-상환액에-미치는-영향"><span class="header-section-number">2.4.1</span> 손으로 해 보기: 금리 1%p가 월 상환액에 미치는 영향</a></li>
+  <li><a href="#원리금균등과-원금균등" id="toc-원리금균등과-원금균등" class="nav-link" data-scroll-target="#원리금균등과-원금균등"><span class="header-section-number">2.4.2</span> 원리금균등과 원금균등</a></li>
+  </ul></li>
+  <li><a href="#sec-ch2-bond" id="toc-sec-ch2-bond" class="nav-link" data-scroll-target="#sec-ch2-bond"><span class="header-section-number">2.5</span> 채권과 금리의 시소</a>
+  <ul class="collapse">
+  <li><a href="#금리가-오르면-채권값이-내려가는-이유" id="toc-금리가-오르면-채권값이-내려가는-이유" class="nav-link" data-scroll-target="#금리가-오르면-채권값이-내려가는-이유"><span class="header-section-number">2.5.1</span> 금리가 오르면 채권값이 내려가는 이유</a></li>
+  <li><a href="#장기-금리와-단기-금리" id="toc-장기-금리와-단기-금리" class="nav-link" data-scroll-target="#장기-금리와-단기-금리"><span class="header-section-number">2.5.2</span> 장기 금리와 단기 금리</a></li>
+  </ul></li>
+  <li><a href="#sec-ch2-inversion" id="toc-sec-ch2-inversion" class="nav-link" data-scroll-target="#sec-ch2-inversion"><span class="header-section-number">2.6</span> 장단기 금리차가 뒤집힐 때</a></li>
+  <li><a href="#sec-ch2-summary" id="toc-sec-ch2-summary" class="nav-link" data-scroll-target="#sec-ch2-summary"><span class="header-section-number">2.7</span> 장 정리</a>
+  <ul class="collapse">
+  <li><a href="#배운-것" id="toc-배운-것" class="nav-link" data-scroll-target="#배운-것">배운 것</a></li>
+  <li><a href="#흔한-실수-모음" id="toc-흔한-실수-모음" class="nav-link" data-scroll-target="#흔한-실수-모음">흔한 실수 모음</a></li>
+  <li><a href="#친구에게-설명해-보기" id="toc-친구에게-설명해-보기" class="nav-link" data-scroll-target="#친구에게-설명해-보기">친구에게 설명해 보기</a></li>
+  </ul></li>
+  <li><a href="#sec-ch2-quiz" id="toc-sec-ch2-quiz" class="nav-link" data-scroll-target="#sec-ch2-quiz"><span class="header-section-number">2.8</span> 마무리 퀴즈</a>
+  <ul class="collapse">
+  <li><a href="#ox-문제" id="toc-ox-문제" class="nav-link" data-scroll-target="#ox-문제">OX 문제</a></li>
+  <li><a href="#객관식" id="toc-객관식" class="nav-link" data-scroll-target="#객관식">객관식</a></li>
+  <li><a href="#그래프와-표-해석" id="toc-그래프와-표-해석" class="nav-link" data-scroll-target="#그래프와-표-해석">그래프와 표 해석</a></li>
+  </ul></li>
+  <li><a href="#정답과-해설" id="toc-정답과-해설" class="nav-link" data-scroll-target="#정답과-해설">정답과 해설</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="사이트 이동 경로"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/01_news.html">1부. 경제 숫자 읽기</a></li><li class="breadcrumb-item"><a href="../chapters/02_interest.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">금리: 돈의 가격</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-ch2" class="quarto-section-identifier"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">금리: 돈의 가격</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<!--
+이 파일이 하는 일: 2장 "금리: 돈의 가격"
+부제: 기준금리에서 내 대출 이자까지
+무대: 첫 주택담보대출 상담
+그림: 통계 그래프 book/tools/figs/ch02.py, 개념도 book/tools/figs/ch02_concepts.py
+      (python3 book/tools/make_charts.py 02 로 다시 그림). 자료는 book/data/ecos_*.csv (한국은행 ECOS).
+작성 원칙은 book/WRITING_GUIDE.md. 쓰고 나면 python3 book/tools/check_chapter.py 로 검사합니다.
+-->
+<p class="chapter-scene">첫 주택담보대출 상담</p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span>이 장에서 배울 것
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>금리를 돈을 빌리는 값과 기다리는 값으로 설명하고, 명목금리와 실질금리를 구별할 수 있습니다.</li>
+<li>한국은행 금융통화위원회가 기준금리를 정하는 이유와 방법을 설명할 수 있습니다.</li>
+<li>기준금리가 시장금리를 거쳐 내 대출금리로 오는 과정을 세 층으로 나누어 설명할 수 있습니다.</li>
+<li>금리 1%p 변화가 월 상환액에 미치는 영향을 계산하고, 원리금균등과 원금균등을 비교할 수 있습니다.</li>
+<li>금리가 오르면 채권값이 내려가는 이유와 장단기 금리차의 뜻을 설명할 수 있습니다.</li>
+</ul>
+</div>
+</div>
+<p>토요일 오전, 현우와 수아는 동네 은행 대출 창구에 앉았습니다. 전세 계약이 끝나려면 아직 1년 넘게 남았지만, 만기 뒤에 집을 살 수 있을지 미리 알아보려고 잡은 상담입니다. 상담 직원은 두 사람의 소득과 신용점수를 확인한 뒤 종이 한 장을 내밀었습니다. 3억 원을 30년 동안 빌리면 변동금리로는 연 4%대 중반, 고정금리로는 그보다 조금 높은 금리가 나온다는 내용이었습니다. 아래에는 “지표금리”, “가산금리”, “우대금리”라는 칸이 따로 있었습니다.</p>
+<p>수아가 먼저 고개를 갸웃했습니다. “뉴스에서는 기준금리가 3%대라던데, 왜 우리는 4%가 넘어?” 현우는 다른 칸을 보고 있었습니다. “고정이 변동보다 비싼 건 알겠는데, 30년 동안 고정이면 그게 비싼 건지 싼 건지 어떻게 알지?” 상담 직원은 웃으며 대답했습니다. “기준금리는 출발점이고, 그 위에 몇 층이 더 있습니다. 상환 방식에 따라 첫 달 상환액도 달라지니 함께 보겠습니다.”</p>
+<p>집에 돌아오는 길에 두 사람은 같은 질문을 서로 되물었습니다. 금리는 누가 정하는가? 기준금리가 0.25%p 오르면 우리 대출 이자는 언제, 얼마나 오르는가? 고정과 변동 가운데 무엇을 골라야 하는가? 그리고 수아의 회사 동료가 했다는 말, “금리가 오르면 채권값이 떨어진다”는 말은 또 무슨 뜻인가?</p>
+<p>이 장은 그 질문에 차례로 답합니다. 1장에서 경제 뉴스의 숫자를 우리 집 말로 옮기는 습관을 익혔다면, 이 장에서는 그 숫자 가운데 가장 자주 나오는 금리를 자세히 봅니다. 금리는 대출 이자에만 있는 것이 아니라 예금, 전세, 채권, 집값에도 들어 있으므로, 이 장의 내용은 뒤의 모든 장에서 다시 쓰입니다.</p>
+<section id="sec-ch2-what" class="level2" data-number="2.1">
+<h2 data-number="2.1" class="anchored" data-anchor-id="sec-ch2-what"><span class="header-section-number">2.1</span> 금리란 무엇인가</h2>
+<section id="돈을-빌리는-값-기다리는-값" class="level3" data-number="2.1.1">
+<h3 data-number="2.1.1" class="anchored" data-anchor-id="돈을-빌리는-값-기다리는-값"><span class="header-section-number">2.1.1</span> 돈을 빌리는 값, 기다리는 값</h3>
+<p>물건에 값이 있듯이 돈에도 값이 있습니다. 다만 돈의 값은 돈을 사고팔 때가 아니라 <strong>빌리고 빌려줄 때</strong> 생깁니다. 100만 원을 빌린 사람은 1년 뒤 100만 원보다 조금 더 많이 갚습니다. 더 갚는 부분이 이자이고, 이자를 빌린 돈에 견준 비율이 금리입니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 금리(이자율)
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>금리</strong>는 빌린 돈(원금)에 대해 일정 기간 동안 붙는 이자의 비율입니다. 따로 말이 없으면 1년 기준이고, “연 4%”는 100만 원을 1년 빌리면 이자가 4만 원이라는 뜻입니다.</p>
+</div>
+</div>
+<p>같은 금리를 반대편에서 보면 뜻이 달라집니다. 돈을 빌려주는 사람, 예를 들어 은행에 예금하는 사람은 지금 그 돈을 쓰지 않고 기다립니다. 오늘 100만 원으로 살 수 있는 것을 1년 뒤로 미루는 셈이므로, 그 기다림에 대한 대가를 받습니다. 그래서 금리는 <strong>빌리는 사람에게는 지금 쓰는 값</strong>이고, <strong>맡기는 사람에게는 기다리는 값</strong>입니다. 미국 경제학자 어빙 피셔는 1930년에 낸 책 『이자론(The Theory of Interest)』에서 이자를 사람들이 지금의 소비를 미래보다 더 원하는 마음, 그리고 돈을 빌려 벌 수 있는 기회가 만나 정해지는 값으로 설명했습니다.</p>
+<div id="fig-ch02-two-faces" class="quarto-float quarto-figure quarto-figure-center anchored" alt="맡기는 사람이 은행에 100만 원을 맡겨 1년 뒤 103만 원을 받고, 빌리는 사람은 은행에서 100만 원을 빌려 1년 뒤 105만 원을 갚는 흐름. 은행 칸 아래에 차이 2%p, 예대금리차라고 적혀 있습니다.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch02-two-faces-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch02-two-faces.svg" class="img-fluid figure-img" style="width:100.0%" alt="맡기는 사람이 은행에 100만 원을 맡겨 1년 뒤 103만 원을 받고, 빌리는 사람은 은행에서 100만 원을 빌려 1년 뒤 105만 원을 갚는 흐름. 은행 칸 아래에 차이 2%p, 예대금리차라고 적혀 있습니다.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch02-two-faces-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;2.1: 기다리는 값과 빌리는 값
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-ch02-two-faces" class="quarto-xref">그림&nbsp;<span>2.1</span></a>에서 은행은 가운데에 서 있습니다. 맡기는 사람에게 연 3%를 주고 빌리는 사람에게 연 5%를 받으면 그 차이 2%p가 은행의 몫입니다. 이 차이로 은행은 직원 월급과 지점 운영비를 대고, 돈을 떼일 위험에 대비하고, 이익을 남깁니다. 예금금리와 대출금리가 늘 함께 오르내리지만 대출금리가 더 높은 이유가 여기에 있습니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 예대금리차
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>예대금리차</strong>는 대출금리에서 예금금리를 뺀 값입니다. 은행이 돈을 중개하고 얻는 몫의 크기를 보여 줍니다. 은행연합회 소비자포털에서 은행별 예대금리차를 매달 공시합니다.</p>
+</div>
+</div>
+<p><strong>손으로 해 보기.</strong> 현우와 수아는 예금과 적금으로 약 4천만 원을 모아 두었고, 전세자금대출 1억 8천만 원을 변동금리로 쓰고 있습니다. 두 숫자로 금리의 두 얼굴을 계산해 봅시다(세금은 빼고 계산합니다).</p>
+<div id="tbl-ch02-two-faces" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch02-two-faces-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+표&nbsp;2.1: 현우와 수아의 금리 두 얼굴(가상)
+</figcaption>
+<div aria-describedby="tbl-ch02-two-faces-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 23%">
+<col style="width: 39%">
+<col style="width: 18%">
+<col style="width: 18%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>장면</th>
+<th>계산</th>
+<th>1년 이자</th>
+<th>한 달로 나누면</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>예금 4천만 원, 연 3%</td>
+<td>40,000,000 × 0.03</td>
+<td>120만 원 받음</td>
+<td>10만 원</td>
+</tr>
+<tr class="even">
+<td>전세대출 1억 8천만 원, 연 4%</td>
+<td>180,000,000 × 0.04</td>
+<td>720만 원 냄</td>
+<td>60만 원</td>
+</tr>
+<tr class="odd">
+<td>금리가 둘 다 1%p 오르면</td>
+<td>예금 +40만 원, 대출 +180만 원</td>
+<td>140만 원 더 냄</td>
+<td>약 11.7만 원</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><a href="#tbl-ch02-two-faces" class="quarto-xref">표&nbsp;<span>2.1</span></a>의 마지막 줄을 보면, 금리가 오를 때 두 사람은 예금 이자를 더 받지만 대출 이자를 훨씬 더 많이 냅니다. 빌린 돈이 맡긴 돈보다 4.5배 많기 때문입니다. 같은 “금리 인상” 뉴스도 집마다 반가운 소식일 수도, 걱정스러운 소식일 수도 있는 까닭입니다. 우리 집이 금리에 어느 쪽으로 더 많이 노출되어 있는지는 맡긴 돈과 빌린 돈을 나란히 적어 보면 바로 알 수 있습니다.</p>
+</section>
+<section id="명목금리와-실질금리" class="level3" data-number="2.1.2">
+<h3 data-number="2.1.2" class="anchored" data-anchor-id="명목금리와-실질금리"><span class="header-section-number">2.1.2</span> 명목금리와 실질금리</h3>
+<p>예금금리가 연 3%라면 1년 뒤 내 돈은 3% 늘어납니다. 그런데 그동안 물가가 3% 올랐다면 1년 뒤 103만 원으로 살 수 있는 물건은 오늘 100만 원으로 살 수 있는 물건과 같습니다. 숫자는 늘었지만 살 수 있는 양은 그대로입니다. 그래서 금리를 볼 때는 통장에 찍히는 금리와, 물가를 빼고 남는 금리를 나누어 봅니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 명목금리와 실질금리
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>명목금리</strong>는 은행 창구와 통장에 적힌 금리입니다. <strong>실질금리</strong>는 명목금리에서 물가상승률을 뺀 값으로, 이자를 받아 실제로 더 살 수 있게 된 몫을 나타냅니다. 간단히 <code>실질금리 ≈ 명목금리 - 물가상승률</code>로 계산합니다.</p>
+</div>
+</div>
+<p>이 관계는 앞에서 이름을 든 피셔가 같은 책에서 정리했기 때문에 <strong>피셔 방정식</strong>이라고 부릅니다. 정확한 식은 <span class="math inline">\((1 + \text{명목금리}) = (1 + \text{실질금리}) \times (1 + \text{물가상승률})\)</span>이지만, 금리와 물가가 몇 % 정도일 때는 빼기로 계산해도 차이가 아주 작습니다.</p>
+<p><strong>손으로 해 보기.</strong> 수아가 1천만 원을 연 3% 정기예금에 1년 넣었다고 합시다. 같은 해 물가상승률이 2%라면 실질금리는 3 - 2 = 1%이고, 늘어난 구매력은 약 10만 원입니다. 물가상승률이 5%였다면 실질금리는 3 - 5 = -2%입니다. 이자 30만 원을 받았지만 물가가 50만 원어치 올라, 오히려 약 20만 원어치의 구매력을 잃은 셈입니다. 대출을 쓰는 현우 쪽에서 보면 반대입니다. 실질금리가 낮거나 마이너스이면 빌린 돈의 실제 부담이 가벼워집니다.</p>
+<div id="fig-ch02-real-rate" class="quarto-float quarto-figure quarto-figure-center anchored" alt="2000년부터 2026년까지 정기예금 금리와 소비자물가 상승률을 위에, 그 차이인 실질금리를 아래 막대로 그린 그래프. 2021년부터 2022년까지 막대가 0 아래로 크게 내려갑니다.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch02-real-rate-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch02-real-rate.svg" class="img-fluid figure-img" style="width:100.0%" alt="2000년부터 2026년까지 정기예금 금리와 소비자물가 상승률을 위에, 그 차이인 실질금리를 아래 막대로 그린 그래프. 2021년부터 2022년까지 막대가 0 아래로 크게 내려갑니다.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch02-real-rate-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;2.2: 명목금리와 실질금리
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch02-real-rate" class="quarto-xref">그림&nbsp;<span>2.2</span></a>의 위쪽 실선은 예금은행이 새로 받은 정기예금의 금리, 점선은 소비자물가가 1년 전보다 오른 비율입니다. 아래쪽 막대는 둘의 차이, 곧 정기예금의 실질금리입니다. 2000년 1월에는 정기예금 금리가 7.23%, 물가상승률이 1.89%여서 실질금리가 5%p를 넘었습니다. 막대가 0 근처에 머문 해가 많다는 점도 눈에 띕니다. 가장 깊이 내려간 때는 2022년 6월로, 정기예금 금리는 2.32%였지만 물가상승률이 6.04%로 뛰어 실질금리가 약 -3.7%p였습니다. 이때 예금만 들고 있던 사람은 이자를 받으면서도 구매력을 잃었습니다. 물가가 진정되고 예금금리가 오른 2023년 중반부터 막대는 다시 0 위로 올라왔습니다.</p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span>직접 찾아보기: 정기예금 금리와 물가상승률
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>한국은행 경제통계시스템(ecos.bok.or.kr)에 들어가 맨 위 검색창에 “예금은행 수신금리”를 입력합니다.</li>
+<li>검색 결과에서 통계표 “1.3.3.1.1. 예금은행 수신금리(신규취급액 기준)”를 열고, 항목에서 “정기예금”을 고릅니다. 주기는 “월”로 둡니다.</li>
+<li>같은 방법으로 “소비자물가지수”를 검색해 통계표 “4.2.1. 소비자물가지수”의 “총지수”를 엽니다. 변환 메뉴에서 “전년동기대비 증감률”을 고르면 물가상승률이 나옵니다(메뉴 이름은 화면 개편에 따라 조금 다를 수 있습니다).</li>
+<li>같은 달의 정기예금 금리에서 물가상승률을 빼면 그 달의 실질금리입니다. 2022년 6월 값으로 -3.7%p가 나오는지 확인해 보세요.</li>
+</ol>
+</div>
+</div>
+<div class="callout callout-style-default callout-warning no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">경고</span>주의: 지난 물가와 앞으로의 물가
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>예금에 돈을 넣는 날 정확히 알아야 하는 것은 앞으로 1년의 물가이지만, 그 숫자는 아무도 모릅니다. 그래서 그래프의 실질금리는 지난 1년의 물가상승률로 계산한 값입니다. 뉴스에서 “실질금리가 마이너스”라고 할 때도 대개 이렇게 지난 물가로 계산한 숫자이므로, 앞으로도 그렇다는 뜻은 아닙니다.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-ch2-policy" class="level2" data-number="2.2">
+<h2 data-number="2.2" class="anchored" data-anchor-id="sec-ch2-policy"><span class="header-section-number">2.2</span> 기준금리는 누가, 왜 정하나</h2>
+<section id="한국은행-금융통화위원회" class="level3" data-number="2.2.1">
+<h3 data-number="2.2.1" class="anchored" data-anchor-id="한국은행-금융통화위원회"><span class="header-section-number">2.2.1</span> 한국은행 금융통화위원회</h3>
+<p>시장에는 수많은 금리가 있습니다. 예금금리, 대출금리, 국고채 금리, 회사채 금리가 저마다 다르고 매일 조금씩 바뀝니다. 그 가운데 한 나라의 중앙은행이 정하는 금리가 하나 있습니다. 우리나라에서는 한국은행이 정하는 <strong>기준금리</strong>입니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 기준금리
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>기준금리</strong>는 한국은행이 금융기관과 돈을 주고받을 때 기준으로 삼는 정책금리입니다. 한국은행은 7일짜리 환매조건부채권(RP) 거래 같은 방법으로 금융기관의 하루하루 자금 사정을 조절해, 은행끼리 하루 동안 돈을 빌리는 금리(콜금리)가 기준금리 근처에 머물게 합니다. 2008년 2월까지는 콜금리 목표를 정했고, 2008년 3월부터 지금의 기준금리 체계로 바뀌었습니다.</p>
+</div>
+</div>
+<p>기준금리를 정하는 곳은 한국은행 안의 <strong>금융통화위원회</strong>(금통위)입니다. 금통위는 한국은행 총재(의장)와 부총재를 포함한 위원 7명으로 구성됩니다. 나머지 다섯 위원은 기획재정부 장관, 한국은행 총재, 금융위원회 위원장, 대한상공회의소 회장, 전국은행연합회 회장이 한 명씩 추천합니다. 위원 한 사람이 한 표씩 가지며, 기준금리는 이들의 다수결로 정합니다.</p>
+<p>금통위는 기준금리를 정하는 회의를 <strong>1년에 8번</strong> 엽니다(2017년부터. 그 전에는 매달 열었습니다). 회의 날짜는 한 해 전에 미리 알려 둡니다. 다만 2020년 3월처럼 경제 여건이 갑자기 나빠지면 임시회의를 열어 결정하기도 합니다. 회의가 끝나면 한국은행은 “통화정책방향”이라는 짧은 결정문을 내고, 총재가 기자간담회에서 결정의 이유를 설명합니다. 약 2주 뒤에는 위원들이 어떤 의견을 냈는지 담은 의사록이 공개됩니다.</p>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">힌트</span>팁: 금통위 다음 날 뉴스를 볼 때
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>기준금리를 “올렸다”, “내렸다”, “동결했다”는 첫 줄만 보지 말고 세 가지를 더 확인합니다. 첫째, 위원 7명 가운데 반대 의견(소수의견)이 있었는지. 둘째, 총재가 앞으로의 방향에 대해 무엇이라고 했는지. 셋째, 한국은행이 함께 내놓은 물가와 성장률 전망이 바뀌었는지. 시장금리는 결정 자체보다 이런 신호에 먼저 반응하는 일이 많습니다.</p>
+</div>
+</div>
+</section>
+<section id="금리를-올리고-내리는-이유" class="level3" data-number="2.2.2">
+<h3 data-number="2.2.2" class="anchored" data-anchor-id="금리를-올리고-내리는-이유"><span class="header-section-number">2.2.2</span> 금리를 올리고 내리는 이유</h3>
+<p>한국은행법 제1조는 한국은행의 목적을 “물가안정을 도모함으로써 국민경제의 건전한 발전에 이바지”하는 것으로 정하고, 2011년 개정 때 “금융안정에 유의하여야 한다”는 문장을 더했습니다. 기준금리는 이 목적을 위해 쓰는 가장 중요한 도구입니다. 한국은행은 2016년부터 소비자물가 상승률 <strong>연 2%</strong>를 물가안정목표로 삼고 있습니다.</p>
+<p>금리를 움직이는 원리는 이렇습니다. 물가가 목표보다 빠르게 오르면 기준금리를 올립니다. 금리가 오르면 돈을 빌려 쓰는 비용이 커지고, 예금으로 기다리는 보상은 커집니다. 사람들은 대출을 줄이고 소비를 조금 미루며, 기업은 새 공장 짓기를 다시 계산합니다. 물건과 서비스를 사려는 돈이 줄어드니 물가 오름세가 누그러집니다. 반대로 경기가 식고 물가가 목표보다 낮으면 기준금리를 내려 빌리고 쓰는 쪽을 북돋웁니다.</p>
+<div id="fig-ch02-transmission" class="quarto-float quarto-figure quarto-figure-center anchored" alt="기준금리 결정에서 단기 시장금리, 장기 시장금리로 이어지고, 아래로 내려와 예금과 대출 금리, 소비와 투자와 집값, 마지막으로 점선 칸의 물가로 이어지는 흐름도">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch02-transmission-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch02-transmission.svg" class="img-fluid figure-img" style="width:100.0%" alt="기준금리 결정에서 단기 시장금리, 장기 시장금리로 이어지고, 아래로 내려와 예금과 대출 금리, 소비와 투자와 집값, 마지막으로 점선 칸의 물가로 이어지는 흐름도">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch02-transmission-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;2.3: 기준금리가 살림까지 오는 길
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-ch02-transmission" class="quarto-xref">그림&nbsp;<span>2.3</span></a>은 이 과정을 여섯 칸으로 나눈 것입니다. 위 줄은 금융시장 안에서 며칠에서 몇 주 사이에 일어나는 일이고, 아래 줄은 살림과 실물경제에서 몇 달에서 1~2년에 걸쳐 일어나는 일입니다. 화살표를 따라갈수록 시간이 더 걸리고, 중간에 다른 일(국제 유가, 환율, 정부 정책)이 끼어들 여지도 커집니다. 마지막 칸인 물가를 점선으로 그린 것은 기준금리 하나로 물가를 정확히 맞출 수는 없다는 뜻입니다. 한국은행이 오늘 금리를 정할 때 오늘의 물가가 아니라 1~2년 뒤의 물가 전망을 보고 결정한다고 말하는 이유가 여기에 있습니다.</p>
+<div id="fig-ch02-policy-inflation" class="quarto-float quarto-figure quarto-figure-center anchored" alt="2000년부터 2026년까지 계단 모양의 기준금리 실선과 소비자물가 상승률 점선, 2% 높이의 가는 점선을 함께 그린 그래프">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch02-policy-inflation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch02-policy-inflation.svg" class="img-fluid figure-img" style="width:100.0%" alt="2000년부터 2026년까지 계단 모양의 기준금리 실선과 소비자물가 상승률 점선, 2% 높이의 가는 점선을 함께 그린 그래프">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch02-policy-inflation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;2.4: 기준금리와 물가상승률
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch02-policy-inflation" class="quarto-xref">그림&nbsp;<span>2.4</span></a>에서 계단 모양 실선이 기준금리(월말 값), 점선이 소비자물가 상승률입니다. 큰 움직임 세 번을 찾아봅시다. 첫째, 2008년 가을 세계 금융위기 때 기준금리는 9월 5.25%에서 이듬해 2월 2.00%까지 다섯 달 만에 3.25%p 내려갔습니다. 물가보다 경기와 금융시장이 무너지는 것을 막는 일이 급했기 때문입니다. 둘째, 2020년 코로나19 충격 때는 3월 임시회의를 시작으로 5월에 0.50%까지 내려 사상 가장 낮은 수준이 되었습니다. 셋째, 2021년 8월부터 2023년 1월까지는 물가상승률이 2022년 7월 6.33%까지 치솟자 기준금리를 0.50%에서 3.50%로 올렸습니다. 금리가 물가를 뒤따라 움직이는 모습도 보입니다. 물가가 먼저 오르고, 기준금리가 몇 달 뒤 계단을 오르며, 물가가 꺾이는 것은 그보다 더 뒤입니다. 2026년 11월 현재 기준금리는 3.25%입니다.</p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span>직접 찾아보기: 기준금리
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>ECOS 검색창에 “기준금리”를 입력하고 통계표 “1.3.1. 한국은행 기준금리 및 여수신금리”를 엽니다(통계표 코드 722Y001).</li>
+<li>항목에서 “한국은행 기준금리”를 고르고 주기를 “월”로, 기간을 2000년 1월부터 가장 최근 달까지로 정한 뒤 조회합니다. 일별(주기 “일”)로 보면 바뀐 날짜를 정확히 알 수 있습니다.</li>
+<li>한국은행 누리집의 “통화정책” 메뉴에서도 기준금리 변경 날짜와 결정문을 볼 수 있습니다.</li>
+<li>2008년 9월 5.25%, 2009년 2월 2.00%, 2020년 5월 0.50%, 2023년 1월 3.50%가 나오는지 확인해 보세요.</li>
+</ol>
+</div>
+</div>
+<div class="callout callout-style-default callout-warning no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">경고</span>주의: 금리를 올린다고 물가가 바로 내리지 않습니다
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>기준금리 변화가 물가에 닿기까지는 보통 1년 안팎이 걸린다고 알려져 있고, 그 시간도 매번 다릅니다. 그래서 “금리를 올렸는데 왜 물가가 그대로냐”는 비판과 “금리를 너무 늦게 올렸다”는 비판이 같은 시기에 함께 나오기도 합니다. 한 번의 결정만 보고 잘했다, 못했다를 판단하기는 어렵습니다.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-ch2-layers" class="level2" data-number="2.3">
+<h2 data-number="2.3" class="anchored" data-anchor-id="sec-ch2-layers"><span class="header-section-number">2.3</span> 기준금리에서 내 대출까지: 금리의 세 층</h2>
+<section id="기준금리에서-시장금리국고채-cd-cofix를-거쳐-대출금리로" class="level3" data-number="2.3.1">
+<h3 data-number="2.3.1" class="anchored" data-anchor-id="기준금리에서-시장금리국고채-cd-cofix를-거쳐-대출금리로"><span class="header-section-number">2.3.1</span> 기준금리에서 시장금리(국고채, CD, COFIX)를 거쳐 대출금리로</h3>
+<p>상담 창구에서 수아가 물은 질문으로 돌아가 봅시다. 기준금리가 3%대인데 왜 대출금리는 4%가 넘을까? 답은 기준금리와 내 대출금리 사이에 층이 하나 더 있고, 그 위에 은행이 덧붙이는 몫이 있기 때문입니다.</p>
+<div id="fig-ch02-three-layers" class="quarto-float quarto-figure quarto-figure-center anchored" alt="세 계단 그림. 1층 기준금리(한국은행 금융통화위원회가 정함), 2층 시장금리(CD, 국고채, 은행채, COFIX), 3층 내 대출금리(지표금리 더하기 가산금리 빼기 우대금리)">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch02-three-layers-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch02-three-layers.svg" class="img-fluid figure-img" style="width:100.0%" alt="세 계단 그림. 1층 기준금리(한국은행 금융통화위원회가 정함), 2층 시장금리(CD, 국고채, 은행채, COFIX), 3층 내 대출금리(지표금리 더하기 가산금리 빼기 우대금리)">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch02-three-layers-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;2.5: 금리의 세 층
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-ch02-three-layers" class="quarto-xref">그림&nbsp;<span>2.5</span></a>의 1층은 한국은행이 정하는 기준금리입니다. 2층은 금융시장에서 매일 거래되며 정해지는 <strong>시장금리</strong>입니다. 3층이 은행이 사람마다 정하는 내 대출금리입니다. 아래층이 움직이면 위층도 따라 움직이지만, 같은 폭으로 같은 날 움직이지는 않습니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 시장금리
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>시장금리</strong>는 금융시장에서 돈을 빌리고 빌려주는 거래로 정해지는 금리입니다. 대표적인 것이 은행끼리 하루 동안 돈을 빌리는 <strong>콜금리</strong>, 은행이 91일 만기로 발행하는 양도성예금증서의 금리인 <strong>CD 91일 금리</strong>, 정부가 돈을 빌리려고 발행하는 채권의 금리인 <strong>국고채 금리</strong>, 은행이 발행하는 채권의 금리인 <strong>은행채(금융채) 금리</strong>입니다.</p>
+</div>
+</div>
+<p>은행은 대출해 줄 돈을 예금과 은행채 발행으로 모읍니다. 그래서 은행이 돈을 구하는 비용, 곧 <strong>자금조달비용</strong>이 대출금리의 출발점이 됩니다. 이 비용을 한 숫자로 모은 것이 COFIX입니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: COFIX(자금조달비용지수)
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>COFIX</strong>는 여러 은행이 예금, 적금, 은행채 등으로 새로 모은 돈에 실제로 준 금리를 가중평균한 지수입니다. 2010년부터 은행연합회가 매달 계산해 발표합니다. 변동금리 주택담보대출과 전세자금대출의 지표금리로 많이 쓰입니다. 그달 새로 모은 돈의 비용으로 계산한 “신규취급액 기준”과, 은행이 지금까지 모아 둔 돈 전체로 계산한 “잔액 기준”이 있습니다.</p>
+</div>
+</div>
+<p>기준금리가 움직이면 하루짜리 콜금리가 거의 바로 따라가고, CD 금리도 며칠에서 몇 주 사이에 따라옵니다. 국고채 금리는 조금 다르게 움직입니다. 3년, 10년처럼 만기가 긴 채권의 금리에는 앞으로 몇 년 동안 기준금리가 어떻게 될지에 대한 시장의 예상이 미리 담기기 때문입니다.</p>
+<div id="fig-ch02-market-rates" class="quarto-float quarto-figure quarto-figure-center anchored" alt="2019년부터 2026년까지 계단 모양의 기준금리, 그에 바짝 붙어 움직이는 CD 91일 금리 점선, 그보다 먼저 크게 움직이는 국고채 3년 금리 파선">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch02-market-rates-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch02-market-rates.svg" class="img-fluid figure-img" style="width:100.0%" alt="2019년부터 2026년까지 계단 모양의 기준금리, 그에 바짝 붙어 움직이는 CD 91일 금리 점선, 그보다 먼저 크게 움직이는 국고채 3년 금리 파선">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch02-market-rates-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;2.6: 기준금리와 시장금리
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch02-market-rates" class="quarto-xref">그림&nbsp;<span>2.6</span></a>에서 CD 91일 금리(가는 점선)는 기준금리 계단에 바짝 붙어 움직입니다. 국고채 3년 금리(파선)는 계단보다 앞서 움직입니다. 2021년에는 기준금리가 8월에야 처음 올랐는데, 국고채 3년 금리는 그해 초 0.97%에서 7월 1.42%까지 이미 올라 있었습니다. 2022년 10월에는 4.24%로 기준금리(3.00%)보다 1%p 넘게 높았습니다. 시장이 기준금리가 더 오를 것으로 예상했기 때문입니다. 2025년 10월부터 2026년 6월까지도 같은 모습이 보입니다. 기준금리는 2.50%로 그대로였지만 국고채 3년 금리는 2.60%에서 3.79%로 올랐고, 기준금리는 그 뒤인 2026년 7월과 8월, 11월에야 올랐습니다. 국고채 금리는 오늘의 기준금리가 아니라 앞으로의 기준금리에 대한 시장의 예상을 따라간다는 점을 기억해 둡시다.</p>
+<p>이제 세 층을 한 그림에 겹쳐 봅시다.</p>
+<div id="fig-ch02-three-rates" class="quarto-float quarto-figure quarto-figure-center anchored" alt="2000년부터 2026년까지 계단 모양의 기준금리, 국고채 3년 금리 파선, 예금은행 주택담보대출 금리 굵은 실선을 겹쳐 그린 그래프. 주택담보대출 금리가 대체로 가장 위에 있습니다.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch02-three-rates-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch02-three-rates.svg" class="img-fluid figure-img" style="width:100.0%" alt="2000년부터 2026년까지 계단 모양의 기준금리, 국고채 3년 금리 파선, 예금은행 주택담보대출 금리 굵은 실선을 겹쳐 그린 그래프. 주택담보대출 금리가 대체로 가장 위에 있습니다.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch02-three-rates-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;2.7: 기준금리, 국고채 3년, 주택담보대출 금리
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch02-three-rates" class="quarto-xref">그림&nbsp;<span>2.7</span></a>에서 세 선은 25년 넘게 같은 방향으로 오르내렸습니다. 대체로 맨 아래에 기준금리(옅은 계단), 그 위에 국고채 3년(파선), 맨 위에 주택담보대출 금리(굵은 실선)가 있습니다. 이 순서가 <a href="#fig-ch02-three-layers" class="quarto-xref">그림&nbsp;<span>2.5</span></a>의 세 층입니다. 주택담보대출 금리는 2020년 8월 2.39%로 가장 낮았고, 2022년 10월 4.82%까지 올랐습니다. 2026년 10월에는 4.98%로, 2012년 3월(5.00%) 이후 가장 높은 수준이었습니다. 이때 기준금리는 3.00%였으니, 기준금리와 대출금리의 거리는 늘 같지 않습니다. 세 층 사이의 간격이 넓어지고 좁아지는 것은 은행의 자금조달비용, 가산금리, 정부의 대출 관리 정책이 함께 움직이기 때문입니다.</p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span>직접 찾아보기: 국고채 금리와 주택담보대출 금리
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>ECOS 검색창에 “시장금리”를 입력하고 통계표 “1.3.2.2. 시장금리(월,분기,년)”를 엽니다(통계표 코드 721Y001). 항목에서 “국고채(3년)”과 “CD(91일)”을 고릅니다.</li>
+<li>ECOS 검색창에 “예금은행 대출금리”를 입력하고 통계표 “1.3.3.2.1. 예금은행 대출금리(신규취급액 기준)”를 엽니다(통계표 코드 121Y006). 항목에서 “주택담보대출”을 고릅니다.</li>
+<li>두 표를 같은 기간, 월 주기로 조회해 <a href="#fig-ch02-three-rates" class="quarto-xref">그림&nbsp;<span>2.7</span></a>의 2026년 10월 값(국고채 3년 3.86%, 주택담보대출 4.98%)을 확인해 보세요. 대출금리는 다음 달 말쯤 발표되므로 시장금리보다 한 달 늦게 나옵니다.</li>
+<li>COFIX는 은행연합회 소비자포털의 “금리/수수료 비교공시” 메뉴에서 볼 수 있습니다.</li>
+</ol>
+</div>
+</div>
+</section>
+<section id="가산금리와-신용점수" class="level3" data-number="2.3.2">
+<h3 data-number="2.3.2" class="anchored" data-anchor-id="가산금리와-신용점수"><span class="header-section-number">2.3.2</span> 가산금리와 신용점수</h3>
+<p>이제 3층을 자세히 봅시다. 상담 직원이 내민 종이의 세 칸, 지표금리와 가산금리와 우대금리가 3층을 구성합니다.</p>
+<div id="fig-ch02-loan-build" class="quarto-float quarto-figure quarto-figure-center anchored" alt="지표금리 3.0% 막대 위에 가산금리 2.0%p를 더하고, 점선 칸의 우대금리 0.5%p를 빼서 최종 대출금리 4.5% 막대가 되는 계단식 막대그림">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch02-loan-build-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch02-loan-build.svg" class="img-fluid figure-img" style="width:100.0%" alt="지표금리 3.0% 막대 위에 가산금리 2.0%p를 더하고, 점선 칸의 우대금리 0.5%p를 빼서 최종 대출금리 4.5% 막대가 되는 계단식 막대그림">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch02-loan-build-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;2.8: 내 대출금리의 구성
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-ch02-loan-build" class="quarto-xref">그림&nbsp;<span>2.8</span></a>에서 맨 왼쪽 <strong>지표금리</strong>는 COFIX나 금융채 금리처럼 은행 밖에서 정해지는 2층의 금리입니다. 변동금리 대출이면 정해진 주기(흔히 6개월이나 12개월)마다 이 지표금리를 새로 적용합니다. 그 위에 더하는 <strong>가산금리</strong>는 은행이 정하는 몫입니다. 마지막으로 급여이체나 카드 사용 같은 조건을 채우면 <strong>우대금리</strong>만큼 빼 줍니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 가산금리와 우대금리
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>가산금리</strong>는 은행이 지표금리에 더하는 금리로, 돈을 떼일 위험(신용위험), 은행의 업무 비용, 목표 이익 등을 반영합니다. <strong>우대금리</strong>는 은행이 정한 조건을 채운 고객에게 깎아 주는 금리입니다. 최종 대출금리 = 지표금리 + 가산금리 - 우대금리입니다.</p>
+</div>
+</div>
+<p>가산금리 가운데 사람마다 크게 달라지는 부분이 신용위험입니다. 은행은 빌린 사람이 돈을 제때 갚지 못할 가능성을 신용점수, 소득, 담보로 따집니다. 신용점수가 높고 소득이 안정적이며 집 같은 담보가 있으면 돈을 떼일 위험이 낮으므로 가산금리가 낮아집니다. 같은 은행, 같은 날이라도 담보가 없는 신용대출이 주택담보대출보다 비싼 이유입니다.</p>
+<div id="fig-ch02-loan-types" class="quarto-float quarto-figure quarto-figure-center anchored" alt="2015년부터 2026년까지 예금은행의 일반신용대출, 주택담보대출, 전세자금대출 금리. 일반신용대출이 늘 가장 높습니다.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch02-loan-types-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch02-loan-types.svg" class="img-fluid figure-img" style="width:100.0%" alt="2015년부터 2026년까지 예금은행의 일반신용대출, 주택담보대출, 전세자금대출 금리. 일반신용대출이 늘 가장 높습니다.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch02-loan-types-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;2.9: 대출 종류별 금리
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch02-loan-types" class="quarto-xref">그림&nbsp;<span>2.9</span></a>의 세 선은 같은 은행들이 같은 달에 새로 내준 대출의 평균 금리입니다. 담보가 없는 일반신용대출(굵은 실선)이 늘 가장 위에 있고, 집을 담보로 잡는 주택담보대출과 보증기관의 보증이 붙는 전세자금대출은 그보다 1~3%p 아래에 있습니다. 2022년 12월에는 일반신용대출 금리가 7.97%까지 올라 주택담보대출(4.63%)보다 3.34%p 높았습니다. 2026년 10월에는 일반신용대출 6.43%, 주택담보대출 4.98%, 전세자금대출 4.63%였습니다. 금리가 오르는 시기에는 담보가 없는 대출의 금리가 더 큰 폭으로 오르는 경향이 있습니다.</p>
+<p><strong>손으로 해 보기.</strong> 현우와 수아가 같은 날 같은 은행에서 상담을 받았는데 지표금리가 3.0%라고 합시다. 신용점수가 높은 수아는 가산금리 1.8%p에 우대금리 0.5%p를 받아 3.0 + 1.8 - 0.5 = 4.3%가 나왔습니다. 현우는 신용카드 대금을 몇 번 늦게 낸 적이 있어 가산금리가 2.2%p였고, 급여이체 조건을 채우지 못해 우대금리가 0.2%p였습니다. 3.0 + 2.2 - 0.2 = 5.0%입니다. 3억 원을 빌린다면 0.7%p 차이는 첫해 이자만 약 210만 원(300,000,000 × 0.007)입니다.</p>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">힌트</span>팁: 가산금리를 낮추는 생활 습관
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>신용점수는 카드 대금과 통신 요금을 늦지 않게 내고, 쓰지 않는 대출 한도를 정리하고, 현금서비스나 카드론을 피하면 서서히 좋아집니다. 대출을 받기 몇 달 전부터 관리하는 것이 좋습니다. 대출을 받은 뒤 신용점수가 오르거나 소득이 늘면 은행에 <strong>금리인하요구권</strong>을 쓸 수 있습니다. 법에 정해진 권리이므로 은행 앱이나 창구에서 신청합니다.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-ch2-fixed" class="level2" data-number="2.4">
+<h2 data-number="2.4" class="anchored" data-anchor-id="sec-ch2-fixed"><span class="header-section-number">2.4</span> 고정이냐 변동이냐</h2>
+<section id="손으로-해-보기-금리-1p가-월-상환액에-미치는-영향" class="level3" data-number="2.4.1">
+<h3 data-number="2.4.1" class="anchored" data-anchor-id="손으로-해-보기-금리-1p가-월-상환액에-미치는-영향"><span class="header-section-number">2.4.1</span> 손으로 해 보기: 금리 1%p가 월 상환액에 미치는 영향</h3>
+<p>상담 직원이 보여 준 숫자로 돌아갑시다. 대출 원금 3억 원, 기간 30년(360개월), 매달 같은 금액을 갚는 방식입니다. 월 상환액은 다음 식으로 계산합니다.</p>
+<p><span id="eq-ch02-annuity"><span class="math display">\[
+M = P \times \frac{r(1+r)^n}{(1+r)^n - 1}
+\tag{2.1}\]</span></span></p>
+<p><a href="#eq-ch02-annuity" class="quarto-xref">식&nbsp;<span>2.1</span></a> 에서 <span class="math inline">\(M\)</span>은 매달 갚는 돈, <span class="math inline">\(P\)</span>는 원금, <span class="math inline">\(r\)</span>은 <strong>월</strong> 금리(연 금리 ÷ 12), <span class="math inline">\(n\)</span>은 갚는 횟수(개월 수)입니다. 계산기로 따라 하기 쉽게 원금 1억 원, 연 4%, 30년으로 먼저 해 봅시다.</p>
+<ol type="1">
+<li>월 금리: <span class="math inline">\(r = 0.04 \div 12 = 0.003333\)</span></li>
+<li><span class="math inline">\((1+r)^n = 1.003333^{360} \approx 3.3135\)</span> (계산기의 <span class="math inline">\(x^y\)</span> 단추를 씁니다)</li>
+<li>분수 부분: <span class="math inline">\(0.003333 \times 3.3135 \div (3.3135 - 1) = 0.011044 \div 2.3135 \approx 0.0047742\)</span></li>
+<li>월 상환액: <span class="math inline">\(100{,}000{,}000 \times 0.0047742 \approx 477{,}420\)</span>원. 중간에 반올림하지 않고 계산하면 477,415원입니다.</li>
+</ol>
+<p>원금이 3억 원이면 이 값의 세 배인 약 143만 2천 원입니다. 같은 방법으로 금리만 바꾸어 계산한 결과가 <a href="#fig-ch02-payment-bars" class="quarto-xref">그림&nbsp;<span>2.10</span></a>입니다.</p>
+<div id="fig-ch02-payment-bars" class="quarto-float quarto-figure quarto-figure-center anchored" alt="가상의 대출 3억 원, 30년 원리금균등 상환에서 연 3%는 126.5만 원, 4%는 143.2만 원, 5%는 161.0만 원, 6%는 179.9만 원인 막대그래프">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch02-payment-bars-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch02-payment-bars.svg" class="img-fluid figure-img" style="width:100.0%" alt="가상의 대출 3억 원, 30년 원리금균등 상환에서 연 3%는 126.5만 원, 4%는 143.2만 원, 5%는 161.0만 원, 6%는 179.9만 원인 막대그래프">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch02-payment-bars-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;2.10: 금리별 월 상환액
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch02-payment-bars" class="quarto-xref">그림&nbsp;<span>2.10</span></a>에서 금리가 연 3%에서 4%로 1%p 오르면 월 상환액은 126.5만 원에서 143.2만 원으로 약 16.7만 원 늘어납니다. 4%에서 5%로 오를 때는 약 17.8만 원, 5%에서 6%로 오를 때는 약 18.8만 원 늘어납니다. 같은 1%p라도 금리가 높을수록 늘어나는 폭이 조금씩 커집니다. 30년 동안 낸 이자의 합으로 보면 차이는 더 큽니다. 연 4%이면 이자 합계가 약 2억 1,561만 원으로 원금의 72%이고, 연 5%이면 약 2억 7,977만 원으로 원금의 93%입니다.</p>
+<p>현우와 수아의 월 실수령액은 둘이 합쳐 약 660만 원입니다. 연 4%의 143만 원이면 소득의 약 22%이고, 연 6%의 180만 원이면 약 27%입니다. 두 사람은 전세자금대출을 변동금리로 쓰고 있어서, 금리 1%p의 무게를 이미 겪고 있습니다. 1억 8천만 원을 이자만 내는 방식으로 빌렸으니 금리가 1%p 오르면 1년 이자가 180만 원, 한 달로 15만 원 늘어납니다.</p>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">힌트</span>팁: 감당할 수 있는 금리를 먼저 정합니다
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>대출을 고를 때는 지금 금리로 계산한 월 상환액만 보지 말고, 금리가 1%p, 2%p 오르면 얼마가 되는지 같이 계산해 둡니다. 그 금액을 내고도 생활비와 비상금을 지킬 수 있는지가 대출 규모를 정하는 기준이 됩니다. 은행도 대출 한도를 정할 때 앞으로의 금리 상승을 가정한 “스트레스 금리”를 더해 계산하는 제도를 쓰고 있습니다.</p>
+</div>
+</div>
+<p>이제 현우가 상담 창구에서 고민한 문제를 봅시다. 고정금리는 정해진 기간 동안 금리가 바뀌지 않고, 변동금리는 지표금리를 따라 주기적으로 바뀝니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 고정금리와 변동금리
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>고정금리</strong>는 대출 기간(또는 처음 몇 년) 동안 금리가 바뀌지 않는 방식입니다. <strong>변동금리</strong>는 COFIX 같은 지표금리가 바뀌면 정해진 주기마다 대출금리도 따라 바뀌는 방식입니다. 처음 5년 등 일정 기간만 고정하고 그 뒤 변동으로 바뀌는 <strong>혼합형</strong>도 많이 쓰입니다.</p>
+</div>
+</div>
+<p>고정금리를 고르면 금리가 오를 위험을 은행이 대신 지는 셈이므로, 보통 그 대가가 금리에 붙습니다. 그래서 고정금리가 변동금리보다 조금 높은 때가 많습니다. 하지만 늘 그런 것은 아닙니다.</p>
+<div id="fig-ch02-fixed-variable" class="quarto-float quarto-figure quarto-figure-center anchored" alt="2013년부터 2026년까지 예금은행 고정형 주택담보대출 금리 실선과 변동형 금리 파선. 2022년 말에는 변동형이 고정형보다 높고, 2026년에는 고정형이 더 높습니다.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch02-fixed-variable-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch02-fixed-variable.svg" class="img-fluid figure-img" style="width:100.0%" alt="2013년부터 2026년까지 예금은행 고정형 주택담보대출 금리 실선과 변동형 금리 파선. 2022년 말에는 변동형이 고정형보다 높고, 2026년에는 고정형이 더 높습니다.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch02-fixed-variable-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;2.11: 고정형과 변동형 주택담보대출 금리
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch02-fixed-variable" class="quarto-xref">그림&nbsp;<span>2.11</span></a>의 두 선은 오랫동안 거의 붙어 다니다가 2019년 이후 자주 엇갈렸습니다. 2022년 12월에는 변동형이 5.37%, 고정형이 4.50%로 변동형이 0.87%p나 더 높았습니다. 단기 금리가 빠르게 오르는데 시장은 몇 년 뒤 금리가 다시 내릴 것으로 보았기 때문입니다. 2026년 10월에는 고정형 5.13%, 변동형 4.90%로 다시 고정형이 더 높습니다. 어느 쪽이 싼지는 시기마다 달랐고, 대출을 받는 날 싸 보이는 쪽이 30년 동안 쌀지는 아무도 알 수 없습니다.</p>
+<div class="callout callout-style-default callout-warning no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">경고</span>주의: 고정과 변동은 맞히기가 아니라 고르기입니다
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>고정과 변동의 선택은 앞으로 금리가 오를지 내릴지 맞히는 문제가 아닙니다. 금리가 오르면 생활이 흔들리는 집(소득에 비해 대출이 많은 집, 소득이 일정한 집)은 조금 비싸더라도 고정금리로 상환액을 미리 정해 두는 쪽이 마음 편할 수 있습니다. 몇 년 안에 갚을 계획이 있거나 금리 변화를 감당할 여유가 있는 집은 변동금리를 고려할 수 있습니다. 대출을 일찍 갚을 때 내는 중도상환수수료와 금리가 바뀌는 주기도 함께 확인합니다.</p>
+</div>
+</div>
+</section>
+<section id="원리금균등과-원금균등" class="level3" data-number="2.4.2">
+<h3 data-number="2.4.2" class="anchored" data-anchor-id="원리금균등과-원금균등"><span class="header-section-number">2.4.2</span> 원리금균등과 원금균등</h3>
+<p>상담 직원이 말한 “상환 방식”은 원금을 어떤 순서로 갚느냐의 문제입니다. 대표적인 방식이 둘입니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 원리금균등 상환과 원금균등 상환
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>원리금균등 상환</strong>은 원금과 이자를 합친 월 상환액이 매달 같은 방식입니다. 초기에는 상환액의 대부분이 이자이고, 시간이 지날수록 원금의 비중이 커집니다. <strong>원금균등 상환</strong>은 원금을 매달 같은 금액씩 갚고, 이자는 남은 원금에 대해 내는 방식입니다. 처음 상환액이 가장 크고 점점 줄어듭니다.</p>
+</div>
+</div>
+<p>원금균등의 월 상환액은 식이 간단합니다. <span class="math inline">\(k\)</span>번째 달에 내는 돈은 다음과 같습니다.</p>
+<p><span id="eq-ch02-equal-principal"><span class="math display">\[
+M_k = \frac{P}{n} + \left(P - \frac{P}{n}(k-1)\right) \times r
+\tag{2.2}\]</span></span></p>
+<p><a href="#eq-ch02-equal-principal" class="quarto-xref">식&nbsp;<span>2.2</span></a> 의 앞부분 <span class="math inline">\(P/n\)</span>은 매달 같은 원금이고, 뒷부분은 그때까지 남은 원금에 붙는 이자입니다.</p>
+<p><strong>손으로 해 보기.</strong> 숫자를 작게 해서 두 방식을 비교해 봅시다. 1,200만 원을 연 6%(월 0.5%)로 12개월 동안 빌린다고 합시다.</p>
+<div id="tbl-ch02-amort" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch02-amort-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+표&nbsp;2.2: 1,200만 원, 연 6%, 12개월 상환 비교(단위: 원)
+</figcaption>
+<div aria-describedby="tbl-ch02-amort-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 8%">
+<col style="width: 17%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 17%">
+<col style="width: 14%">
+<col style="width: 14%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>회차</th>
+<th>원리금균등: 상환액</th>
+<th>이자</th>
+<th>원금</th>
+<th>원금균등: 상환액</th>
+<th>이자</th>
+<th>원금</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>1,032,797</td>
+<td>60,000</td>
+<td>972,797</td>
+<td>1,060,000</td>
+<td>60,000</td>
+<td>1,000,000</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>1,032,797</td>
+<td>55,136</td>
+<td>977,661</td>
+<td>1,055,000</td>
+<td>55,000</td>
+<td>1,000,000</td>
+</tr>
+<tr class="odd">
+<td>12</td>
+<td>1,032,797</td>
+<td>5,138</td>
+<td>1,027,659</td>
+<td>1,005,000</td>
+<td>5,000</td>
+<td>1,000,000</td>
+</tr>
+<tr class="even">
+<td>이자 합계</td>
+<td></td>
+<td>393,566</td>
+<td></td>
+<td></td>
+<td>390,000</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><a href="#tbl-ch02-amort" class="quarto-xref">표&nbsp;<span>2.2</span></a>를 계산기로 따라가 봅시다. 첫 달 이자는 두 방식 모두 12,000,000 × 0.005 = 60,000원입니다. 원리금균등은 <a href="#eq-ch02-annuity" class="quarto-xref">식&nbsp;<span>2.1</span></a> 로 구한 1,032,797원을 내므로 원금은 972,797원을 갚고, 남은 원금은 11,027,203원입니다. 둘째 달 이자는 11,027,203 × 0.005 ≈ 55,136원입니다. 원금균등은 원금을 매달 100만 원씩 갚으므로 둘째 달 남은 원금이 1,100만 원이고, 이자는 55,000원입니다. 원금균등은 원금을 더 빨리 줄이므로 이자 합계가 3,566원 적습니다. 기간이 1년이라 차이가 작지만 30년이면 이야기가 달라집니다.</p>
+<div id="fig-ch02-amort-paths" class="quarto-float quarto-figure quarto-figure-center anchored" alt="가상의 대출 3억 원, 연 4%, 30년. 원리금균등은 143만 원 수평선, 원금균등은 첫 달 183만 원에서 마지막 달 84만 원으로 내려가는 직선">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch02-amort-paths-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch02-amort-paths.svg" class="img-fluid figure-img" style="width:100.0%" alt="가상의 대출 3억 원, 연 4%, 30년. 원리금균등은 143만 원 수평선, 원금균등은 첫 달 183만 원에서 마지막 달 84만 원으로 내려가는 직선">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch02-amort-paths-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;2.12: 원리금균등과 원금균등의 월 상환액
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch02-amort-paths" class="quarto-xref">그림&nbsp;<span>2.12</span></a>는 3억 원, 연 4%, 30년 대출을 두 방식으로 갚을 때의 월 상환액입니다. 원리금균등(실선)은 360번 내내 약 143.2만 원입니다. 원금균등(파선)은 첫 달 183.3만 원으로 시작해 마지막 달 83.6만 원까지 일정하게 줄어듭니다. 두 선은 145회 무렵(12년쯤)에 만납니다. 이자 합계는 원리금균등이 약 2억 1,561만 원, 원금균등이 1억 8,050만 원으로 원금균등이 약 3,511만 원 적습니다. 대신 원금균등은 첫해에 매달 37만~40만 원을 더 내야 하고, 이 차이는 12년 동안 조금씩 줄어듭니다. 신혼 초기 지출이 많은 집에는 이 부담이 클 수 있습니다.</p>
+<div id="fig-ch02-amort-split" class="quarto-float quarto-figure quarto-figure-center anchored" alt="원리금균등 상환 회차별 막대. 1회에는 이자 100만 원과 원금 43만 원, 180회에는 이자 65만 원과 원금 78만 원, 360회에는 거의 모두 원금입니다.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch02-amort-split-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch02-amort-split.svg" class="img-fluid figure-img" style="width:100.0%" alt="원리금균등 상환 회차별 막대. 1회에는 이자 100만 원과 원금 43만 원, 180회에는 이자 65만 원과 원금 78만 원, 360회에는 거의 모두 원금입니다.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch02-amort-split-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;2.13: 원리금균등 상환액의 구성
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch02-amort-split" class="quarto-xref">그림&nbsp;<span>2.13</span></a>은 원리금균등의 월 143.2만 원 안을 들여다본 것입니다. 첫 달에는 이자가 100만 원(300,000,000 × 0.04 ÷ 12)이고 원금은 43만 원만 줄어듭니다. 15년째인 180회에도 이자가 65만 원으로 원금(78만 원)과 비슷합니다. 원금이 이자보다 많아지는 것은 약 152회, 12년 반쯤 지난 뒤입니다. 그래서 원리금균등으로 빌린 뒤 몇 년 만에 집을 팔면, 그동안 꼬박꼬박 갚았는데도 남은 대출이 생각보다 많이 줄지 않았다는 사실에 놀라게 됩니다.</p>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">힌트</span>팁: 상환 방식은 처음 몇 년의 현금흐름으로 고릅니다
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>이자 합계만 보면 원금균등이 늘 유리하지만, 첫해에는 월 상환액이 37만~40만 원 더 많습니다. 초기 생활비, 비상금, 아이 계획을 함께 놓고 정합니다. 원리금균등으로 빌린 뒤 여윳돈이 생길 때 일부를 미리 갚으면(중도상환수수료를 확인한 뒤) 이자를 줄일 수 있습니다.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-ch2-bond" class="level2" data-number="2.5">
+<h2 data-number="2.5" class="anchored" data-anchor-id="sec-ch2-bond"><span class="header-section-number">2.5</span> 채권과 금리의 시소</h2>
+<section id="금리가-오르면-채권값이-내려가는-이유" class="level3" data-number="2.5.1">
+<h3 data-number="2.5.1" class="anchored" data-anchor-id="금리가-오르면-채권값이-내려가는-이유"><span class="header-section-number">2.5.1</span> 금리가 오르면 채권값이 내려가는 이유</h3>
+<p>수아의 회사 동료가 했다는 말로 넘어갑시다. “금리가 오르면 채권값이 떨어진다.” 이 말을 이해하려면 먼저 채권이 무엇인지 알아야 합니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 채권
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>채권</strong>은 정부, 공공기관, 기업이 돈을 빌리면서 발행하는 차용증서입니다. 정해진 날(만기)에 원금(액면)을 돌려주고, 그때까지 정해진 이자(표면이자)를 주기로 약속합니다. 정부가 발행하는 채권을 <strong>국고채</strong>라고 합니다. 채권은 만기 전에도 시장에서 사고팔 수 있고, 그때의 값을 <strong>채권 가격</strong>이라고 합니다.</p>
+</div>
+</div>
+<p>예를 들어 봅시다. 정부가 액면 1만 원, 만기 3년, 해마다 300원(연 3%)의 이자를 주는 채권을 발행했고, 현우가 이 채권을 1만 원에 샀습니다. 그런데 다음 날 시장금리가 연 4%로 올라, 새로 발행되는 같은 조건의 채권은 해마다 400원을 준다고 합시다. 다른 사람이 현우의 채권을 1만 원에 사려고 할까? 같은 1만 원으로 해마다 400원을 주는 새 채권을 살 수 있으니, 현우의 채권은 1만 원보다 싸야 팔립니다. 얼마나 싸야 할까? 현우의 채권에서 받을 돈을 새 금리 4%로 할인해 오늘의 값으로 바꾸면 됩니다.</p>
+<p><strong>손으로 해 보기.</strong> 현우의 채권이 앞으로 주는 돈은 1년 뒤 300원, 2년 뒤 300원, 3년 뒤 10,300원(이자와 원금)입니다. 시장금리 4%로 오늘의 값을 구합니다.</p>
+<p><span class="math display">\[
+\frac{300}{1.04} + \frac{300}{1.04^2} + \frac{10{,}300}{1.04^3} = 288.5 + 277.4 + 9{,}156.6 \approx 9{,}722\text{원}
+\]</span></p>
+<p>시장금리가 1%p 오르자 채권값이 1만 원에서 9,722원으로 약 2.8% 내렸습니다. 반대로 시장금리가 연 2%로 내리면 같은 계산으로 값은 10,288원이 됩니다. 이렇게 할인해서 오늘의 값을 구한 것을 <strong>현재가치</strong>라고 합니다.</p>
+<div id="fig-ch02-seesaw" class="quarto-float quarto-figure quarto-figure-center anchored" alt="시소 그림. 왼쪽의 시장금리(연 3%에서 4%로)가 올라가고, 오른쪽의 채권값(1만 원에서 9,722원으로)이 내려갑니다.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch02-seesaw-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch02-seesaw.svg" class="img-fluid figure-img" style="width:100.0%" alt="시소 그림. 왼쪽의 시장금리(연 3%에서 4%로)가 올라가고, 오른쪽의 채권값(1만 원에서 9,722원으로)이 내려갑니다.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch02-seesaw-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;2.14: 채권값과 금리의 시소
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-ch02-seesaw" class="quarto-xref">그림&nbsp;<span>2.14</span></a>처럼 시장금리와 이미 발행된 채권의 값은 시소의 양 끝에 앉아 있습니다. 한쪽이 올라가면 다른 쪽이 내려갑니다. 시소의 받침점은 채권에 이미 정해진 이자(현우의 채권은 해마다 300원)입니다. 이자는 바꿀 수 없으니, 시장금리가 바뀌면 채권의 값이 대신 움직여 새 금리에 맞춥니다. 신문에서 “채권 금리가 올랐다”는 말과 “채권값이 내렸다”는 말이 같은 일을 가리키는 이유입니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 채권 수익률
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>채권 수익률</strong>(채권 금리)은 지금 값으로 채권을 사서 만기까지 들고 있을 때 1년에 얻는 수익의 비율입니다. 9,722원에 산 현우의 채권은 만기까지 들고 있으면 연 4%의 수익을 냅니다. 뉴스에 나오는 “국고채 3년 금리”는 이 수익률입니다.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-warning no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">경고</span>주의: 만기까지 들고 있으면 손실이 확정되지 않습니다
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>채권값이 내렸다고 해서 정부가 원금을 덜 돌려주는 것은 아닙니다. 현우가 채권을 만기까지 들고 있으면 약속대로 이자와 1만 원을 받습니다. 채권값의 변화가 손익으로 확정되는 것은 만기 전에 팔 때입니다. 다만 다른 곳에 더 높은 이자를 받을 기회를 놓쳤다는 점에서 기회비용은 생깁니다.</p>
+</div>
+</div>
+</section>
+<section id="장기-금리와-단기-금리" class="level3" data-number="2.5.2">
+<h3 data-number="2.5.2" class="anchored" data-anchor-id="장기-금리와-단기-금리"><span class="header-section-number">2.5.2</span> 장기 금리와 단기 금리</h3>
+<p>같은 정부가 발행한 국고채라도 만기에 따라 금리가 다릅니다. 만기가 1년인 국고채와 10년인 국고채의 금리를 만기 순서로 이어 그린 선을 <strong>수익률 곡선</strong>이라고 합니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 수익률 곡선
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>수익률 곡선</strong>은 같은 발행자의 채권 금리를 만기가 짧은 것부터 긴 것까지 이어 그린 선입니다. 보통은 만기가 길수록 금리가 높아 오른쪽 위로 올라가는 모양입니다. 오랜 기간 돈을 묶어 두는 데 따르는 불확실성의 대가가 붙기 때문입니다.</p>
+</div>
+</div>
+<p>장기 금리에는 두 가지가 담깁니다. 하나는 앞으로 몇 년 동안 단기 금리가 어떻게 될지에 대한 예상입니다. 10년짜리 채권을 한 번 사는 것과 1년짜리 채권을 10번 이어 사는 것은 비슷한 결과를 내야 하므로, 앞으로 단기 금리가 오를 것으로 예상하면 장기 금리가 지금의 단기 금리보다 높아집니다. 다른 하나는 오랫동안 돈을 묶어 두는 위험에 대한 덤입니다. 그래서 평소에는 수익률 곡선이 오른쪽 위로 올라갑니다.</p>
+<div id="fig-ch02-yield-curves" class="quarto-float quarto-figure quarto-figure-center anchored" alt="국고채 만기 1년, 3년, 5년, 10년, 20년, 30년 금리를 세 시점으로 이어 그린 곡선. 2020년 8월은 낮고 오른쪽 위로 올라가며, 2022년 12월은 거의 평평하고 조금 내려가며, 2026년 10월은 높고 오른쪽 위로 올라갑니다.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch02-yield-curves-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch02-yield-curves.svg" class="img-fluid figure-img" style="width:100.0%" alt="국고채 만기 1년, 3년, 5년, 10년, 20년, 30년 금리를 세 시점으로 이어 그린 곡선. 2020년 8월은 낮고 오른쪽 위로 올라가며, 2022년 12월은 거의 평평하고 조금 내려가며, 2026년 10월은 높고 오른쪽 위로 올라갑니다.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch02-yield-curves-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;2.15: 국고채 수익률 곡선
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch02-yield-curves" class="quarto-xref">그림&nbsp;<span>2.15</span></a>는 세 시점의 국고채 수익률 곡선입니다. 2020년 8월(옅은 선)은 기준금리가 0.50%였던 때로, 1년 0.67%에서 30년 1.57%까지 전체가 낮고 오른쪽 위로 올라갑니다. 2022년 12월(파선)은 기준금리를 빠르게 올리던 때로, 1년 3.71%, 10년 3.54%, 30년 3.53%처럼 거의 평평하고 오히려 만기가 길수록 조금 낮습니다. 시장이 단기 금리가 지금은 높지만 몇 년 뒤에는 내려갈 것으로 보았다는 뜻입니다. 2026년 10월(굵은 실선)은 1년 3.69%에서 30년 4.31%까지 다시 오른쪽 위로 올라가는 모양입니다. <a href="#fig-ch02-fixed-variable" class="quarto-xref">그림&nbsp;<span>2.11</span></a>에서 2022년 말 고정형 대출이 변동형보다 쌌던 것도 이 곡선의 모양과 관련이 있습니다. 고정형 대출은 대개 만기가 긴 은행채 금리를, 변동형은 단기 금리에 가까운 COFIX를 기준으로 삼기 때문입니다.</p>
+<p><strong>손으로 해 보기.</strong> 만기가 길면 금리 변화에 채권값이 더 크게 흔들립니다. 앞의 계산을 만기 10년, 해마다 300원 주는 채권으로 바꾸어 봅시다. 시장금리가 3%에서 4%로 오르면 10년 동안의 이자와 원금을 4%로 할인한 값은 약 9,189원으로, 3년짜리(9,722원)보다 두 배 넘게 내립니다. 2%로 내리면 약 10,898원으로 오릅니다. 할인해야 할 돈이 먼 미래에 많이 있을수록 금리 변화의 영향이 커지기 때문입니다.</p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span>직접 찾아보기: 국고채 만기별 금리
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>ECOS의 통계표 “1.3.2.2. 시장금리(월,분기,년)”(721Y001)를 엽니다.</li>
+<li>항목에서 “국고채(1년)”, “국고채(3년)”, “국고채(5년)”, “국고채(10년)”, “국고채(20년)”, “국고채(30년)”을 모두 고르고, 주기를 “월”로 둡니다.</li>
+<li>원하는 달 하나의 값을 만기 순서로 적어 이으면 그 달의 수익률 곡선이 됩니다. 2022년 12월에 1년(3.71%)이 10년(3.54%)보다 높은지 확인해 보세요.</li>
+<li>매일의 값은 같은 내용을 담은 일별 통계표(시장금리(일별))에서 볼 수 있습니다.</li>
+</ol>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-ch2-inversion" class="level2" data-number="2.6">
+<h2 data-number="2.6" class="anchored" data-anchor-id="sec-ch2-inversion"><span class="header-section-number">2.6</span> 장단기 금리차가 뒤집힐 때</h2>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span>노트: 장단기 금리차가 뒤집힐 때
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>장기 금리에서 단기 금리를 뺀 값을 <strong>장단기 금리차</strong>라고 합니다. 평소에는 장기 금리가 더 높아 이 값이 0보다 큽니다. 그런데 가끔 단기 금리가 장기 금리보다 높아져 금리차가 0 아래로 내려갑니다. 이를 <strong>장단기 금리차 역전</strong>이라고 합니다.</p>
+<p>역전이 일어나는 것은 대개 중앙은행이 물가를 잡으려고 단기 금리를 높게 올렸는데, 시장은 그 때문에 앞으로 경기가 식고 금리가 다시 내려갈 것으로 예상할 때입니다. 미국에서는 장단기 금리차가 뒤집힌 뒤 1~2년 안에 경기 침체가 온 일이 여러 번 있었고, 아르투로 에스트렐라와 지카스 하르두벨리스가 1991년 학술지 《Journal of Finance》에 낸 논문 등 여러 연구가 이 관계를 다루었습니다. 그래서 장단기 금리차는 “불황을 앞서 알려 온 신호”의 하나로 자주 소개됩니다.</p>
+<div id="fig-ch02-term-spread" class="quarto-float quarto-figure quarto-figure-center anchored" alt="2000년 10월부터 2026년 11월까지 국고채 10년 금리에서 3년 금리를 뺀 값. 대부분 0보다 크고, 2007년 말과 2022년 말에서 2023년 초에 잠깐 0 아래로 내려갑니다.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch02-term-spread-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch02-term-spread.svg" class="img-fluid figure-img" style="width:100.0%" alt="2000년 10월부터 2026년 11월까지 국고채 10년 금리에서 3년 금리를 뺀 값. 대부분 0보다 크고, 2007년 말과 2022년 말에서 2023년 초에 잠깐 0 아래로 내려갑니다.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch02-term-spread-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;2.16: 장단기 금리차(국고채 10년 - 3년)
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch02-term-spread" class="quarto-xref">그림&nbsp;<span>2.16</span></a>는 우리나라 국고채 10년 금리에서 3년 금리를 뺀 값입니다. 2001년 10월에는 1.80%p까지 벌어졌고, 대부분의 기간에 0.2~1%p 사이에 있습니다. 0 아래로 내려간 달은 2007년 12월(-0.07%p), 2022년 9월(-0.01%p), 2022년 12월부터 2023년 3월까지(가장 낮을 때 -0.09%p) 정도로 손에 꼽을 만큼 적고, 폭도 0.1%p 안쪽입니다. 2026년 11월 값은 0.22%p입니다.</p>
+<p>이 신호를 볼 때는 세 가지를 조심합니다. 첫째, 대부분의 연구는 미국 자료로 한 것이어서, 수출 비중이 크고 해외 금리의 영향을 많이 받는 우리나라에 그대로 옮기기 어렵습니다. 둘째, 미국에서도 역전 뒤 불황이 오기까지 걸린 시간이 몇 달에서 2년 가까이까지 들쭉날쭉했고, 역전이 있었는데 불황이 오지 않은 때도 있었습니다. 셋째, 어떤 만기끼리 빼느냐(10년과 3년, 10년과 2년, 10년과 3개월)에 따라 역전 여부가 달라집니다. 장단기 금리차는 지금 경제가 어디쯤인지 판정하거나 투자 시점을 고르는 도구가 아니라, 시장이 앞날을 어떻게 보는지 읽는 여러 숫자 가운데 하나로 쓰는 것이 알맞습니다. 미국의 장단기 금리차와 경기 침체의 관계는 5장에서 다시 다룹니다.</p>
+</div>
+</div>
+<p>상담을 받은 날 저녁, 현우와 수아는 식탁에 상담 직원이 준 종이와 계산기를 올려놓았습니다. 수아는 “기준금리 3%대”라는 뉴스 제목 아래에 시장금리와 가산금리라는 두 층이 더 있다는 것을 알게 되었습니다. 현우는 원리금균등으로 3억 원을 빌리면 첫 달 143만 원 가운데 100만 원이 이자라는 계산을 해 보고 한참 말이 없었습니다.</p>
+<p>두 사람은 고정과 변동 가운데 무엇이 쌀지 맞히려던 생각을 접었습니다. 대신 금리가 지금보다 2%p 높아져도 매달 갚을 수 있는 금액을 먼저 정하고, 그 안에서 대출 규모를 정하기로 했습니다. 현우의 신용점수를 1년 동안 관리해 가산금리를 조금이라도 낮추자는 계획도 세웠습니다. 수아는 휴대전화 달력에 금통위 회의 날짜 여덟 개를 적어 두었습니다. 다음 장에서 두 사람은 금리를 움직이는 가장 큰 이유인 물가를, 1년 만에 늘어난 장바구니 영수증으로 만납니다.</p>
+</section>
+<section id="sec-ch2-summary" class="level2" data-number="2.7">
+<h2 data-number="2.7" class="anchored" data-anchor-id="sec-ch2-summary"><span class="header-section-number">2.7</span> 장 정리</h2>
+<section id="배운-것" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="배운-것">배운 것</h3>
+<div id="tbl-ch02-summary" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch02-summary-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+표&nbsp;2.3: 2장에서 배운 것
+</figcaption>
+<div aria-describedby="tbl-ch02-summary-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 18%">
+<col style="width: 40%">
+<col style="width: 40%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>개념</th>
+<th>뜻</th>
+<th>기억할 점</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>금리</td>
+<td>빌린 돈에 붙는 이자의 비율</td>
+<td>빌리는 사람에게는 지금 쓰는 값, 맡기는 사람에게는 기다리는 값</td>
+</tr>
+<tr class="even">
+<td>실질금리</td>
+<td>명목금리 - 물가상승률</td>
+<td>2022년 6월 정기예금 실질금리는 약 -3.7%p</td>
+</tr>
+<tr class="odd">
+<td>기준금리</td>
+<td>한국은행이 정하는 정책금리</td>
+<td>금통위 7명, 연 8회 회의, 물가안정목표 2%</td>
+</tr>
+<tr class="even">
+<td>시장금리</td>
+<td>콜, CD, 국고채, 은행채 금리</td>
+<td>장기 금리는 앞으로의 기준금리 예상을 먼저 반영</td>
+</tr>
+<tr class="odd">
+<td>COFIX</td>
+<td>은행 자금조달비용의 가중평균</td>
+<td>변동금리 대출의 대표 지표금리</td>
+</tr>
+<tr class="even">
+<td>대출금리</td>
+<td>지표금리 + 가산금리 - 우대금리</td>
+<td>가산금리는 신용위험, 비용, 이익을 반영</td>
+</tr>
+<tr class="odd">
+<td>고정과 변동</td>
+<td>금리를 묶어 두느냐, 따라가느냐</td>
+<td>어느 쪽이 쌀지는 시기마다 달랐음</td>
+</tr>
+<tr class="even">
+<td>원리금균등과 원금균등</td>
+<td>매달 같은 금액 대 매달 같은 원금</td>
+<td>원금균등은 이자 합계가 적고 초기 부담이 큼</td>
+</tr>
+<tr class="odd">
+<td>채권 가격</td>
+<td>앞으로 받을 돈의 현재가치</td>
+<td>금리가 오르면 내려가고, 만기가 길수록 크게 움직임</td>
+</tr>
+<tr class="even">
+<td>장단기 금리차</td>
+<td>장기 금리 - 단기 금리</td>
+<td>역전은 불황을 앞서 알려 온 신호의 하나일 뿐, 판정 도구가 아님</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="흔한-실수-모음" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="흔한-실수-모음">흔한 실수 모음</h3>
+<ul>
+<li><strong>기준금리가 곧 내 대출금리라고 생각합니다.</strong> 내 대출금리는 기준금리 위에 시장금리와 가산금리가 더해진 값이고, 기준금리와의 거리는 시기마다 다릅니다.</li>
+<li><strong>기준금리가 바뀐 날 대출금리도 바로 바뀐다고 생각합니다.</strong> 변동금리 대출은 정해진 주기(6개월, 12개월 등)마다 지표금리를 새로 적용하므로, 실제 상환액이 바뀌는 것은 몇 달 뒤일 수 있습니다.</li>
+<li><strong>금리 1%p를 1%로 읽습니다.</strong> 연 4%에서 5%로 오른 것은 1%p 오른 것이고, 이자는 25% 늘어난 것입니다.</li>
+<li><strong>통장 금리만 봅니다.</strong> 물가상승률이 예금금리보다 높으면 이자를 받아도 구매력은 줄어듭니다.</li>
+<li><strong>원리금균등이 원금균등보다 이자가 적다고 생각합니다.</strong> 원금을 늦게 갚는 원리금균등이 이자 합계는 더 큽니다. 대신 초기 부담이 가볍습니다.</li>
+<li><strong>채권값이 내리면 원금을 잃는다고 생각합니다.</strong> 만기까지 들고 있으면 약속한 이자와 원금을 받습니다. 값의 변화는 만기 전에 팔 때 손익이 됩니다.</li>
+</ul>
+</section>
+<section id="친구에게-설명해-보기" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="친구에게-설명해-보기">친구에게 설명해 보기</h3>
+<p>아래 질문에 친구에게 말하듯 두세 문장으로 답해 보세요.</p>
+<ol type="1">
+<li>기준금리가 3%대인데 내 주택담보대출 금리가 4%대 후반인 이유를 금리의 세 층으로 설명하세요.</li>
+<li>예금금리가 3%인데 “실질금리가 마이너스”라는 뉴스가 나왔습니다. 어떤 상황인지 설명하세요.</li>
+<li>금리가 오르면 이미 발행된 채권의 값이 내려가는 이유를 시소에 빗대어 설명하세요.</li>
+<li>친구가 고정금리와 변동금리 가운데 무엇이 이득이냐고 묻습니다. 무엇을 기준으로 고르면 좋을지 설명하세요.</li>
+</ol>
+</section>
+</section>
+<section id="sec-ch2-quiz" class="level2" data-number="2.8">
+<h2 data-number="2.8" class="anchored" data-anchor-id="sec-ch2-quiz"><span class="header-section-number">2.8</span> 마무리 퀴즈</h2>
+<section id="ox-문제" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="ox-문제">OX 문제</h3>
+<div class="callout callout-style-default callout-caution no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">주의</span>퀴즈: OX
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>1.</strong> 정기예금 금리가 연 3%이고 물가상승률이 연 4%이면 실질금리는 약 -1%입니다. ( )</p>
+<p><strong>2.</strong> 우리나라의 기준금리는 금융위원회가 정합니다. ( )</p>
+<p><strong>3.</strong> 시장금리가 오르면 이미 발행된 채권의 가격은 내려갑니다. ( )</p>
+<p><strong>4.</strong> 원리금균등 상환은 원금균등 상환보다 같은 조건에서 이자 합계가 적습니다. ( )</p>
+<p><strong>5.</strong> 다른 조건이 같다면 만기가 긴 채권일수록 금리 변화에 가격이 더 크게 움직입니다. ( )</p>
+</div>
+</div>
+</section>
+<section id="객관식" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="객관식">객관식</h3>
+<div class="callout callout-style-default callout-caution no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">주의</span>퀴즈: 객관식
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>6.</strong> 은행의 최종 대출금리를 바르게 나타낸 것을 고르세요.</p>
+<p>① 기준금리 + 예대금리차 ② 지표금리 + 가산금리 - 우대금리 ③ 국고채 금리 - 우대금리 ④ 예금금리 + 물가상승률</p>
+<p><strong>7.</strong> 기준금리가 오를 때 일반적으로 나타나는 일이 아닌 것을 고르세요.</p>
+<p>① 변동금리 대출의 이자 부담이 늘어납니다. ② 예금금리가 오릅니다. ③ 이미 발행된 채권의 값이 오릅니다. ④ 소비와 투자가 줄어드는 쪽으로 압력을 받습니다.</p>
+<p><strong>8.</strong> 3억 원을 30년 동안 원리금균등으로 빌릴 때, 연 4%의 월 상환액이 약 143.2만 원입니다. 연 5%의 월 상환액에 가장 가까운 것을 고르세요.</p>
+<p>① 약 144만 원 ② 약 150만 원 ③ 약 161만 원 ④ 약 179만 원</p>
+<p><strong>9.</strong> 한국은행이 2016년부터 삼고 있는 물가안정목표를 고르세요.</p>
+<p>① 소비자물가 상승률 연 1% ② 소비자물가 상승률 연 2% ③ 소비자물가 상승률 연 3% ④ 근원물가 상승률 연 2.5%</p>
+<p><strong>10.</strong> 액면 1만 원, 만기 3년, 해마다 300원 이자를 주는 채권이 있습니다. 시장금리가 연 3%에서 연 2%로 내리면 이 채권의 값에 대한 설명으로 옳은 것을 고르세요.</p>
+<p>① 1만 원 그대로입니다. ② 1만 원보다 내려갑니다. ③ 1만 원보다 올라갑니다. ④ 이자가 200원으로 줄어듭니다.</p>
+</div>
+</div>
+</section>
+<section id="그래프와-표-해석" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="그래프와-표-해석">그래프와 표 해석</h3>
+<div class="callout callout-style-default callout-caution no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">주의</span>퀴즈: 그래프와 표 해석
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>11.</strong> <a href="#fig-ch02-market-rates" class="quarto-xref">그림&nbsp;<span>2.6</span></a>와 본문을 보고 답하세요.</p>
+<ol type="1">
+<li><p>2025년 10월부터 2026년 6월까지 기준금리는 2.50%로 그대로였습니다. 같은 기간 국고채 3년 금리는 몇 %에서 몇 %로 바뀌었는지 쓰세요.</p></li>
+<li><p>기준금리가 그대로인데 국고채 3년 금리가 움직인 이유를 한 문장으로 쓰세요.</p></li>
+</ol>
+<p><strong>12.</strong> <a href="#fig-ch02-fixed-variable" class="quarto-xref">그림&nbsp;<span>2.11</span></a>을 보고 답하세요.</p>
+<ol type="1">
+<li><p>2022년 12월 고정형과 변동형 주택담보대출 금리 가운데 어느 쪽이 몇 %p 더 높았는지 쓰세요.</p></li>
+<li><p>2026년 10월에는 어느 쪽이 더 높았는지 쓰고, 이 두 시점의 비교에서 얻을 수 있는 교훈을 한 문장으로 쓰세요.</p></li>
+</ol>
+<p><strong>13.</strong> <a href="#tbl-ch02-amort" class="quarto-xref">표&nbsp;<span>2.2</span></a>를 보고 답하세요.</p>
+<ol type="1">
+<li><p>원금균등 방식에서 3회차의 상환액을 계산하세요(3회차 시작 때 남은 원금은 1,000만 원입니다).</p></li>
+<li><p>두 방식의 이자 합계 차이를 쓰세요.</p></li>
+</ol>
+<p><strong>14.</strong> <a href="#fig-ch02-real-rate" class="quarto-xref">그림&nbsp;<span>2.2</span></a>에서 2022년 6월 정기예금 금리는 2.32%, 물가상승률은 6.04%였습니다. 이때 1천만 원을 1년 정기예금에 넣었다면 이자와 구매력이 각각 어떻게 되었을지, 실질금리를 계산해 설명하세요.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="정답과-해설" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="정답과-해설">정답과 해설</h2>
+<div class="callout callout-style-default callout-caution no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-30-contents" aria-controls="callout-30" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">주의</span>정답 보기
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-30" class="callout-30-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><strong>1.</strong> O. 실질금리 ≈ 명목금리 - 물가상승률 = 3 - 4 = -1%입니다.</p>
+<p><strong>2.</strong> X. 기준금리는 한국은행 금융통화위원회가 정합니다. 금융위원회는 금융회사 감독 정책을 맡는 정부 기관입니다.</p>
+<p><strong>3.</strong> O. 이미 정해진 이자를 주는 채권은 새 채권보다 덜 매력적이 되므로 값이 내려가 새 금리에 맞춥니다.</p>
+<p><strong>4.</strong> X. 원리금균등은 초기에 원금을 적게 갚기 때문에 남은 원금이 천천히 줄어 이자 합계가 더 큽니다. 3억 원, 연 4%, 30년이면 원리금균등 약 2억 1,561만 원, 원금균등 1억 8,050만 원입니다.</p>
+<p><strong>5.</strong> O. 만기 3년 채권은 금리가 3%에서 4%로 오를 때 9,722원으로, 만기 10년 채권은 9,189원으로 내려갑니다.</p>
+<p><strong>6.</strong> ②. 지표금리(COFIX, 금융채 금리 등)에 가산금리를 더하고 우대금리를 뺍니다.</p>
+<p><strong>7.</strong> ③. 금리가 오르면 이미 발행된 채권의 값은 내려갑니다.</p>
+<p><strong>8.</strong> ③. <a href="#fig-ch02-payment-bars" class="quarto-xref">그림&nbsp;<span>2.10</span></a>에서 연 5%는 약 161.0만 원입니다. 1%p 오르면 월 약 17.8만 원이 늘어납니다.</p>
+<p><strong>9.</strong> ②. 소비자물가 상승률 연 2%입니다.</p>
+<p><strong>10.</strong> ③. 시장금리가 내리면 연 3% 이자를 주는 기존 채권이 더 매력적이 되어 값이 오릅니다. 계산하면 약 10,288원입니다. 이자 300원은 바뀌지 않습니다.</p>
+<p><strong>11.</strong> (1) 2.60%에서 3.79%로 올랐습니다. (2) 국고채 3년 금리에는 앞으로 3년 동안의 기준금리에 대한 시장의 예상이 담기는데, 시장이 기준금리가 오를 것으로 예상했기 때문입니다. 실제로 기준금리는 2026년 7월에 올랐습니다.</p>
+<p><strong>12.</strong> (1) 변동형(5.37%)이 고정형(4.50%)보다 0.87%p 높았습니다. (2) 고정형(5.13%)이 변동형(4.90%)보다 높았습니다. 어느 쪽이 싼지는 시기마다 바뀌므로, 대출을 받는 날 싼 쪽을 맞히기보다 금리 변화를 감당할 수 있는지를 기준으로 고르는 것이 좋습니다.</p>
+<p><strong>13.</strong> (1) 원금 1,000,000원 + 이자 10,000,000 × 0.005 = 50,000원이므로 1,050,000원입니다. (2) 393,566 - 390,000 = 3,566원입니다. 원금균등의 이자가 더 적습니다.</p>
+<p><strong>14.</strong> 실질금리는 2.32 - 6.04 = -3.72%로 약 -3.7%입니다. 1천만 원을 넣으면 이자는 약 23만 2천 원(세금 전)을 받지만, 같은 물건을 사는 데 드는 돈은 약 60만 4천 원 늘어납니다. 숫자는 늘었지만 살 수 있는 양은 약 37만 원어치 줄어든 셈입니다.</p>
+</div>
+</div>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script>
+// 캡션과 상호참조를 "[그림 1-1]" 형식으로 바꾼다(Quarto 기본은 "그림 1.1:").
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll("figcaption, caption").forEach(function (el) {
+    var n = el.firstChild;
+    while (n && n.nodeType !== 3) n = n.firstChild;   // 첫 글자 노드
+    if (!n) return;
+    n.nodeValue = n.nodeValue.replace(/^\s*(그림|표)[\s ]*(\d+)\.(\d+):\s*/, "[$1 $2-$3] ");
+  });
+  document.querySelectorAll("a.quarto-xref").forEach(function (a) {
+    a.textContent = a.textContent.replace(/(그림|표)[\s ]*(\d+)\.(\d+)/, "[$1 $2-$3]");
+  });
+});
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "복사완료!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "복사완료!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"스크롤 가능한 코드","output":"스크롤 가능한 출력"};
+  </script>
+<nav class="page-navigation" aria-label="페이지">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/01_news.html" class="pagination-link" aria-label="경제 뉴스를 우리 집 말로 읽기">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">경제 뉴스를 우리 집 말로 읽기</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/03_prices.html" class="pagination-link" aria-label="물가: 월급의 진짜 크기">
+        <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">물가: 월급의 진짜 크기</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

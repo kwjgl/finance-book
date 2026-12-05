@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img">
+<title>코스톨라니의 달걀</title>
+<desc>세로로 세운 달걀 모양 고리. 아래 끝이 저점, 위 끝이 고점입니다. 오른쪽 면을 따라 올라가며 A1 조정 단계, A2 동행 단계, A3 과장 단계, 왼쪽 면을 따라 내려오며 B1 조정 단계, B2 동행 단계, B3 과장 단계가 있습니다. 단계마다 거래량과 주식을 가진 사람 수가 적혀 있습니다.</desc>
+<rect x="0" y="0" width="640" height="420" fill="#ffffff"/>
+<ellipse cx="320" cy="210" rx="100" ry="148" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="320" y="36" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">고점</text>
+<text x="320" y="53" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">주식이 고집 센 사람에게서 흔들리는 사람에게로</text>
+<text x="320" y="378" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">저점</text>
+<text x="320" y="395" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">주식이 흔들리는 사람에게서 고집 센 사람에게로</text>
+<line x1="406.208908442305" y1="285" x2="410.0066625314284" y2="273.5428979063551" stroke="#000000" stroke-width="2.2"/>
+<polygon points="412.8,265.0 404.6,273.9 414.1,277.0" fill="#000000"/>
+<line x1="417.9240325107693" y1="180" x2="415.80191474039947" y2="168.84152814637795" stroke="#000000" stroke-width="2.2"/>
+<polygon points="414.1,160.0 411.3,171.7 421.1,169.9" fill="#000000"/>
+<line x1="227.1615720542772" y1="155" x2="224.73882219491585" y2="166.20333843149308" stroke="#000000" stroke-width="2.2"/>
+<polygon points="222.8,175.0 230.0,165.3 220.3,163.2" fill="#000000"/>
+<line x1="225.87956676018462" y1="260" x2="229.30113909367327" y2="271.38107594311987" stroke="#000000" stroke-width="2.2"/>
+<polygon points="231.9,280.0 233.5,268.0 223.9,270.9" fill="#000000"/>
+<text x="320" y="202" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4d4d4d">오른쪽 면: 오르는 길</text>
+<text x="320" y="224" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4d4d4d">왼쪽 면: 내리는 길</text>
+<circle cx="390.4746248931835" cy="315" r="5" fill="#000000"/>
+<line x1="398.4746248931835" y1="315" x2="450" y2="315" stroke="#999999" stroke-width="0.8"/>
+<text x="458" y="312" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#000000">A1 조정 단계</text>
+<text x="458" y="329" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#4d4d4d">거래 적음, 가진 사람 적음</text>
+<circle cx="418.56299502507335" cy="235" r="5" fill="#000000"/>
+<line x1="426.56299502507335" y1="235" x2="450" y2="235" stroke="#999999" stroke-width="0.8"/>
+<text x="458" y="232" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#000000">A2 동행 단계</text>
+<text x="458" y="249" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#4d4d4d">거래 늘어남, 가진 사람 늘어남</text>
+<circle cx="396.6795148082881" cy="115" r="5" fill="#000000"/>
+<line x1="404.6795148082881" y1="115" x2="450" y2="115" stroke="#999999" stroke-width="0.8"/>
+<text x="458" y="112" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#000000">A3 과장 단계</text>
+<text x="458" y="129" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#4d4d4d">거래 아주 많음, 가진 사람 아주 많음</text>
+<circle cx="243.32048519171187" cy="115" r="5" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<line x1="190" y1="115" x2="235.32048519171187" y2="115" stroke="#999999" stroke-width="0.8"/>
+<text x="182" y="112" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="end" fill="#000000">B1 조정 단계</text>
+<text x="182" y="129" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#4d4d4d">거래 적음, 가진 사람 많음</text>
+<circle cx="221.43700497492665" cy="235" r="5" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<line x1="190" y1="235" x2="213.43700497492665" y2="235" stroke="#999999" stroke-width="0.8"/>
+<text x="182" y="232" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="end" fill="#000000">B2 동행 단계</text>
+<text x="182" y="249" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#4d4d4d">거래 늘어남, 가진 사람 줄어듦</text>
+<circle cx="249.5253751068165" cy="315" r="5" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<line x1="190" y1="315" x2="241.5253751068165" y2="315" stroke="#999999" stroke-width="0.8"/>
+<text x="182" y="312" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="end" fill="#000000">B3 과장 단계</text>
+<text x="182" y="329" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#4d4d4d">거래 아주 많음, 가진 사람 아주 적음</text>
+</svg>

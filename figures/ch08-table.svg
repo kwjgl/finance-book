@@ -1,0 +1,2150 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="385.2pt" height="561.6pt" viewBox="0 0 385.2 561.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 561.6 
+L 385.2 561.6 
+L 385.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 61.862383 90.937301 
+L 88.715799 90.937301 
+L 88.715799 113.981639 
+L 61.862383 113.981639 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #999999; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 61.862383 115.985494 
+L 88.715799 115.985494 
+L 88.715799 139.029831 
+L 61.862383 139.029831 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #999999; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 61.862383 141.033687 
+L 88.715799 141.033687 
+L 88.715799 164.078024 
+L 61.862383 164.078024 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 61.862383 166.08188 
+L 88.715799 166.08188 
+L 88.715799 189.126217 
+L 61.862383 189.126217 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 61.862383 191.130072 
+L 88.715799 191.130072 
+L 88.715799 214.17441 
+L 61.862383 214.17441 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 61.862383 216.178265 
+L 88.715799 216.178265 
+L 88.715799 239.222602 
+L 61.862383 239.222602 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 61.862383 241.226458 
+L 88.715799 241.226458 
+L 88.715799 264.270795 
+L 61.862383 264.270795 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 90.429847 90.937301 
+L 117.283263 90.937301 
+L 117.283263 113.981639 
+L 90.429847 113.981639 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 90.429847 115.985494 
+L 117.283263 115.985494 
+L 117.283263 139.029831 
+L 90.429847 139.029831 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 90.429847 141.033687 
+L 117.283263 141.033687 
+L 117.283263 164.078024 
+L 90.429847 164.078024 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 90.429847 166.08188 
+L 117.283263 166.08188 
+L 117.283263 189.126217 
+L 90.429847 189.126217 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 90.429847 191.130072 
+L 117.283263 191.130072 
+L 117.283263 214.17441 
+L 90.429847 214.17441 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 90.429847 216.178265 
+L 117.283263 216.178265 
+L 117.283263 239.222602 
+L 90.429847 239.222602 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 90.429847 241.226458 
+L 117.283263 241.226458 
+L 117.283263 264.270795 
+L 90.429847 264.270795 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 118.997311 90.937301 
+L 145.850727 90.937301 
+L 145.850727 113.981639 
+L 118.997311 113.981639 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 118.997311 115.985494 
+L 145.850727 115.985494 
+L 145.850727 139.029831 
+L 118.997311 139.029831 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 118.997311 141.033687 
+L 145.850727 141.033687 
+L 145.850727 164.078024 
+L 118.997311 164.078024 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 118.997311 166.08188 
+L 145.850727 166.08188 
+L 145.850727 189.126217 
+L 118.997311 189.126217 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 118.997311 191.130072 
+L 145.850727 191.130072 
+L 145.850727 214.17441 
+L 118.997311 214.17441 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 118.997311 216.178265 
+L 145.850727 216.178265 
+L 145.850727 239.222602 
+L 118.997311 239.222602 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 118.997311 241.226458 
+L 145.850727 241.226458 
+L 145.850727 264.270795 
+L 118.997311 264.270795 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 147.564775 90.937301 
+L 174.418191 90.937301 
+L 174.418191 113.981639 
+L 147.564775 113.981639 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 147.564775 115.985494 
+L 174.418191 115.985494 
+L 174.418191 139.029831 
+L 147.564775 139.029831 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #999999; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 147.564775 141.033687 
+L 174.418191 141.033687 
+L 174.418191 164.078024 
+L 147.564775 164.078024 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #999999; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 147.564775 166.08188 
+L 174.418191 166.08188 
+L 174.418191 189.126217 
+L 147.564775 189.126217 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 147.564775 191.130072 
+L 174.418191 191.130072 
+L 174.418191 214.17441 
+L 147.564775 214.17441 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 147.564775 216.178265 
+L 174.418191 216.178265 
+L 174.418191 239.222602 
+L 147.564775 239.222602 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 147.564775 241.226458 
+L 174.418191 241.226458 
+L 174.418191 264.270795 
+L 147.564775 264.270795 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 176.132239 90.937301 
+L 202.985656 90.937301 
+L 202.985656 113.981639 
+L 176.132239 113.981639 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 176.132239 115.985494 
+L 202.985656 115.985494 
+L 202.985656 139.029831 
+L 176.132239 139.029831 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 176.132239 141.033687 
+L 202.985656 141.033687 
+L 202.985656 164.078024 
+L 176.132239 164.078024 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 176.132239 166.08188 
+L 202.985656 166.08188 
+L 202.985656 189.126217 
+L 176.132239 189.126217 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 176.132239 191.130072 
+L 202.985656 191.130072 
+L 202.985656 214.17441 
+L 176.132239 214.17441 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 176.132239 216.178265 
+L 202.985656 216.178265 
+L 202.985656 239.222602 
+L 176.132239 239.222602 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 176.132239 241.226458 
+L 202.985656 241.226458 
+L 202.985656 264.270795 
+L 176.132239 264.270795 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_37">
+    <path d="M 204.699703 90.937301 
+L 231.55312 90.937301 
+L 231.55312 113.981639 
+L 204.699703 113.981639 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #999999; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_38">
+    <path d="M 204.699703 115.985494 
+L 231.55312 115.985494 
+L 231.55312 139.029831 
+L 204.699703 139.029831 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_39">
+    <path d="M 204.699703 141.033687 
+L 231.55312 141.033687 
+L 231.55312 164.078024 
+L 204.699703 164.078024 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_40">
+    <path d="M 204.699703 166.08188 
+L 231.55312 166.08188 
+L 231.55312 189.126217 
+L 204.699703 189.126217 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_41">
+    <path d="M 204.699703 191.130072 
+L 231.55312 191.130072 
+L 231.55312 214.17441 
+L 204.699703 214.17441 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_42">
+    <path d="M 204.699703 216.178265 
+L 231.55312 216.178265 
+L 231.55312 239.222602 
+L 204.699703 239.222602 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_43">
+    <path d="M 204.699703 241.226458 
+L 231.55312 241.226458 
+L 231.55312 264.270795 
+L 204.699703 264.270795 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_44">
+    <path d="M 233.267167 90.937301 
+L 260.120584 90.937301 
+L 260.120584 113.981639 
+L 233.267167 113.981639 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_45">
+    <path d="M 233.267167 115.985494 
+L 260.120584 115.985494 
+L 260.120584 139.029831 
+L 233.267167 139.029831 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_46">
+    <path d="M 233.267167 141.033687 
+L 260.120584 141.033687 
+L 260.120584 164.078024 
+L 233.267167 164.078024 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_47">
+    <path d="M 233.267167 166.08188 
+L 260.120584 166.08188 
+L 260.120584 189.126217 
+L 233.267167 189.126217 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_48">
+    <path d="M 233.267167 191.130072 
+L 260.120584 191.130072 
+L 260.120584 214.17441 
+L 233.267167 214.17441 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_49">
+    <path d="M 233.267167 216.178265 
+L 260.120584 216.178265 
+L 260.120584 239.222602 
+L 233.267167 239.222602 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_50">
+    <path d="M 233.267167 241.226458 
+L 260.120584 241.226458 
+L 260.120584 264.270795 
+L 233.267167 264.270795 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_51">
+    <path d="M 261.834632 90.937301 
+L 288.688048 90.937301 
+L 288.688048 113.981639 
+L 261.834632 113.981639 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #999999; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_52">
+    <path d="M 261.834632 115.985494 
+L 288.688048 115.985494 
+L 288.688048 139.029831 
+L 261.834632 139.029831 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_53">
+    <path d="M 261.834632 141.033687 
+L 288.688048 141.033687 
+L 288.688048 164.078024 
+L 261.834632 164.078024 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_54">
+    <path d="M 261.834632 166.08188 
+L 288.688048 166.08188 
+L 288.688048 189.126217 
+L 261.834632 189.126217 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_55">
+    <path d="M 261.834632 191.130072 
+L 288.688048 191.130072 
+L 288.688048 214.17441 
+L 261.834632 214.17441 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_56">
+    <path d="M 261.834632 216.178265 
+L 288.688048 216.178265 
+L 288.688048 239.222602 
+L 261.834632 239.222602 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_57">
+    <path d="M 261.834632 241.226458 
+L 288.688048 241.226458 
+L 288.688048 264.270795 
+L 261.834632 264.270795 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_58">
+    <path d="M 290.402096 90.937301 
+L 317.255512 90.937301 
+L 317.255512 113.981639 
+L 290.402096 113.981639 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #999999; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_59">
+    <path d="M 290.402096 115.985494 
+L 317.255512 115.985494 
+L 317.255512 139.029831 
+L 290.402096 139.029831 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_60">
+    <path d="M 290.402096 141.033687 
+L 317.255512 141.033687 
+L 317.255512 164.078024 
+L 290.402096 164.078024 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_61">
+    <path d="M 290.402096 166.08188 
+L 317.255512 166.08188 
+L 317.255512 189.126217 
+L 290.402096 189.126217 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_62">
+    <path d="M 290.402096 191.130072 
+L 317.255512 191.130072 
+L 317.255512 214.17441 
+L 290.402096 214.17441 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_63">
+    <path d="M 290.402096 216.178265 
+L 317.255512 216.178265 
+L 317.255512 239.222602 
+L 290.402096 239.222602 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_64">
+    <path d="M 290.402096 241.226458 
+L 317.255512 241.226458 
+L 317.255512 264.270795 
+L 290.402096 264.270795 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_65">
+    <path d="M 318.96956 90.937301 
+L 345.822976 90.937301 
+L 345.822976 113.981639 
+L 318.96956 113.981639 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_66">
+    <path d="M 318.96956 115.985494 
+L 345.822976 115.985494 
+L 345.822976 139.029831 
+L 318.96956 139.029831 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_67">
+    <path d="M 318.96956 141.033687 
+L 345.822976 141.033687 
+L 345.822976 164.078024 
+L 318.96956 164.078024 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_68">
+    <path d="M 318.96956 166.08188 
+L 345.822976 166.08188 
+L 345.822976 189.126217 
+L 318.96956 189.126217 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_69">
+    <path d="M 318.96956 191.130072 
+L 345.822976 191.130072 
+L 345.822976 214.17441 
+L 318.96956 214.17441 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_70">
+    <path d="M 318.96956 216.178265 
+L 345.822976 216.178265 
+L 345.822976 239.222602 
+L 318.96956 239.222602 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_71">
+    <path d="M 318.96956 241.226458 
+L 345.822976 241.226458 
+L 345.822976 264.270795 
+L 318.96956 264.270795 
+z
+" clip-path="url(#p019eb6af25)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="81.551687" transform="rotate(-0 75.289091 81.551687)">2006</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="101.688723" transform="rotate(-0 75.289091 101.688723)">아파트</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="110.129108" transform="rotate(-0 75.289091 110.129108)">+14.0</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="126.661541" transform="rotate(-0 75.289091 126.661541)">금</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="135.177301" transform="rotate(-0 75.289091 135.177301)">+11.6</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="151.785108" transform="rotate(-0 75.289091 151.785108)">코스피</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="160.225494" transform="rotate(-0 75.289091 160.225494)">+6.0</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="176.732614" transform="rotate(-0 75.289091 176.732614)">국채</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="185.273687" transform="rotate(-0 75.289091 185.273687)">+5.5</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="201.752119" transform="rotate(-0 75.289091 201.752119)">미국주식</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="210.32188" transform="rotate(-0 75.289091 210.32188)">+5.5</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="226.854312" transform="rotate(-0 75.289091 226.854312)">예금</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="235.370072" transform="rotate(-0 75.289091 235.370072)">+4.1</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="251.866505" transform="rotate(-0 75.289091 251.866505)">달러</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="260.418265" transform="rotate(-0 75.289091 260.418265)">-9.6</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="103.856555" y="81.551687" transform="rotate(-0 103.856555 81.551687)">2007</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="103.856555" y="101.688723" transform="rotate(-0 103.856555 101.688723)">코스피</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="103.856555" y="110.129108" transform="rotate(-0 103.856555 110.129108)">+34.2</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="103.856555" y="126.661541" transform="rotate(-0 103.856555 126.661541)">금</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="103.856555" y="135.177301" transform="rotate(-0 103.856555 135.177301)">+28.2</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="103.856555" y="151.655733" transform="rotate(-0 103.856555 151.655733)">미국주식</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="103.856555" y="160.225494" transform="rotate(-0 103.856555 160.225494)">+8.5</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="103.856555" y="176.833301" transform="rotate(-0 103.856555 176.833301)">아파트</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="103.856555" y="185.273687" transform="rotate(-0 103.856555 185.273687)">+4.5</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="103.856555" y="201.806119" transform="rotate(-0 103.856555 201.806119)">예금</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="103.856555" y="210.32188" transform="rotate(-0 103.856555 210.32188)">+4.5</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="103.856555" y="226.828999" transform="rotate(-0 103.856555 226.828999)">국채</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="103.856555" y="235.370072" transform="rotate(-0 103.856555 235.370072)">+2.9</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="103.856555" y="251.866505" transform="rotate(-0 103.856555 251.866505)">달러</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="103.856555" y="260.418265" transform="rotate(-0 103.856555 260.418265)">+0.5</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="132.424019" y="81.551687" transform="rotate(-0 132.424019 81.551687)">2008</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="132.424019" y="101.613348" transform="rotate(-0 132.424019 101.613348)">금</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="132.424019" y="110.129108" transform="rotate(-0 132.424019 110.129108)">+50.1</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="132.424019" y="126.625541" transform="rotate(-0 132.424019 126.625541)">달러</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="132.424019" y="135.177301" transform="rotate(-0 132.424019 135.177301)">+47.7</text>
+   </g>
+   <g id="text_36">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="132.424019" y="151.684421" transform="rotate(-0 132.424019 151.684421)">국채</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="132.424019" y="160.225494" transform="rotate(-0 132.424019 160.225494)">+9.5</text>
+   </g>
+   <g id="text_38">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="132.424019" y="176.757926" transform="rotate(-0 132.424019 176.757926)">예금</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="132.424019" y="185.273687" transform="rotate(-0 132.424019 185.273687)">+5.7</text>
+   </g>
+   <g id="text_40">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="132.424019" y="201.881494" transform="rotate(-0 132.424019 201.881494)">아파트</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="132.424019" y="210.32188" transform="rotate(-0 132.424019 210.32188)">+4.9</text>
+   </g>
+   <g id="text_42">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="132.424019" y="226.800312" transform="rotate(-0 132.424019 226.800312)">미국주식</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="132.424019" y="235.370072" transform="rotate(-0 132.424019 235.370072)">-16.8</text>
+   </g>
+   <g id="text_44">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="132.424019" y="251.97788" transform="rotate(-0 132.424019 251.97788)">코스피</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="132.424019" y="260.418265" transform="rotate(-0 132.424019 260.418265)">-41.4</text>
+   </g>
+   <g id="text_46">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="160.991483" y="81.551687" transform="rotate(-0 160.991483 81.551687)">2009</text>
+   </g>
+   <g id="text_47">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="160.991483" y="101.688723" transform="rotate(-0 160.991483 101.688723)">코스피</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="160.991483" y="110.129108" transform="rotate(-0 160.991483 110.129108)">+47.7</text>
+   </g>
+   <g id="text_49">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="160.991483" y="126.661541" transform="rotate(-0 160.991483 126.661541)">금</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="160.991483" y="135.177301" transform="rotate(-0 160.991483 135.177301)">+18.1</text>
+   </g>
+   <g id="text_51">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="160.991483" y="151.655733" transform="rotate(-0 160.991483 151.655733)">미국주식</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="160.991483" y="160.225494" transform="rotate(-0 160.991483 160.225494)">+10.2</text>
+   </g>
+   <g id="text_53">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="160.991483" y="176.757926" transform="rotate(-0 160.991483 176.757926)">예금</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="160.991483" y="185.273687" transform="rotate(-0 160.991483 185.273687)">+5.7</text>
+   </g>
+   <g id="text_55">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="160.991483" y="201.780806" transform="rotate(-0 160.991483 201.780806)">국채</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="160.991483" y="210.32188" transform="rotate(-0 160.991483 210.32188)">+3.5</text>
+   </g>
+   <g id="text_57">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="160.991483" y="226.929687" transform="rotate(-0 160.991483 226.929687)">아파트</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="160.991483" y="235.370072" transform="rotate(-0 160.991483 235.370072)">+1.5</text>
+   </g>
+   <g id="text_59">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="160.991483" y="251.866505" transform="rotate(-0 160.991483 251.866505)">달러</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="160.991483" y="260.418265" transform="rotate(-0 160.991483 260.418265)">-15.1</text>
+   </g>
+   <g id="text_61">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="189.558947" y="81.551687" transform="rotate(-0 189.558947 81.551687)">2010</text>
+   </g>
+   <g id="text_62">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="189.558947" y="101.688723" transform="rotate(-0 189.558947 101.688723)">코스피</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="189.558947" y="110.129108" transform="rotate(-0 189.558947 110.129108)">+21.6</text>
+   </g>
+   <g id="text_64">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="189.558947" y="126.661541" transform="rotate(-0 189.558947 126.661541)">금</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="189.558947" y="135.177301" transform="rotate(-0 189.558947 135.177301)">+20.6</text>
+   </g>
+   <g id="text_66">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="189.558947" y="151.655733" transform="rotate(-0 189.558947 151.655733)">미국주식</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="189.558947" y="160.225494" transform="rotate(-0 189.558947 160.225494)">+7.6</text>
+   </g>
+   <g id="text_68">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="189.558947" y="176.732614" transform="rotate(-0 189.558947 176.732614)">국채</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="189.558947" y="185.273687" transform="rotate(-0 189.558947 185.273687)">+6.1</text>
+   </g>
+   <g id="text_70">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="189.558947" y="201.806119" transform="rotate(-0 189.558947 201.806119)">예금</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="189.558947" y="210.32188" transform="rotate(-0 189.558947 210.32188)">+3.7</text>
+   </g>
+   <g id="text_72">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="189.558947" y="226.929687" transform="rotate(-0 189.558947 226.929687)">아파트</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="189.558947" y="235.370072" transform="rotate(-0 189.558947 235.370072)">+1.9</text>
+   </g>
+   <g id="text_74">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="189.558947" y="251.866505" transform="rotate(-0 189.558947 251.866505)">달러</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="189.558947" y="260.418265" transform="rotate(-0 189.558947 260.418265)">-1.6</text>
+   </g>
+   <g id="text_76">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="81.551687" transform="rotate(-0 218.126411 81.551687)">2011</text>
+   </g>
+   <g id="text_77">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="101.613348" transform="rotate(-0 218.126411 101.613348)">금</text>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="110.129108" transform="rotate(-0 218.126411 110.129108)">+18.8</text>
+   </g>
+   <g id="text_79">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="126.736916" transform="rotate(-0 218.126411 126.736916)">아파트</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="135.177301" transform="rotate(-0 218.126411 135.177301)">+8.3</text>
+   </g>
+   <g id="text_81">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="151.709733" transform="rotate(-0 218.126411 151.709733)">예금</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="160.225494" transform="rotate(-0 218.126411 160.225494)">+3.3</text>
+   </g>
+   <g id="text_83">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="176.732614" transform="rotate(-0 218.126411 176.732614)">국채</text>
+   </g>
+   <g id="text_84">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="185.273687" transform="rotate(-0 218.126411 185.273687)">+3.0</text>
+   </g>
+   <g id="text_85">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="201.770119" transform="rotate(-0 218.126411 201.770119)">달러</text>
+   </g>
+   <g id="text_86">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="210.32188" transform="rotate(-0 218.126411 210.32188)">0.0</text>
+   </g>
+   <g id="text_87">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="226.800312" transform="rotate(-0 218.126411 226.800312)">미국주식</text>
+   </g>
+   <g id="text_88">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="235.370072" transform="rotate(-0 218.126411 235.370072)">-5.6</text>
+   </g>
+   <g id="text_89">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="251.97788" transform="rotate(-0 218.126411 251.97788)">코스피</text>
+   </g>
+   <g id="text_90">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="260.418265" transform="rotate(-0 218.126411 260.418265)">-7.0</text>
+   </g>
+   <g id="text_91">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="81.551687" transform="rotate(-0 246.693876 81.551687)">2012</text>
+   </g>
+   <g id="text_92">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="101.559348" transform="rotate(-0 246.693876 101.559348)">미국주식</text>
+   </g>
+   <g id="text_93">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="110.129108" transform="rotate(-0 246.693876 110.129108)">+6.1</text>
+   </g>
+   <g id="text_94">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="126.736916" transform="rotate(-0 246.693876 126.736916)">코스피</text>
+   </g>
+   <g id="text_95">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="135.177301" transform="rotate(-0 246.693876 135.177301)">+5.9</text>
+   </g>
+   <g id="text_96">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="151.684421" transform="rotate(-0 246.693876 151.684421)">국채</text>
+   </g>
+   <g id="text_97">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="160.225494" transform="rotate(-0 246.693876 160.225494)">+4.3</text>
+   </g>
+   <g id="text_98">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="176.757926" transform="rotate(-0 246.693876 176.757926)">예금</text>
+   </g>
+   <g id="text_99">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="185.273687" transform="rotate(-0 246.693876 185.273687)">+3.8</text>
+   </g>
+   <g id="text_100">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="201.881494" transform="rotate(-0 246.693876 201.881494)">아파트</text>
+   </g>
+   <g id="text_101">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="210.32188" transform="rotate(-0 246.693876 210.32188)">-2.2</text>
+   </g>
+   <g id="text_102">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="226.854312" transform="rotate(-0 246.693876 226.854312)">금</text>
+   </g>
+   <g id="text_103">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="235.370072" transform="rotate(-0 246.693876 235.370072)">-4.1</text>
+   </g>
+   <g id="text_104">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="251.866505" transform="rotate(-0 246.693876 251.866505)">달러</text>
+   </g>
+   <g id="text_105">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="260.418265" transform="rotate(-0 246.693876 260.418265)">-6.1</text>
+   </g>
+   <g id="text_106">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="81.551687" transform="rotate(-0 275.26134 81.551687)">2013</text>
+   </g>
+   <g id="text_107">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="101.559348" transform="rotate(-0 275.26134 101.559348)">미국주식</text>
+   </g>
+   <g id="text_108">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="110.129108" transform="rotate(-0 275.26134 110.129108)">+19.0</text>
+   </g>
+   <g id="text_109">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="126.661541" transform="rotate(-0 275.26134 126.661541)">예금</text>
+   </g>
+   <g id="text_110">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="135.177301" transform="rotate(-0 275.26134 135.177301)">+3.1</text>
+   </g>
+   <g id="text_111">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="151.684421" transform="rotate(-0 275.26134 151.684421)">국채</text>
+   </g>
+   <g id="text_112">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="160.225494" transform="rotate(-0 275.26134 160.225494)">+2.7</text>
+   </g>
+   <g id="text_113">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="176.833301" transform="rotate(-0 275.26134 176.833301)">아파트</text>
+   </g>
+   <g id="text_114">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="185.273687" transform="rotate(-0 275.26134 185.273687)">+0.8</text>
+   </g>
+   <g id="text_115">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="201.881494" transform="rotate(-0 275.26134 201.881494)">코스피</text>
+   </g>
+   <g id="text_116">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="210.32188" transform="rotate(-0 275.26134 210.32188)">+0.7</text>
+   </g>
+   <g id="text_117">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="226.818312" transform="rotate(-0 275.26134 226.818312)">달러</text>
+   </g>
+   <g id="text_118">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="235.370072" transform="rotate(-0 275.26134 235.370072)">-1.9</text>
+   </g>
+   <g id="text_119">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="251.902505" transform="rotate(-0 275.26134 251.902505)">금</text>
+   </g>
+   <g id="text_120">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="260.418265" transform="rotate(-0 275.26134 260.418265)">-28.8</text>
+   </g>
+   <g id="text_121">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="303.828804" y="81.551687" transform="rotate(-0 303.828804 81.551687)">2014</text>
+   </g>
+   <g id="text_122">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="303.828804" y="101.559348" transform="rotate(-0 303.828804 101.559348)">미국주식</text>
+   </g>
+   <g id="text_123">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="303.828804" y="110.129108" transform="rotate(-0 303.828804 110.129108)">+11.4</text>
+   </g>
+   <g id="text_124">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="303.828804" y="126.625541" transform="rotate(-0 303.828804 126.625541)">달러</text>
+   </g>
+   <g id="text_125">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="303.828804" y="135.177301" transform="rotate(-0 303.828804 135.177301)">+4.5</text>
+   </g>
+   <g id="text_126">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="303.828804" y="151.684421" transform="rotate(-0 303.828804 151.684421)">국채</text>
+   </g>
+   <g id="text_127">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="303.828804" y="160.225494" transform="rotate(-0 303.828804 160.225494)">+4.5</text>
+   </g>
+   <g id="text_128">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="303.828804" y="176.833301" transform="rotate(-0 303.828804 176.833301)">아파트</text>
+   </g>
+   <g id="text_129">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="303.828804" y="185.273687" transform="rotate(-0 303.828804 185.273687)">+2.8</text>
+   </g>
+   <g id="text_130">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="303.828804" y="201.806119" transform="rotate(-0 303.828804 201.806119)">예금</text>
+   </g>
+   <g id="text_131">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="303.828804" y="210.32188" transform="rotate(-0 303.828804 210.32188)">+2.7</text>
+   </g>
+   <g id="text_132">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="303.828804" y="226.854312" transform="rotate(-0 303.828804 226.854312)">금</text>
+   </g>
+   <g id="text_133">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="303.828804" y="235.370072" transform="rotate(-0 303.828804 235.370072)">+2.5</text>
+   </g>
+   <g id="text_134">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="303.828804" y="251.97788" transform="rotate(-0 303.828804 251.97788)">코스피</text>
+   </g>
+   <g id="text_135">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="303.828804" y="260.418265" transform="rotate(-0 303.828804 260.418265)">-2.3</text>
+   </g>
+   <g id="text_136">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="332.396268" y="81.551687" transform="rotate(-0 332.396268 81.551687)">2015</text>
+   </g>
+   <g id="text_137">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="332.396268" y="101.577348" transform="rotate(-0 332.396268 101.577348)">달러</text>
+   </g>
+   <g id="text_138">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="332.396268" y="110.129108" transform="rotate(-0 332.396268 110.129108)">+6.1</text>
+   </g>
+   <g id="text_139">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="332.396268" y="126.736916" transform="rotate(-0 332.396268 126.736916)">아파트</text>
+   </g>
+   <g id="text_140">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="332.396268" y="135.177301" transform="rotate(-0 332.396268 135.177301)">+4.9</text>
+   </g>
+   <g id="text_141">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="332.396268" y="151.684421" transform="rotate(-0 332.396268 151.684421)">국채</text>
+   </g>
+   <g id="text_142">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="332.396268" y="160.225494" transform="rotate(-0 332.396268 160.225494)">+3.0</text>
+   </g>
+   <g id="text_143">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="332.396268" y="176.757926" transform="rotate(-0 332.396268 176.757926)">예금</text>
+   </g>
+   <g id="text_144">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="332.396268" y="185.273687" transform="rotate(-0 332.396268 185.273687)">+2.2</text>
+   </g>
+   <g id="text_145">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="332.396268" y="201.881494" transform="rotate(-0 332.396268 201.881494)">코스피</text>
+   </g>
+   <g id="text_146">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="332.396268" y="210.32188" transform="rotate(-0 332.396268 210.32188)">+1.5</text>
+   </g>
+   <g id="text_147">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="332.396268" y="226.800312" transform="rotate(-0 332.396268 226.800312)">미국주식</text>
+   </g>
+   <g id="text_148">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="332.396268" y="235.370072" transform="rotate(-0 332.396268 235.370072)">+0.1</text>
+   </g>
+   <g id="text_149">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="332.396268" y="251.902505" transform="rotate(-0 332.396268 251.902505)">금</text>
+   </g>
+   <g id="text_150">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="332.396268" y="260.418265" transform="rotate(-0 332.396268 260.418265)">-5.7</text>
+   </g>
+   <g id="text_151">
+    <text style="font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: end; fill: #4d4d4d" x="58.719962" y="105.19547" transform="rotate(-0 58.719962 105.19547)">1위</text>
+   </g>
+   <g id="text_152">
+    <text style="font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: end; fill: #4d4d4d" x="58.719962" y="130.243663" transform="rotate(-0 58.719962 130.243663)">2위</text>
+   </g>
+   <g id="text_153">
+    <text style="font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: end; fill: #4d4d4d" x="58.719962" y="155.291855" transform="rotate(-0 58.719962 155.291855)">3위</text>
+   </g>
+   <g id="text_154">
+    <text style="font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: end; fill: #4d4d4d" x="58.719962" y="180.340048" transform="rotate(-0 58.719962 180.340048)">4위</text>
+   </g>
+   <g id="text_155">
+    <text style="font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: end; fill: #4d4d4d" x="58.719962" y="205.388241" transform="rotate(-0 58.719962 205.388241)">5위</text>
+   </g>
+   <g id="text_156">
+    <text style="font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: end; fill: #4d4d4d" x="58.719962" y="230.436434" transform="rotate(-0 58.719962 230.436434)">6위</text>
+   </g>
+   <g id="text_157">
+    <text style="font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: end; fill: #4d4d4d" x="58.719962" y="255.484627" transform="rotate(-0 58.719962 255.484627)">7위</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_72">
+    <path d="M 61.862383 306.702434 
+L 88.715799 306.702434 
+L 88.715799 329.746771 
+L 61.862383 329.746771 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_73">
+    <path d="M 61.862383 331.750627 
+L 88.715799 331.750627 
+L 88.715799 354.794964 
+L 61.862383 354.794964 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_74">
+    <path d="M 61.862383 356.798819 
+L 88.715799 356.798819 
+L 88.715799 379.843157 
+L 61.862383 379.843157 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_75">
+    <path d="M 61.862383 381.847012 
+L 88.715799 381.847012 
+L 88.715799 404.891349 
+L 61.862383 404.891349 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_76">
+    <path d="M 61.862383 406.895205 
+L 88.715799 406.895205 
+L 88.715799 429.939542 
+L 61.862383 429.939542 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_77">
+    <path d="M 61.862383 431.943398 
+L 88.715799 431.943398 
+L 88.715799 454.987735 
+L 61.862383 454.987735 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_78">
+    <path d="M 61.862383 456.99159 
+L 88.715799 456.99159 
+L 88.715799 480.035928 
+L 61.862383 480.035928 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_79">
+    <path d="M 90.429847 306.702434 
+L 117.283263 306.702434 
+L 117.283263 329.746771 
+L 90.429847 329.746771 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_80">
+    <path d="M 90.429847 331.750627 
+L 117.283263 331.750627 
+L 117.283263 354.794964 
+L 90.429847 354.794964 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_81">
+    <path d="M 90.429847 356.798819 
+L 117.283263 356.798819 
+L 117.283263 379.843157 
+L 90.429847 379.843157 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_82">
+    <path d="M 90.429847 381.847012 
+L 117.283263 381.847012 
+L 117.283263 404.891349 
+L 90.429847 404.891349 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_83">
+    <path d="M 90.429847 406.895205 
+L 117.283263 406.895205 
+L 117.283263 429.939542 
+L 90.429847 429.939542 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_84">
+    <path d="M 90.429847 431.943398 
+L 117.283263 431.943398 
+L 117.283263 454.987735 
+L 90.429847 454.987735 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_85">
+    <path d="M 90.429847 456.99159 
+L 117.283263 456.99159 
+L 117.283263 480.035928 
+L 90.429847 480.035928 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_86">
+    <path d="M 118.997311 306.702434 
+L 145.850727 306.702434 
+L 145.850727 329.746771 
+L 118.997311 329.746771 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_87">
+    <path d="M 118.997311 331.750627 
+L 145.850727 331.750627 
+L 145.850727 354.794964 
+L 118.997311 354.794964 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_88">
+    <path d="M 118.997311 356.798819 
+L 145.850727 356.798819 
+L 145.850727 379.843157 
+L 118.997311 379.843157 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_89">
+    <path d="M 118.997311 381.847012 
+L 145.850727 381.847012 
+L 145.850727 404.891349 
+L 118.997311 404.891349 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_90">
+    <path d="M 118.997311 406.895205 
+L 145.850727 406.895205 
+L 145.850727 429.939542 
+L 118.997311 429.939542 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_91">
+    <path d="M 118.997311 431.943398 
+L 145.850727 431.943398 
+L 145.850727 454.987735 
+L 118.997311 454.987735 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_92">
+    <path d="M 118.997311 456.99159 
+L 145.850727 456.99159 
+L 145.850727 480.035928 
+L 118.997311 480.035928 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_93">
+    <path d="M 147.564775 306.702434 
+L 174.418191 306.702434 
+L 174.418191 329.746771 
+L 147.564775 329.746771 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_94">
+    <path d="M 147.564775 331.750627 
+L 174.418191 331.750627 
+L 174.418191 354.794964 
+L 147.564775 354.794964 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_95">
+    <path d="M 147.564775 356.798819 
+L 174.418191 356.798819 
+L 174.418191 379.843157 
+L 147.564775 379.843157 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_96">
+    <path d="M 147.564775 381.847012 
+L 174.418191 381.847012 
+L 174.418191 404.891349 
+L 147.564775 404.891349 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_97">
+    <path d="M 147.564775 406.895205 
+L 174.418191 406.895205 
+L 174.418191 429.939542 
+L 147.564775 429.939542 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_98">
+    <path d="M 147.564775 431.943398 
+L 174.418191 431.943398 
+L 174.418191 454.987735 
+L 147.564775 454.987735 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_99">
+    <path d="M 147.564775 456.99159 
+L 174.418191 456.99159 
+L 174.418191 480.035928 
+L 147.564775 480.035928 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_100">
+    <path d="M 176.132239 306.702434 
+L 202.985656 306.702434 
+L 202.985656 329.746771 
+L 176.132239 329.746771 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_101">
+    <path d="M 176.132239 331.750627 
+L 202.985656 331.750627 
+L 202.985656 354.794964 
+L 176.132239 354.794964 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #999999; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_102">
+    <path d="M 176.132239 356.798819 
+L 202.985656 356.798819 
+L 202.985656 379.843157 
+L 176.132239 379.843157 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_103">
+    <path d="M 176.132239 381.847012 
+L 202.985656 381.847012 
+L 202.985656 404.891349 
+L 176.132239 404.891349 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_104">
+    <path d="M 176.132239 406.895205 
+L 202.985656 406.895205 
+L 202.985656 429.939542 
+L 176.132239 429.939542 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_105">
+    <path d="M 176.132239 431.943398 
+L 202.985656 431.943398 
+L 202.985656 454.987735 
+L 176.132239 454.987735 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_106">
+    <path d="M 176.132239 456.99159 
+L 202.985656 456.99159 
+L 202.985656 480.035928 
+L 176.132239 480.035928 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_107">
+    <path d="M 204.699703 306.702434 
+L 231.55312 306.702434 
+L 231.55312 329.746771 
+L 204.699703 329.746771 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_108">
+    <path d="M 204.699703 331.750627 
+L 231.55312 331.750627 
+L 231.55312 354.794964 
+L 204.699703 354.794964 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #999999; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_109">
+    <path d="M 204.699703 356.798819 
+L 231.55312 356.798819 
+L 231.55312 379.843157 
+L 204.699703 379.843157 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_110">
+    <path d="M 204.699703 381.847012 
+L 231.55312 381.847012 
+L 231.55312 404.891349 
+L 204.699703 404.891349 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_111">
+    <path d="M 204.699703 406.895205 
+L 231.55312 406.895205 
+L 231.55312 429.939542 
+L 204.699703 429.939542 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_112">
+    <path d="M 204.699703 431.943398 
+L 231.55312 431.943398 
+L 231.55312 454.987735 
+L 204.699703 454.987735 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_113">
+    <path d="M 204.699703 456.99159 
+L 231.55312 456.99159 
+L 231.55312 480.035928 
+L 204.699703 480.035928 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_114">
+    <path d="M 233.267167 306.702434 
+L 260.120584 306.702434 
+L 260.120584 329.746771 
+L 233.267167 329.746771 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #999999; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_115">
+    <path d="M 233.267167 331.750627 
+L 260.120584 331.750627 
+L 260.120584 354.794964 
+L 233.267167 354.794964 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_116">
+    <path d="M 233.267167 356.798819 
+L 260.120584 356.798819 
+L 260.120584 379.843157 
+L 233.267167 379.843157 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_117">
+    <path d="M 233.267167 381.847012 
+L 260.120584 381.847012 
+L 260.120584 404.891349 
+L 233.267167 404.891349 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_118">
+    <path d="M 233.267167 406.895205 
+L 260.120584 406.895205 
+L 260.120584 429.939542 
+L 233.267167 429.939542 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_119">
+    <path d="M 233.267167 431.943398 
+L 260.120584 431.943398 
+L 260.120584 454.987735 
+L 233.267167 454.987735 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_120">
+    <path d="M 233.267167 456.99159 
+L 260.120584 456.99159 
+L 260.120584 480.035928 
+L 233.267167 480.035928 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_121">
+    <path d="M 261.834632 306.702434 
+L 288.688048 306.702434 
+L 288.688048 329.746771 
+L 261.834632 329.746771 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #999999; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_122">
+    <path d="M 261.834632 331.750627 
+L 288.688048 331.750627 
+L 288.688048 354.794964 
+L 261.834632 354.794964 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_123">
+    <path d="M 261.834632 356.798819 
+L 288.688048 356.798819 
+L 288.688048 379.843157 
+L 261.834632 379.843157 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_124">
+    <path d="M 261.834632 381.847012 
+L 288.688048 381.847012 
+L 288.688048 404.891349 
+L 261.834632 404.891349 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_125">
+    <path d="M 261.834632 406.895205 
+L 288.688048 406.895205 
+L 288.688048 429.939542 
+L 261.834632 429.939542 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_126">
+    <path d="M 261.834632 431.943398 
+L 288.688048 431.943398 
+L 288.688048 454.987735 
+L 261.834632 454.987735 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_127">
+    <path d="M 261.834632 456.99159 
+L 288.688048 456.99159 
+L 288.688048 480.035928 
+L 261.834632 480.035928 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_128">
+    <path d="M 290.402096 306.702434 
+L 317.255512 306.702434 
+L 317.255512 329.746771 
+L 290.402096 329.746771 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_129">
+    <path d="M 290.402096 331.750627 
+L 317.255512 331.750627 
+L 317.255512 354.794964 
+L 290.402096 354.794964 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_130">
+    <path d="M 290.402096 356.798819 
+L 317.255512 356.798819 
+L 317.255512 379.843157 
+L 290.402096 379.843157 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #999999; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_131">
+    <path d="M 290.402096 381.847012 
+L 317.255512 381.847012 
+L 317.255512 404.891349 
+L 290.402096 404.891349 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_132">
+    <path d="M 290.402096 406.895205 
+L 317.255512 406.895205 
+L 317.255512 429.939542 
+L 290.402096 429.939542 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_133">
+    <path d="M 290.402096 431.943398 
+L 317.255512 431.943398 
+L 317.255512 454.987735 
+L 290.402096 454.987735 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_134">
+    <path d="M 290.402096 456.99159 
+L 317.255512 456.99159 
+L 317.255512 480.035928 
+L 290.402096 480.035928 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_135">
+    <path d="M 318.96956 306.702434 
+L 345.822976 306.702434 
+L 345.822976 329.746771 
+L 318.96956 329.746771 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_136">
+    <path d="M 318.96956 331.750627 
+L 345.822976 331.750627 
+L 345.822976 354.794964 
+L 318.96956 354.794964 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_137">
+    <path d="M 318.96956 356.798819 
+L 345.822976 356.798819 
+L 345.822976 379.843157 
+L 318.96956 379.843157 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #999999; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_138">
+    <path d="M 318.96956 381.847012 
+L 345.822976 381.847012 
+L 345.822976 404.891349 
+L 318.96956 404.891349 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_139">
+    <path d="M 318.96956 406.895205 
+L 345.822976 406.895205 
+L 345.822976 429.939542 
+L 318.96956 429.939542 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_140">
+    <path d="M 318.96956 431.943398 
+L 345.822976 431.943398 
+L 345.822976 454.987735 
+L 318.96956 454.987735 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_141">
+    <path d="M 318.96956 456.99159 
+L 345.822976 456.99159 
+L 345.822976 480.035928 
+L 318.96956 480.035928 
+z
+" clip-path="url(#p700bc1d429)" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_142">
+    <path d="M 61.005359 487.299904 
+L 69.004249 487.299904 
+L 69.004249 495.315325 
+L 61.005359 495.315325 
+z
+" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_143">
+    <path d="M 106.713301 487.299904 
+L 114.712191 487.299904 
+L 114.712191 495.315325 
+L 106.713301 495.315325 
+z
+" style="fill: #999999; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_144">
+    <path d="M 152.421244 487.299904 
+L 160.420134 487.299904 
+L 160.420134 495.315325 
+L 152.421244 495.315325 
+z
+" style="fill: #d9d9d9; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_145">
+    <path d="M 198.129187 487.299904 
+L 206.128077 487.299904 
+L 206.128077 495.315325 
+L 198.129187 495.315325 
+z
+" style="fill: #ffffff; stroke: #4d4d4d; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_158">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="297.316819" transform="rotate(-0 75.289091 297.316819)">2016</text>
+   </g>
+   <g id="text_159">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="317.32448" transform="rotate(-0 75.289091 317.32448)">미국주식</text>
+   </g>
+   <g id="text_160">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="325.894241" transform="rotate(-0 75.289091 325.894241)">+9.6</text>
+   </g>
+   <g id="text_161">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="342.426673" transform="rotate(-0 75.289091 342.426673)">금</text>
+   </g>
+   <g id="text_162">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="350.942434" transform="rotate(-0 75.289091 350.942434)">+8.7</text>
+   </g>
+   <g id="text_163">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="367.550241" transform="rotate(-0 75.289091 367.550241)">코스피</text>
+   </g>
+   <g id="text_164">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="375.990627" transform="rotate(-0 75.289091 375.990627)">+2.5</text>
+   </g>
+   <g id="text_165">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="392.497746" transform="rotate(-0 75.289091 392.497746)">국채</text>
+   </g>
+   <g id="text_166">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="401.038819" transform="rotate(-0 75.289091 401.038819)">+1.8</text>
+   </g>
+   <g id="text_167">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="417.571252" transform="rotate(-0 75.289091 417.571252)">예금</text>
+   </g>
+   <g id="text_168">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="426.087012" transform="rotate(-0 75.289091 426.087012)">+1.7</text>
+   </g>
+   <g id="text_169">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="442.583444" transform="rotate(-0 75.289091 442.583444)">달러</text>
+   </g>
+   <g id="text_170">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="451.135205" transform="rotate(-0 75.289091 451.135205)">+0.9</text>
+   </g>
+   <g id="text_171">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="467.743012" transform="rotate(-0 75.289091 467.743012)">아파트</text>
+   </g>
+   <g id="text_172">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="75.289091" y="476.183398" transform="rotate(-0 75.289091 476.183398)">+0.8</text>
+   </g>
+   <g id="text_173">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="103.856555" y="297.316819" transform="rotate(-0 103.856555 297.316819)">2017</text>
+   </g>
+   <g id="text_174">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="103.856555" y="317.453855" transform="rotate(-0 103.856555 317.453855)">코스피</text>
+   </g>
+   <g id="text_175">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="103.856555" y="325.894241" transform="rotate(-0 103.856555 325.894241)">+22.1</text>
+   </g>
+   <g id="text_176">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="103.856555" y="342.372673" transform="rotate(-0 103.856555 342.372673)">미국주식</text>
+   </g>
+   <g id="text_177">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="103.856555" y="350.942434" transform="rotate(-0 103.856555 350.942434)">+5.3</text>
+   </g>
+   <g id="text_178">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="103.856555" y="367.474866" transform="rotate(-0 103.856555 367.474866)">예금</text>
+   </g>
+   <g id="text_179">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="103.856555" y="375.990627" transform="rotate(-0 103.856555 375.990627)">+1.5</text>
+   </g>
+   <g id="text_180">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="103.856555" y="392.598434" transform="rotate(-0 103.856555 392.598434)">아파트</text>
+   </g>
+   <g id="text_181">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="103.856555" y="401.038819" transform="rotate(-0 103.856555 401.038819)">+1.0</text>
+   </g>
+   <g id="text_182">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="103.856555" y="417.545939" transform="rotate(-0 103.856555 417.545939)">국채</text>
+   </g>
+   <g id="text_183">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="103.856555" y="426.087012" transform="rotate(-0 103.856555 426.087012)">+0.9</text>
+   </g>
+   <g id="text_184">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="103.856555" y="442.619444" transform="rotate(-0 103.856555 442.619444)">금</text>
+   </g>
+   <g id="text_185">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="103.856555" y="451.135205" transform="rotate(-0 103.856555 451.135205)">+0.6</text>
+   </g>
+   <g id="text_186">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="103.856555" y="467.631637" transform="rotate(-0 103.856555 467.631637)">달러</text>
+   </g>
+   <g id="text_187">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="103.856555" y="476.183398" transform="rotate(-0 103.856555 476.183398)">-8.2</text>
+   </g>
+   <g id="text_188">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="132.424019" y="297.316819" transform="rotate(-0 132.424019 297.316819)">2018</text>
+   </g>
+   <g id="text_189">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="132.424019" y="317.34248" transform="rotate(-0 132.424019 317.34248)">달러</text>
+   </g>
+   <g id="text_190">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="132.424019" y="325.894241" transform="rotate(-0 132.424019 325.894241)">+3.4</text>
+   </g>
+   <g id="text_191">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="132.424019" y="342.401361" transform="rotate(-0 132.424019 342.401361)">국채</text>
+   </g>
+   <g id="text_192">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="132.424019" y="350.942434" transform="rotate(-0 132.424019 350.942434)">+2.6</text>
+   </g>
+   <g id="text_193">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="132.424019" y="367.474866" transform="rotate(-0 132.424019 367.474866)">금</text>
+   </g>
+   <g id="text_194">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="132.424019" y="375.990627" transform="rotate(-0 132.424019 375.990627)">+2.3</text>
+   </g>
+   <g id="text_195">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="132.424019" y="392.523059" transform="rotate(-0 132.424019 392.523059)">예금</text>
+   </g>
+   <g id="text_196">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="132.424019" y="401.038819" transform="rotate(-0 132.424019 401.038819)">+1.8</text>
+   </g>
+   <g id="text_197">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="132.424019" y="417.646627" transform="rotate(-0 132.424019 417.646627)">아파트</text>
+   </g>
+   <g id="text_198">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="132.424019" y="426.087012" transform="rotate(-0 132.424019 426.087012)">+0.1</text>
+   </g>
+   <g id="text_199">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="132.424019" y="442.565444" transform="rotate(-0 132.424019 442.565444)">미국주식</text>
+   </g>
+   <g id="text_200">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="132.424019" y="451.135205" transform="rotate(-0 132.424019 451.135205)">-5.5</text>
+   </g>
+   <g id="text_201">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="132.424019" y="467.743012" transform="rotate(-0 132.424019 467.743012)">코스피</text>
+   </g>
+   <g id="text_202">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="132.424019" y="476.183398" transform="rotate(-0 132.424019 476.183398)">-16.1</text>
+   </g>
+   <g id="text_203">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="160.991483" y="297.316819" transform="rotate(-0 160.991483 297.316819)">2019</text>
+   </g>
+   <g id="text_204">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="160.991483" y="317.37848" transform="rotate(-0 160.991483 317.37848)">금</text>
+   </g>
+   <g id="text_205">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="160.991483" y="325.894241" transform="rotate(-0 160.991483 325.894241)">+23.9</text>
+   </g>
+   <g id="text_206">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="160.991483" y="342.372673" transform="rotate(-0 160.991483 342.372673)">미국주식</text>
+   </g>
+   <g id="text_207">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="160.991483" y="350.942434" transform="rotate(-0 160.991483 350.942434)">+23.7</text>
+   </g>
+   <g id="text_208">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="160.991483" y="367.438866" transform="rotate(-0 160.991483 367.438866)">달러</text>
+   </g>
+   <g id="text_209">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="160.991483" y="375.990627" transform="rotate(-0 160.991483 375.990627)">+4.7</text>
+   </g>
+   <g id="text_210">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="160.991483" y="392.598434" transform="rotate(-0 160.991483 392.598434)">코스피</text>
+   </g>
+   <g id="text_211">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="160.991483" y="401.038819" transform="rotate(-0 160.991483 401.038819)">+3.7</text>
+   </g>
+   <g id="text_212">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="160.991483" y="417.545939" transform="rotate(-0 160.991483 417.545939)">국채</text>
+   </g>
+   <g id="text_213">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="160.991483" y="426.087012" transform="rotate(-0 160.991483 426.087012)">+2.7</text>
+   </g>
+   <g id="text_214">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="160.991483" y="442.619444" transform="rotate(-0 160.991483 442.619444)">예금</text>
+   </g>
+   <g id="text_215">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="160.991483" y="451.135205" transform="rotate(-0 160.991483 451.135205)">+2.0</text>
+   </g>
+   <g id="text_216">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="160.991483" y="467.743012" transform="rotate(-0 160.991483 467.743012)">아파트</text>
+   </g>
+   <g id="text_217">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="160.991483" y="476.183398" transform="rotate(-0 160.991483 476.183398)">-1.5</text>
+   </g>
+   <g id="text_218">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="189.558947" y="297.316819" transform="rotate(-0 189.558947 297.316819)">2020</text>
+   </g>
+   <g id="text_219">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="189.558947" y="317.453855" transform="rotate(-0 189.558947 317.453855)">코스피</text>
+   </g>
+   <g id="text_220">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="189.558947" y="325.894241" transform="rotate(-0 189.558947 325.894241)">+28.4</text>
+   </g>
+   <g id="text_221">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="189.558947" y="342.426673" transform="rotate(-0 189.558947 342.426673)">금</text>
+   </g>
+   <g id="text_222">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="189.558947" y="350.942434" transform="rotate(-0 189.558947 350.942434)">+17.1</text>
+   </g>
+   <g id="text_223">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="189.558947" y="367.550241" transform="rotate(-0 189.558947 367.550241)">아파트</text>
+   </g>
+   <g id="text_224">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="189.558947" y="375.990627" transform="rotate(-0 189.558947 375.990627)">+7.6</text>
+   </g>
+   <g id="text_225">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="189.558947" y="392.497746" transform="rotate(-0 189.558947 392.497746)">국채</text>
+   </g>
+   <g id="text_226">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="189.558947" y="401.038819" transform="rotate(-0 189.558947 401.038819)">+2.2</text>
+   </g>
+   <g id="text_227">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="189.558947" y="417.571252" transform="rotate(-0 189.558947 417.571252)">예금</text>
+   </g>
+   <g id="text_228">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="189.558947" y="426.087012" transform="rotate(-0 189.558947 426.087012)">+1.6</text>
+   </g>
+   <g id="text_229">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="189.558947" y="442.565444" transform="rotate(-0 189.558947 442.565444)">미국주식</text>
+   </g>
+   <g id="text_230">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="189.558947" y="451.135205" transform="rotate(-0 189.558947 451.135205)">-2.5</text>
+   </g>
+   <g id="text_231">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="189.558947" y="467.631637" transform="rotate(-0 189.558947 467.631637)">달러</text>
+   </g>
+   <g id="text_232">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="189.558947" y="476.183398" transform="rotate(-0 189.558947 476.183398)">-6.9</text>
+   </g>
+   <g id="text_233">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="297.316819" transform="rotate(-0 218.126411 297.316819)">2021</text>
+   </g>
+   <g id="text_234">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="218.126411" y="317.32448" transform="rotate(-0 218.126411 317.32448)">미국주식</text>
+   </g>
+   <g id="text_235">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="218.126411" y="325.894241" transform="rotate(-0 218.126411 325.894241)">+26.4</text>
+   </g>
+   <g id="text_236">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="342.502048" transform="rotate(-0 218.126411 342.502048)">아파트</text>
+   </g>
+   <g id="text_237">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="350.942434" transform="rotate(-0 218.126411 350.942434)">+14.1</text>
+   </g>
+   <g id="text_238">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="367.550241" transform="rotate(-0 218.126411 367.550241)">코스피</text>
+   </g>
+   <g id="text_239">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="375.990627" transform="rotate(-0 218.126411 375.990627)">+8.4</text>
+   </g>
+   <g id="text_240">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="392.487059" transform="rotate(-0 218.126411 392.487059)">달러</text>
+   </g>
+   <g id="text_241">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="401.038819" transform="rotate(-0 218.126411 401.038819)">+8.1</text>
+   </g>
+   <g id="text_242">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="417.571252" transform="rotate(-0 218.126411 417.571252)">금</text>
+   </g>
+   <g id="text_243">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="426.087012" transform="rotate(-0 218.126411 426.087012)">+4.1</text>
+   </g>
+   <g id="text_244">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="442.619444" transform="rotate(-0 218.126411 442.619444)">예금</text>
+   </g>
+   <g id="text_245">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="451.135205" transform="rotate(-0 218.126411 451.135205)">+0.9</text>
+   </g>
+   <g id="text_246">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="467.642325" transform="rotate(-0 218.126411 467.642325)">국채</text>
+   </g>
+   <g id="text_247">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="218.126411" y="476.183398" transform="rotate(-0 218.126411 476.183398)">-0.6</text>
+   </g>
+   <g id="text_248">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="297.316819" transform="rotate(-0 246.693876 297.316819)">2022</text>
+   </g>
+   <g id="text_249">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="317.37848" transform="rotate(-0 246.693876 317.37848)">금</text>
+   </g>
+   <g id="text_250">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="325.894241" transform="rotate(-0 246.693876 325.894241)">+10.2</text>
+   </g>
+   <g id="text_251">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="342.390673" transform="rotate(-0 246.693876 342.390673)">달러</text>
+   </g>
+   <g id="text_252">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="350.942434" transform="rotate(-0 246.693876 350.942434)">+9.5</text>
+   </g>
+   <g id="text_253">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="367.474866" transform="rotate(-0 246.693876 367.474866)">예금</text>
+   </g>
+   <g id="text_254">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="375.990627" transform="rotate(-0 246.693876 375.990627)">+1.7</text>
+   </g>
+   <g id="text_255">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="392.469059" transform="rotate(-0 246.693876 392.469059)">미국주식</text>
+   </g>
+   <g id="text_256">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="401.038819" transform="rotate(-0 246.693876 401.038819)">-0.3</text>
+   </g>
+   <g id="text_257">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="417.545939" transform="rotate(-0 246.693876 417.545939)">국채</text>
+   </g>
+   <g id="text_258">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="426.087012" transform="rotate(-0 246.693876 426.087012)">-1.7</text>
+   </g>
+   <g id="text_259">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="442.694819" transform="rotate(-0 246.693876 442.694819)">아파트</text>
+   </g>
+   <g id="text_260">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="451.135205" transform="rotate(-0 246.693876 451.135205)">-7.5</text>
+   </g>
+   <g id="text_261">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="467.743012" transform="rotate(-0 246.693876 467.743012)">코스피</text>
+   </g>
+   <g id="text_262">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="246.693876" y="476.183398" transform="rotate(-0 246.693876 476.183398)">-21.0</text>
+   </g>
+   <g id="text_263">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="297.316819" transform="rotate(-0 275.26134 297.316819)">2023</text>
+   </g>
+   <g id="text_264">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="317.37848" transform="rotate(-0 275.26134 317.37848)">금</text>
+   </g>
+   <g id="text_265">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="325.894241" transform="rotate(-0 275.26134 325.894241)">+13.9</text>
+   </g>
+   <g id="text_266">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="342.372673" transform="rotate(-0 275.26134 342.372673)">미국주식</text>
+   </g>
+   <g id="text_267">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="350.942434" transform="rotate(-0 275.26134 350.942434)">+8.8</text>
+   </g>
+   <g id="text_268">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="367.550241" transform="rotate(-0 275.26134 367.550241)">코스피</text>
+   </g>
+   <g id="text_269">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="375.990627" transform="rotate(-0 275.26134 375.990627)">+8.1</text>
+   </g>
+   <g id="text_270">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="392.523059" transform="rotate(-0 275.26134 392.523059)">예금</text>
+   </g>
+   <g id="text_271">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="401.038819" transform="rotate(-0 275.26134 401.038819)">+4.3</text>
+   </g>
+   <g id="text_272">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="417.545939" transform="rotate(-0 275.26134 417.545939)">국채</text>
+   </g>
+   <g id="text_273">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="426.087012" transform="rotate(-0 275.26134 426.087012)">+4.2</text>
+   </g>
+   <g id="text_274">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="442.583444" transform="rotate(-0 275.26134 442.583444)">달러</text>
+   </g>
+   <g id="text_275">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="451.135205" transform="rotate(-0 275.26134 451.135205)">+0.6</text>
+   </g>
+   <g id="text_276">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="467.743012" transform="rotate(-0 275.26134 467.743012)">아파트</text>
+   </g>
+   <g id="text_277">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="275.26134" y="476.183398" transform="rotate(-0 275.26134 476.183398)">-4.9</text>
+   </g>
+   <g id="text_278">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="303.828804" y="297.316819" transform="rotate(-0 303.828804 297.316819)">2024</text>
+   </g>
+   <g id="text_279">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="303.828804" y="317.37848" transform="rotate(-0 303.828804 317.37848)">금</text>
+   </g>
+   <g id="text_280">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="303.828804" y="325.894241" transform="rotate(-0 303.828804 325.894241)">+42.8</text>
+   </g>
+   <g id="text_281">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="303.828804" y="342.372673" transform="rotate(-0 303.828804 342.372673)">미국주식</text>
+   </g>
+   <g id="text_282">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="303.828804" y="350.942434" transform="rotate(-0 303.828804 350.942434)">+30.3</text>
+   </g>
+   <g id="text_283">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="303.828804" y="367.438866" transform="rotate(-0 303.828804 367.438866)">달러</text>
+   </g>
+   <g id="text_284">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="303.828804" y="375.990627" transform="rotate(-0 303.828804 375.990627)">+10.0</text>
+   </g>
+   <g id="text_285">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="303.828804" y="392.497746" transform="rotate(-0 303.828804 392.497746)">국채</text>
+   </g>
+   <g id="text_286">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="303.828804" y="401.038819" transform="rotate(-0 303.828804 401.038819)">+4.8</text>
+   </g>
+   <g id="text_287">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="303.828804" y="417.571252" transform="rotate(-0 303.828804 417.571252)">예금</text>
+   </g>
+   <g id="text_288">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="303.828804" y="426.087012" transform="rotate(-0 303.828804 426.087012)">+3.8</text>
+   </g>
+   <g id="text_289">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="303.828804" y="442.694819" transform="rotate(-0 303.828804 442.694819)">아파트</text>
+   </g>
+   <g id="text_290">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="303.828804" y="451.135205" transform="rotate(-0 303.828804 451.135205)">+0.1</text>
+   </g>
+   <g id="text_291">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="303.828804" y="467.743012" transform="rotate(-0 303.828804 467.743012)">코스피</text>
+   </g>
+   <g id="text_292">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="303.828804" y="476.183398" transform="rotate(-0 303.828804 476.183398)">-4.3</text>
+   </g>
+   <g id="text_293">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="332.396268" y="297.316819" transform="rotate(-0 332.396268 297.316819)">2025</text>
+   </g>
+   <g id="text_294">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="332.396268" y="317.453855" transform="rotate(-0 332.396268 317.453855)">코스피</text>
+   </g>
+   <g id="text_295">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="332.396268" y="325.894241" transform="rotate(-0 332.396268 325.894241)">+67.3</text>
+   </g>
+   <g id="text_296">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="332.396268" y="342.426673" transform="rotate(-0 332.396268 342.426673)">금</text>
+   </g>
+   <g id="text_297">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle; fill: #ffffff" x="332.396268" y="350.942434" transform="rotate(-0 332.396268 350.942434)">+67.1</text>
+   </g>
+   <g id="text_298">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="332.396268" y="367.420866" transform="rotate(-0 332.396268 367.420866)">미국주식</text>
+   </g>
+   <g id="text_299">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="332.396268" y="375.990627" transform="rotate(-0 332.396268 375.990627)">+14.6</text>
+   </g>
+   <g id="text_300">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="332.396268" y="392.523059" transform="rotate(-0 332.396268 392.523059)">예금</text>
+   </g>
+   <g id="text_301">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="332.396268" y="401.038819" transform="rotate(-0 332.396268 401.038819)">+3.2</text>
+   </g>
+   <g id="text_302">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="332.396268" y="417.535252" transform="rotate(-0 332.396268 417.535252)">달러</text>
+   </g>
+   <g id="text_303">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="332.396268" y="426.087012" transform="rotate(-0 332.396268 426.087012)">+2.3</text>
+   </g>
+   <g id="text_304">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="332.396268" y="442.594132" transform="rotate(-0 332.396268 442.594132)">국채</text>
+   </g>
+   <g id="text_305">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="332.396268" y="451.135205" transform="rotate(-0 332.396268 451.135205)">+1.8</text>
+   </g>
+   <g id="text_306">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="332.396268" y="467.743012" transform="rotate(-0 332.396268 467.743012)">아파트</text>
+   </g>
+   <g id="text_307">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: middle" x="332.396268" y="476.183398" transform="rotate(-0 332.396268 476.183398)">+1.0</text>
+   </g>
+   <g id="text_308">
+    <text style="font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: end; fill: #4d4d4d" x="58.719962" y="320.960602" transform="rotate(-0 58.719962 320.960602)">1위</text>
+   </g>
+   <g id="text_309">
+    <text style="font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: end; fill: #4d4d4d" x="58.719962" y="346.008795" transform="rotate(-0 58.719962 346.008795)">2위</text>
+   </g>
+   <g id="text_310">
+    <text style="font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: end; fill: #4d4d4d" x="58.719962" y="371.056988" transform="rotate(-0 58.719962 371.056988)">3위</text>
+   </g>
+   <g id="text_311">
+    <text style="font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: end; fill: #4d4d4d" x="58.719962" y="396.105181" transform="rotate(-0 58.719962 396.105181)">4위</text>
+   </g>
+   <g id="text_312">
+    <text style="font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: end; fill: #4d4d4d" x="58.719962" y="421.153373" transform="rotate(-0 58.719962 421.153373)">5위</text>
+   </g>
+   <g id="text_313">
+    <text style="font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: end; fill: #4d4d4d" x="58.719962" y="446.201566" transform="rotate(-0 58.719962 446.201566)">6위</text>
+   </g>
+   <g id="text_314">
+    <text style="font-size: 7.2px; font-family: 'IBM Plex Sans KR'; text-anchor: end; fill: #4d4d4d" x="58.719962" y="471.249759" transform="rotate(-0 58.719962 471.249759)">7위</text>
+   </g>
+   <g id="text_315">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: start; fill: #4d4d4d" x="71.289646" y="493.869724" transform="rotate(-0 71.289646 493.869724)">20% 이상</text>
+   </g>
+   <g id="text_316">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: start; fill: #4d4d4d" x="116.997589" y="493.967614" transform="rotate(-0 116.997589 493.967614)">10~20%</text>
+   </g>
+   <g id="text_317">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: start; fill: #4d4d4d" x="162.705531" y="493.967614" transform="rotate(-0 162.705531 493.967614)">0~10%</text>
+   </g>
+   <g id="text_318">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: start; fill: #4d4d4d" x="208.413474" y="493.967614" transform="rotate(-0 208.413474 493.967614)">0% 미만</text>
+   </g>
+   <g id="text_319">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans KR'; text-anchor: end; fill: #4d4d4d" x="346.68" y="493.869724" transform="rotate(-0 346.68 493.869724)">칸 아래 숫자: 그해 수익률(%)</text>
+   </g>
+  </g>
+  <g id="text_320">
+   <text style="font-size: 6.8px; font-family: 'IBM Plex Sans KR'; text-anchor: start; fill: #4d4d4d" x="3.852" y="557.751813" transform="rotate(-0 3.852 557.751813)">자료: 한국은행 ECOS(한국부동산원 아파트 지수 포함), FRED(OECD 미국 주가지수)</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p019eb6af25">
+   <rect x="48.15" y="67.392" width="298.53" height="199.133133"/>
+  </clipPath>
+  <clipPath id="p700bc1d429">
+   <rect x="48.15" y="283.157133" width="298.53" height="216.666867"/>
+  </clipPath>
+ </defs>
+</svg>
