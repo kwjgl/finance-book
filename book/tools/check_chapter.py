@@ -105,6 +105,10 @@ def check(path):
                 found.append((no, "지시문 '하시오'(하세요로)", ln.strip()[:70]))
         if QUIZ_Q.match(ln.strip()):
             found.append((no, "문항 물음형(하세요로)", ln.strip()[:70]))
+        if re.search(r"(?<!\[)@(fig|tbl)-[\w-]+\s+[가-힣]", ln):
+            found.append((no, "그림 참조 꼴([@fig-…]조사)", ln.strip()[:60]))
+        if ln.lstrip().startswith("|") and re.search(r"\([^()\s|,]{1,6} [^()\s|,]{1,6}\)", ln):
+            found.append((no, "표 괄호 안 띄어쓰기(&nbsp;로)", ln.strip()[:60]))
         for w in AVOID_TERMS:
             if w in ln:
                 found.append((no, "다른 강의 용어", f"'{w}': {ln.strip()[:60]}"))

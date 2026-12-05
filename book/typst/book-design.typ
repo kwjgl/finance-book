@@ -173,6 +173,8 @@
   show figure.caption: set text(size: 0.9em, fill: muted)
   // 캡션 모양: "[그림 1-1] 설명" (콜론 없이 대괄호)
   show figure.caption: it => context [\[#it.supplement~#it.counter.display(it.numbering)\]~#it.body]
+  // 본문의 그림과 표 참조도 캡션과 같은 "[그림 1-1]" 모양으로 묶는다. 원고에는 [@fig-이름]처럼 쓰고 조사를 바로 붙인다.
+  show ref: it => if it.element != none and it.element.func() == figure { [\[#it\]] } else { it }
   show figure.caption: set align(center)
   show table: set text(size: 0.92em)
   // 짧은 표(12행 이하)는 쪽 끝에서 쪼개지지 않게 한다. 긴 표만 나뉘고, 나뉘면 머리행이 다음 쪽에 다시 나온다.
@@ -193,7 +195,7 @@
   // Quarto는 코드를 #Skylighting(색 입힌 상자)로, 결과를 #block[...]으로 감싸 낸다. 둘 사이 간격을 좁힌다.
   show block.where(fill: code-bg): set block(above: 0.5em, below: 0.5em)
   show block.where(fill: none, stroke: none, inset: 0pt, width: auto): set block(above: 0.5em, below: 0.5em)
-  show raw.where(block: true): it => block(width: 100%, fill: code-bg, inset: (x: 9pt, y: 7pt), radius: 4pt, breakable: true, above: 0.45em, below: 0.45em, it)
+  show raw.where(block: true): it => block(width: 100%, fill: code-bg, inset: (x: 9pt, y: 7pt), radius: 4pt, breakable: true, above: 0.9em, below: 0.9em, it)
 
   // ----- 표제지(속표지)와 판권면: 제목, 부제, 영문 제목, 선, 지은이, 출판사. 내용은 book-info.typ -----
   let title-str = content-str(title)

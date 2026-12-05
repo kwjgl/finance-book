@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330" role="img">
+<title>그래프에서 먼저 볼 다섯 곳</title>
+<desc>그래프의 제목, 단위, 세로축 시작점, 가로축 기간, 자료 줄에 번호를 붙인 그림</desc>
+<rect x="0" y="0" width="640" height="330" fill="#ffffff"/>
+<text x="40" y="32" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="#000000">원/달러 환율</text>
+<text x="40" y="56" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4d4d4d">(원, 월평균)</text>
+<line x1="95" y1="70" x2="95" y2="260" stroke="#4d4d4d" stroke-width="1"/>
+<line x1="95" y1="260" x2="390" y2="260" stroke="#4d4d4d" stroke-width="1"/>
+<line x1="95" y1="90" x2="390" y2="90" stroke="#d9d9d9" stroke-width="0.8"/>
+<text x="89" y="94" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#4d4d4d">1,500</text>
+<line x1="95" y1="170" x2="390" y2="170" stroke="#d9d9d9" stroke-width="0.8"/>
+<text x="89" y="174" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#4d4d4d">1,400</text>
+<line x1="95" y1="250" x2="390" y2="250" stroke="#d9d9d9" stroke-width="0.8"/>
+<text x="89" y="254" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#4d4d4d">1,300</text>
+<text x="105" y="278" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">2025.7</text>
+<text x="245" y="278" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">2026.1</text>
+<text x="385" y="278" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">2026.7</text>
+<path d="M100,210 L110,200 L140,185 L170,160 L200,150 L230,152 L260,130 L290,110 L320,125 L345,190 L370,225" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<text x="40" y="306" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#4d4d4d">자료: 한국은행 ECOS</text>
+<circle cx="22" cy="27" r="10" fill="#000000"/>
+<text x="22" y="31.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<circle cx="130" cy="52" r="10" fill="#000000"/>
+<text x="130" y="56.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<circle cx="32" cy="264" r="10" fill="#000000"/>
+<text x="32" y="268.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<circle cx="392" cy="294" r="10" fill="#000000"/>
+<text x="392" y="298.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+<circle cx="180" cy="302" r="10" fill="#000000"/>
+<text x="180" y="306.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">5</text>
+<circle cx="430" cy="70" r="10" fill="#000000"/>
+<text x="430" y="74.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<text x="448" y="75" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#000000">제목: 무엇을 쟀나</text>
+<circle cx="430" cy="114" r="10" fill="#000000"/>
+<text x="430" y="118.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<text x="448" y="119" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#000000">단위: %, 원, 지수, %p 중 무엇인가</text>
+<circle cx="430" cy="158" r="10" fill="#000000"/>
+<text x="430" y="162.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<text x="448" y="163" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#000000">세로축: 0에서 시작하나, 잘렸나</text>
+<circle cx="430" cy="202" r="10" fill="#000000"/>
+<text x="430" y="206.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+<text x="448" y="207" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#000000">가로축: 기간과 주기(월, 분기)</text>
+<circle cx="430" cy="246" r="10" fill="#000000"/>
+<text x="430" y="250.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">5</text>
+<text x="448" y="251" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#000000">자료 줄: 누가 만든 숫자인가</text>
+</svg>

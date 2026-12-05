@@ -1,0 +1,10 @@
+{
+ "fetched": "2026-12-04",
+ "name": "8.6.2. 경제활동인구 / 실업률 / 계절조정",
+ "org": "한국은행 경제통계시스템",
+ "rows": 322,
+ "series": "901Y027 I61BC/I28B",
+ "source": "ECOS",
+ "unit": "%",
+ "url": "https://ecos.bok.or.kr"
+}

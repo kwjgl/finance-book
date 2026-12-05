@@ -80,7 +80,7 @@ code, pre, pre code, .sourceCode { font-family: var(--font-mono); }
 pre, pre.sourceCode { background: var(--code-bg); border: 0; border-radius: 4px; line-height: 1.6; font-size: 0.86em; }
 code { font-size: 0.88em; color: var(--accent); background: transparent; }
 pre code { color: inherit; }
-div.sourceCode { background: var(--code-bg); border-radius: 4px; margin: 0.45em 0; }
+div.sourceCode { background: var(--code-bg); border-radius: 4px; margin: 0.9em 0; }
 p + div.sourceCode, ul + div.sourceCode, ol + div.sourceCode, div.cell > div.sourceCode:first-child { margin-top: 1.1em; }
 div.sourceCode pre, .cell-output pre, pre { margin-bottom: 0; }
 .cell-output, .cell-output-stdout { margin: 0.45em 0; }
