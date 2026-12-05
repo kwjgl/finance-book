@@ -159,6 +159,9 @@
   // 한글 줄바꿈을 어절(띄어쓰기) 단위로: Typst는 한글을 글자 사이에서도 끊으므로, 띄어쓰기로 나뉜 덩어리를 한 상자로 묶어 중간에서 끊기지 않게 한다.
   // 한글이 든 덩어리만 묶는다. 모든 덩어리를 묶으면 수식 안의 글자까지 상자에 들어가 루트, 윗줄(x̄), 기울임이 깨진다.
   show regex("\\S*\\p{Hangul}\\S*"): box
+  // OX 문항의 답 괄호 "( )": 넓게(괄호 사이 3em) 오른쪽 끝에 붙이고, 줄에 자리가 모자라면 괄호째 다음 줄 오른쪽으로 내린다.
+  // 괄호 묶음 앞 최소 간격 1.5em. 단어 잇기(wj)로 괄호가 쪼개지거나 다음 줄 왼쪽에 붙지 않게 한다.
+  show regex("\\(\\s\\)"): it => [ #box(width: 1.5em)#sym.wj#h(1fr)#sym.wj#box[(#h(3em))]]
   set par(leading: 0.98em, spacing: 1.3em, justify: true)
   set list(marker: ([•], [–]), indent: 0.5em, body-indent: 0.7em)
   set enum(indent: 0.5em, body-indent: 0.7em)
