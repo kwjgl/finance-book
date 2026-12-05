@@ -62,13 +62,13 @@
 
 #let making-kicker = "제작 과정"
 #let making-title = "이 책은 이렇게 만들었습니다"
-#let making-intro = "이 책을 만든 과정을 단계별로 밝힙니다. 어떤 도구가 어느 단계에 쓰였고 사람이 어느 부분을 확인했는지 적습니다."
+#let making-intro = "이 책은 생성형 인공지능 Claude(Anthropic)와 함께 만들었습니다. 누구나 따라 해 볼 수 있도록, 어떤 도구가 어느 단계에 어떻게 쓰였고 사람이 어느 부분에서 확인했는지 밝힙니다."
 
 // 위쪽 세 칸의 원칙 (제목, 설명). 비우면 () 로 둡니다. 칸 수는 1~3개를 권합니다.
 #let making-principles = (
-  ("가상의 살림, 실제 통계", "현우와 수아의 살림은 가상이고, 그림에 쓴 경제 통계는 공개 자료에서 출처를 밝혀 가져왔습니다."),
-  ("종목을 말하지 않습니다", "이론은 세상이 움직이는 방식을 설명하는 데만 쓰고, 상품 이름과 사고팔 때는 쓰지 않았습니다."),
-  ("사람이 확인합니다", "AI가 쓴 초안은 지은이가 숫자와 출처를 대조하고 고쳐서 확정했습니다."),
+  ("Orchestrator Agent", "지휘 역할의 AI가 일을 장 단위로 나누어 여러 AI에게 맡기고, 돌아온 결과를 모아 살핍니다."),
+  ("Loop Engineering", "쓰고, 그래프를 그리고, 검사하고, 고치는 일을 기준에 이를 때까지 되풀이합니다."),
+  ("Human-in-the-Loop", "처음 기획과 마지막 확인은 반드시 사람이 맡습니다."),
 )
 
 // 단계 목록. 번호는 순서대로 자동으로 붙습니다.
@@ -76,23 +76,25 @@
 //   tag: 오른쪽 끝 꼬리표(없으면 생략)
 //   kind: "human"(검정 바탕, 사람이 맡은 단계) / "gray"(회색 바탕) / "light"(옅은 테두리) / "plain"(기본)
 //   loop: true 인 단계가 이어지면 점선 상자("되풀이 단계") 안에 묶입니다.
-#let making-loop-title = "되풀이 단계"
+#let making-loop-title = "Loop Engineering"
 #let making-loop-note = "기준에 이를 때까지 되풀이"
 #let making-steps = (
-  (name: "기획", who: "지은이", what: "주제, 장 구성, 집필 규칙", tag: "사람", kind: "human"),
-  (name: "계획", who: "Claude.ai", what: "장을 나누어 맡김", kind: "gray"),
-  (name: "원고 작성", who: "Claude.ai", what: "장 원고와 예제", loop: true),
-  (name: "자동 검사", who: "check_chapter.py", what: "금지 표현, 문체, 캡션", loop: true),
-  (name: "원고 검토", who: "지은이", what: "사실 관계, 출처, 설명의 빈틈", loop: true),
-  (name: "디자인", who: "Claude.ai", what: "통계 그래프와 개념도(SVG), 판형, 쪽 디자인", kind: "gray"),
-  (name: "렌더", who: "GitHub", what: "원고 보관과 PDF 자동 생성", kind: "light"),
-  (name: "편집과 수정", who: "지은이", what: "전체 원고를 읽고 고쳐서 확정", tag: "사람", kind: "human"),
+  (name: "기획", who: "이준유", what: "주제, 장 구성, 집필 규칙, 점검표", tag: "사람", kind: "human"),
+  (name: "계획과 분배", who: "Claude Code (Claude Opus)", what: "장을 나누어 각 AI에게 맡김", tag: "Orchestrator", kind: "gray"),
+  (name: "원고 작성", who: "Claude Opus", what: "장 원고, 가상의 살림 숫자", loop: true),
+  (name: "그래프", who: "Python, matplotlib", what: "공개 통계로 그래프를 그리고 본문 숫자를 맞춤", loop: true),
+  (name: "자동 검사", who: "check_chapter.py", what: "금지 표현, 문체, 캡션, 표 형식", loop: true),
+  (name: "원고 검토", who: "Claude Opus", what: "사실 관계, 출처, 설명의 빈틈, 장 사이 일관성", loop: true),
+  (name: "검토", who: "Claude Code", what: "계획과 점검표에 비춰 보고 미흡하면 되돌림", loop: true),
+  (name: "개념도와 디자인", who: "Claude", what: "개념도(SVG)와 판형, 글꼴, 쪽 디자인", kind: "gray"),
+  (name: "저장소와 렌더", who: "GitHub", what: "모든 원고와 고친 기록 보관, PDF 자동 생성", kind: "light"),
+  (name: "편집과 수정", who: "이준유", what: "전체 원고를 읽고 고쳐서 확정", tag: "사람", kind: "human"),
 )
 
 // 단계 목록 아래 작은 글씨 안내. 비우면 찍지 않습니다.
-#let making-note = ""            // 문의처가 정해지면 적습니다. 예: "잘못이 보이면 알려 주세요(contact\@example.com)."
+#let making-note = "AI는 틀릴 수 있습니다. 그래서 그림의 숫자는 공개 통계를 프로그램으로 직접 받아 그렸고, 사실 관계는 검토 단계에서 다시 확인했으며, 마지막에는 사람이 읽고 고쳤습니다. 그래도 잘못이 보이면 알려 주세요(koinobia.admin@gmail.com). 사용한 모델은 2026년 12월을 기준으로 적었습니다."
 // 쪽 맨 아래 가운데 한 줄. 비우면 찍지 않습니다.
-#let making-closing = "숫자를 읽는 습관이 두 사람의 살림을 지킵니다."
+#let making-closing = "인공지능의 도움으로, 숫자 앞에서 흔들리지 않는 살림을 꾸리는 데 이 책이 쓰이기를 소망합니다."
 
 
 // ----- 분책 (두 권으로 나누어 제본할 때만) -----
