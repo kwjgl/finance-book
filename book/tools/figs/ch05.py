@@ -361,7 +361,7 @@ def industry():
         ax.set_title(f"{year}년 (전년 대비 %)", fontsize=8, color=K100)
         ax.grid(axis="y", visible=False)
         lo = min(v)
-        ax.set_xlim(min(-30, lo - 14), 25)
+        ax.set_xlim(min(-30, lo - 22), 25)
     save(fig, "ch05-industry", ECOS + "(광공업생산지수, 서비스업생산지수 불변지수, 원자료 국가데이터처)")
 
 

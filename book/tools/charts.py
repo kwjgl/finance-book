@@ -10,7 +10,7 @@
   - 여러 선은 굵기, 실선/점선, 명암으로 구분한다. 범례 대신 선 끝에 이름을 직접 적는 것(label_end)을 권한다.
   - 그림 안 글자는 한글로 쓴다. 글꼴은 IBM Plex Sans KR(책 글꼴)이고 SVG 안에 글자로 남는다.
   - 그림 맨 아래 왼쪽에 "자료: …" 한 줄을 넣는다(source=...). 캡션에는 짧은 이름만 쓴다.
-  - 크기: B5 본문 폭 약 136mm(5.35인치). 기본 높이 2.9인치. 글자 크기 7.5pt 이상.
+  - 크기: B5 본문 폭 118mm(4.65인치, 칼로스 총서 판면). 기본 높이 2.9인치. 글자 크기 7.5pt 이상.
   - 원고에 넣기: ![캡션](../figures/ch02-policy-rate.svg){#fig-policy-rate fig-alt="…" width=100%}
 
 렌더할 때는 이 도구를 실행하지 않는다. 받아 둔 CSV(book/data/)로 그린 SVG(book/figures/)만 책에 들어간다.
@@ -32,7 +32,7 @@ DATA = os.path.join(BOOK, "data")
 OUT = os.path.join(BOOK, "figures")
 
 K100, K70, K40, K15, K5, WHITE = "#000000", "#4d4d4d", "#999999", "#d9d9d9", "#f2f2f2", "#ffffff"
-WIDTH = 5.35
+WIDTH = 4.65
 HEIGHT = 2.9
 
 for f in ("IBMPlexSansKR-Regular.ttf", "IBMPlexSansKR-Bold.ttf"):
@@ -137,9 +137,26 @@ def unit(ax, text):
 
 def save(fig, name, source):
     """figures/<name>.svg 로 저장한다. source는 '한국은행 ECOS'처럼 자료 출처. 그림 아래 왼쪽에 찍힌다."""
+    bottom = 0
     if source:
-        fig.text(0.01, 0.005, f"자료: {source}", ha="left", va="bottom", fontsize=6.8, color=K70)
-    fig.tight_layout(rect=(0, 0.04 if source else 0, 1, 1))
+        # 출처가 그림 폭보다 길면 띄어쓰기에서 줄을 바꾼다(본문 폭이 좁아도 그림 밖으로 나가지 않게).
+        fw = fig.get_size_inches()[0] * fig.dpi * 0.98
+        r = fig.canvas.get_renderer()
+        lines, cur = [], ""
+        for w in f"자료: {source}".split(" "):
+            cand = (cur + " " + w).strip()
+            t = fig.text(0, 0, cand, fontsize=6.8)
+            wide = t.get_window_extent(r).width > fw
+            t.remove()
+            if wide and cur:
+                lines.append(cur)
+                cur = w
+            else:
+                cur = cand
+        lines.append(cur)
+        fig.text(0.01, 0.005, "\n".join(lines), ha="left", va="bottom", fontsize=6.8, color=K70, linespacing=1.3)
+        bottom = (0.04 + 0.11 * (len(lines) - 1) / fig.get_size_inches()[1])
+    fig.tight_layout(rect=(0, bottom, 1, 1))
     os.makedirs(OUT, exist_ok=True)
     path = os.path.join(OUT, f"{name}.svg")
     fig.savefig(path, format="svg", metadata={"Date": None, "Creator": None})
