@@ -67,15 +67,15 @@ def six_panels():
     a.step(bx, by, where="post", color=K40, lw=1.6)
     a.plot(tx, ty, **STYLES[0])
     a.set_ylim(2, 4.5)
-    a.text(bx[1], 2.08, "기준금리(옅은 계단)", fontsize=6.8, color=K70)
-    a.text(tx[1], 4.25, "국고채 3년(실선)", fontsize=6.8, color=K70)
+    a.text(bx[1] + (bx[1] - bx[0]) * 0, 2.08, "기준금리(옅은 계단)", fontsize=6.8, color=K70)
+    a.text(0.05, 0.9, "국고채 3년(실선)", transform=a.transAxes, fontsize=6.8, color=K70)
     panels.append((a, "금리", "(연 %)"))
 
     a = axes[0][1]
     cx, cy = yoy_series("ecos_901Y009_0_M.csv", start)
     a.plot(cx, cy, **STYLES[0])
     a.axhline(2, color=K70, lw=0.8, ls=(0, (2, 2)))
-    a.text(cx[0], 3.75, "점선은 목표 2%", fontsize=6.8, color=K70)
+    a.text(0.05, 0.9, "점선은 목표 2%", transform=a.transAxes, fontsize=6.8, color=K70)
     a.set_ylim(1, 4)
     panels.append((a, "물가: 소비자물가 상승률", "(전년 동월 대비, %)"))
 
@@ -105,15 +105,16 @@ def six_panels():
     a.plot(sx, sy, **STYLES[1])
     a.axhline(0, color=K70, lw=0.6)
     a.set_ylim(-2, 7)
-    a.text(jx[0], 6.1, "전셋값(실선), 집값(파선)", fontsize=6.8, color=K70)
+    a.text(0.05, 0.9, "전셋값(실선), 집값(파선)", transform=a.transAxes, fontsize=6.8, color=K70)
     panels.append((a, "집: 아파트 전셋값과 집값", "(전년 동월 대비, %)"))
 
     for a, title, u in panels:
         a.set_title(title, loc="left", fontsize=8, pad=14)
         a.text(0, 1.02, u, transform=a.transAxes, ha="left", va="bottom", fontsize=6.8, color=K70)
         a.set_xlim(d("2024-11-01"), d("2026-12-31"))
-        a.xaxis.set_major_locator(mdates.MonthLocator(bymonth=[1, 7]))
-        a.xaxis.set_major_formatter(mdates.DateFormatter("%y.%m"))
+        a.xaxis.set_major_locator(mdates.MonthLocator(bymonth=[1]))
+        a.xaxis.set_minor_locator(mdates.MonthLocator(bymonth=[7]))
+        a.xaxis.set_major_formatter(mdates.DateFormatter("%Y"))
         a.tick_params(labelsize=6.8)
     save(fig, "ch11-six-panels", ECOS + "(기준금리, 시장금리, 소비자물가, 환율, 경기종합지수, 실업률, 주택전세가격지수와 주택매매가격지수(KB))")
 
