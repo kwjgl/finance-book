@@ -1,7 +1,7 @@
 // 흑백 B5 교재 디자인의 PDF(Typst) 책 틀. Quarto 기본 책 틀(orange-book)을 대신한다.
 // 쓰는 곳: book/typst-show.typ (template-partials). 글꼴 파일은 book/fonts/.
 // 책마다 달라지는 정보(표제지, 판권면, 제작 과정, 분책)는 이 파일이 아니라 book-info.typ 에 적는다.
-// 판형 B5(176x250mm), 안쪽 22mm / 바깥 16mm, 흰 바탕. 내지는 처음부터 흑백 전용으로 설계했다(표지만 컬러).
+// 판형 B5(176x250mm), 안쪽 34mm / 바깥 24mm / 위 30mm / 아래 30mm(본문 폭 118mm), 본문 9.5pt, 흰 바탕(칼로스 총서 판면). 내지는 처음부터 흑백 전용으로 설계했다(표지만 컬러).
 // 회색 단계는 검정 100 / 70 / 40 / 15 % 네 가지와 코드 상자 바탕(5 %)만 쓴다.
 
 #let paper = white
@@ -164,10 +164,10 @@
   set document(author: author, title: title)
   set page(
     width: 176mm, height: 250mm,
-    margin: (inside: 24mm, outside: 16mm, top: 21mm, bottom: 21mm),
+    margin: (inside: 34mm, outside: 24mm, top: 30mm, bottom: 30mm),
     fill: none,
   )
-  set text(font: sans-font, lang: lang, size: 10pt, fill: ink)
+  set text(font: sans-font, lang: lang, size: 9.5pt, fill: ink)
   // 한글 줄바꿈을 어절(띄어쓰기) 단위로: Typst는 한글을 글자 사이에서도 끊으므로, 띄어쓰기로 나뉜 덩어리를 한 상자로 묶어 중간에서 끊기지 않게 한다.
   // 한글이 든 덩어리만 묶는다. 모든 덩어리를 묶으면 수식 안의 글자까지 상자에 들어가 루트, 윗줄(x̄), 기울임이 깨진다.
   show regex("\\S*\\p{Hangul}\\S*"): box
