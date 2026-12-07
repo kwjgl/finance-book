@@ -86,6 +86,7 @@ jobs:
         with:
           name: book-rendered
           path: book/_book
+          retention-days: 3  # 빌드 파일은 3일만 보관(PDF는 book-rendered 브랜치에 따로 있음)
 
       # 렌더 결과(HTML, PDF)를 book-rendered 브랜치에도 올린다. GitHub 저장소 화면에서 바로 내려받을 수 있다.
       - name: 결과를 book-rendered 브랜치에 올리기
