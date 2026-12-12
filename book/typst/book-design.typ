@@ -1,7 +1,7 @@
-// 흑백 B5 교재 디자인의 PDF(Typst) 책 틀. Quarto 기본 책 틀(orange-book)을 대신한다.
+// 흑백 크라운판 교재 디자인의 PDF(Typst) 책 틀. Quarto 기본 책 틀(orange-book)을 대신한다.
 // 쓰는 곳: book/typst-show.typ (template-partials). 글꼴 파일은 book/fonts/.
 // 책마다 달라지는 정보(표제지, 판권면, 제작 과정, 분책)는 이 파일이 아니라 book-info.typ 에 적는다.
-// 판형 B5(176x250mm), 안쪽 34mm / 바깥 24mm / 위 30mm / 아래 30mm(본문 폭 118mm), 본문 9.5pt, 흰 바탕(칼로스 총서 판면). 내지는 처음부터 흑백 전용으로 설계했다(표지만 컬러).
+// 판형 크라운판(176x248mm), 안쪽 34mm / 바깥 24mm / 위 29mm / 아래 29mm(본문 폭 118mm), 본문 9.5pt, 흰 바탕(칼로스 총서 판면). 내지는 처음부터 흑백 전용으로 설계했다(표지만 컬러).
 // 회색 단계는 검정 100 / 70 / 40 / 15 % 네 가지와 코드 상자 바탕(5 %)만 쓴다.
 
 #let paper = white
@@ -163,8 +163,8 @@
 ) = {
   set document(author: author, title: title)
   set page(
-    width: 176mm, height: 250mm,
-    margin: (inside: 34mm, outside: 24mm, top: 30mm, bottom: 30mm),
+    width: 176mm, height: 248mm,
+    margin: (inside: 34mm, outside: 24mm, top: 29mm, bottom: 29mm),
     fill: none,
   )
   set text(font: sans-font, lang: lang, size: 9.5pt, fill: ink)
