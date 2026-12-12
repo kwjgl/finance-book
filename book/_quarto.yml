@@ -60,7 +60,7 @@ format:
     fig-width: 6.5
     fig-height: 4
   typst:
-    # 판형, 여백, 글꼴, 장 시작 쪽은 typst-show.typ 와 typst/book-design.typ 가 정한다(B5, 안쪽 34mm / 바깥 24mm / 위아래 30mm, 본문 9.5pt)
+    # 판형, 여백, 글꼴, 장 시작 쪽은 typst-show.typ 와 typst/book-design.typ 가 정한다(크라운판 176x248mm, 안쪽 34mm / 바깥 24mm / 위아래 29mm, 본문 9.5pt)
     template-partials:
       - typst-show.typ
     highlight-style: code.theme
