@@ -1,0 +1,1711 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko" xml:lang="ko"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>8&nbsp; 자산의 지도 – 살림의 경제학</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/09_before_investing.html" rel="next">
+<link href="../chapters/07_crises.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c10138048a8ca24865a7d148cb7a9d54.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-7e7e1a5dd2f3751b0751f49ec1ad0359.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "일치 없음",
+    "search-matching-documents-text": "일치된 문서",
+    "search-copy-link-title": "검색 링크 복사",
+    "search-hide-matches-text": "추가 검색 결과 숨기기",
+    "search-more-match-text": "추가 검색결과",
+    "search-more-matches-text": "추가 검색결과",
+    "search-clear-button-title": "제거",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "취소",
+    "search-submit-button-title": "검색",
+    "search-label": "검색"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="도구 모음">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="사이드바 전환" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="사이트 이동 경로"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/08_assets.html">3부. 우리 집 돈 계획</a></li><li class="breadcrumb-item"><a href="../chapters/08_assets.html"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">자산의 지도</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="검색" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="웹사이트">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">살림의 경제학</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="검색"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">머리말</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../about.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">이 책에 대하여</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">1부. 경제 숫자 읽기</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/01_news.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">경제 뉴스를 우리 집 말로 읽기</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/02_interest.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">금리: 돈의 가격</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/03_prices.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">물가: 월급의 진짜 크기</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/04_dollar.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">미국 달러와 환율</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">2부. 경기와 시장의 파도</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/05_cycle.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">경기의 리듬</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/06_crowd.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">사람의 마음이 만드는 파도</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/07_crises.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">거품과 위기의 역사: 미국과 한국</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">3부. 우리 집 돈 계획</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/08_assets.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">자산의 지도</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/09_before_investing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">투자를 시작하기 전에</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/10_home.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">집, 그리고 우리 집 계획</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/11_weekly_report.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">AI와 함께 쓰는 우리 집 경제 주간 보고서</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">부록</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/a_glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">부록 A. 용어집</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/b_data_sources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">부록 B. 데이터 찾는 곳</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/c_report_templates.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">부록 C. 주간 보고서 양식과 지시문</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">목차</h2>
+   
+  <ul>
+  <li><a href="#sec-ch8-five" id="toc-sec-ch8-five" class="nav-link active" data-scroll-target="#sec-ch8-five"><span class="header-section-number">8.1</span> 다섯 가지 자산의 성격</a>
+  <ul class="collapse">
+  <li><a href="#sec-ch8-kinds" id="toc-sec-ch8-kinds" class="nav-link" data-scroll-target="#sec-ch8-kinds"><span class="header-section-number">8.1.1</span> 예금, 채권, 주식, 부동산, 금과 달러</a></li>
+  <li><a href="#sec-ch8-cycle" id="toc-sec-ch8-cycle" class="nav-link" data-scroll-target="#sec-ch8-cycle"><span class="header-section-number">8.1.2</span> 경기가 확장할 때와 수축할 때 강한 자산, 약한 자산</a></li>
+  </ul></li>
+  <li><a href="#sec-ch8-table" id="toc-sec-ch8-table" class="nav-link" data-scroll-target="#sec-ch8-table"><span class="header-section-number">8.2</span> 해마다 1등이 바뀝니다: 자산 수익률 표</a>
+  <ul class="collapse">
+  <li><a href="#sec-ch8-build" id="toc-sec-ch8-build" class="nav-link" data-scroll-target="#sec-ch8-build"><span class="header-section-number">8.2.1</span> 한국판 표 만들기(2006~2025)</a></li>
+  <li><a href="#sec-ch8-three" id="toc-sec-ch8-three" class="nav-link" data-scroll-target="#sec-ch8-three"><span class="header-section-number">8.2.2</span> 표에서 보이는 세 가지</a></li>
+  </ul></li>
+  <li><a href="#sec-ch8-split" id="toc-sec-ch8-split" class="nav-link" data-scroll-target="#sec-ch8-split"><span class="header-section-number">8.3</span> 예측보다 나누기</a>
+  <ul class="collapse">
+  <li><a href="#sec-ch8-basket" id="toc-sec-ch8-basket" class="nav-link" data-scroll-target="#sec-ch8-basket"><span class="header-section-number">8.3.1</span> 손으로 해 보기: 나눠 담은 바구니의 20년</a></li>
+  <li><a href="#sec-ch8-fx" id="toc-sec-ch8-fx" class="nav-link" data-scroll-target="#sec-ch8-fx"><span class="header-section-number">8.3.2</span> 원화로 계산한 해외 자산</a></li>
+  </ul></li>
+  <li><a href="#sec-ch8-summary" id="toc-sec-ch8-summary" class="nav-link" data-scroll-target="#sec-ch8-summary"><span class="header-section-number">8.4</span> 장 정리</a>
+  <ul class="collapse">
+  <li><a href="#배운-것" id="toc-배운-것" class="nav-link" data-scroll-target="#배운-것">배운 것</a></li>
+  <li><a href="#흔한-실수-모음" id="toc-흔한-실수-모음" class="nav-link" data-scroll-target="#흔한-실수-모음">흔한 실수 모음</a></li>
+  <li><a href="#친구에게-설명해-보기" id="toc-친구에게-설명해-보기" class="nav-link" data-scroll-target="#친구에게-설명해-보기">친구에게 설명해 보기</a></li>
+  </ul></li>
+  <li><a href="#sec-ch8-quiz" id="toc-sec-ch8-quiz" class="nav-link" data-scroll-target="#sec-ch8-quiz"><span class="header-section-number">8.5</span> 마무리 퀴즈</a>
+  <ul class="collapse">
+  <li><a href="#ox-문제" id="toc-ox-문제" class="nav-link" data-scroll-target="#ox-문제">OX 문제</a></li>
+  <li><a href="#객관식" id="toc-객관식" class="nav-link" data-scroll-target="#객관식">객관식</a></li>
+  <li><a href="#그래프와-표-해석" id="toc-그래프와-표-해석" class="nav-link" data-scroll-target="#그래프와-표-해석">그래프와 표 해석</a></li>
+  </ul></li>
+  <li><a href="#정답과-해설" id="toc-정답과-해설" class="nav-link" data-scroll-target="#정답과-해설">정답과 해설</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="사이트 이동 경로"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/08_assets.html">3부. 우리 집 돈 계획</a></li><li class="breadcrumb-item"><a href="../chapters/08_assets.html"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">자산의 지도</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-ch8" class="quarto-section-identifier"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">자산의 지도</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<!--
+이 파일이 하는 일: 8장 "자산의 지도"
+부제: 해마다 1등이 바뀌는 이유
+무대: 결혼 축의금을 어디에 둘까
+그림: book/tools/figs/ch08.py(통계 그래프 10개), book/tools/figs/ch08_concepts.py(개념도 5개)
+  다시 그리기: python3 book/tools/make_charts.py 08
+자산 수익률은 2026-12-04에 한국은행 ECOS와 FRED에서 받은 book/data/ 의 CSV로 지은이가 직접 계산했습니다.
+  계산 방법과 한계는 8.2.1의 노트 상자와 ch08.py 머리 주석에 적었습니다.
+  8.1.2의 기준순환일은 5장(ch05.py)과 같은 국가데이터처 공표 값입니다.
+  8.3의 바구니 비율(예금 30, 국채 20, 코스피 20, 미국 주식 20, 금 10%)은 가상의 예이며 권하는 비율이 아닙니다.
+작성 원칙은 book/WRITING_GUIDE.md. 쓰고 나면 python3 book/tools/check_chapter.py 로 검사합니다.
+-->
+<p class="chapter-scene">결혼 축의금을 어디에 둘까</p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span>이 장에서 배울 것
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>예금, 채권, 주식, 부동산, 금과 달러가 각각 무엇을 갖는 것이고 수익이 어디서 오는지 설명할 수 있습니다.</li>
+<li>경기가 확장할 때와 수축할 때 자산들의 성적이 어떻게 달랐는지 실제 자료로 비교할 수 있습니다.</li>
+<li>한국 생활자 기준 자산 수익률 표를 읽고, 해마다 1등이 바뀌는 이유를 설명할 수 있습니다.</li>
+<li>나눠 담은 바구니의 20년 결과를 계산기로 따라 계산할 수 있습니다.</li>
+<li>해외 자산의 수익률을 원화로 바꿔 계산할 수 있습니다.</li>
+</ul>
+</div>
+</div>
+<p>결혼식이 끝나고 두 달쯤 지난 일요일 저녁, 현우와 수아는 거실 탁자에 통장 하나를 펼쳐 놓았습니다. 축의금을 모아 둔 통장입니다. 양가에 인사를 드리고 식비와 답례품 값을 치르고 남은 돈이 약 2천만 원이었습니다. 지금은 이자가 거의 붙지 않는 입출금 통장에 그대로 들어 있습니다.</p>
+<p>수아가 먼저 휴대전화를 내밀었습니다. 회사 동기들이 모인 단톡방에서 누군가 “작년에 금이 제일 많이 올랐다”며 그래프를 올렸고, 다른 동기는 “그래도 길게 보면 미국 주식”이라고 답했습니다. 그 아래에는 “올해는 코스피가 1등이던데?”라는 말도 있었습니다. 수아는 헷갈렸습니다. “1등이 해마다 다르다는 거잖아. 그럼 내년 1등은 뭐야?”</p>
+<p>현우는 다른 이야기를 꺼냈습니다. 지난 주말 장인어른은 “젊을 때는 무조건 예금이 최고다, 원금 깨지는 데는 넣지 마라”고 하셨고, 같은 날 현우의 대학 친구는 “예금은 물가도 못 따라간다”고 했습니다. 두 사람 말이 다 그럴듯해서 현우는 노트북에 표를 하나 만들기 시작했습니다. 칸에는 예금, 채권, 주식, 아파트, 금, 달러를 적었는데, 그 칸에 무엇을 채워야 할지 몰라 커서만 깜빡이고 있었습니다.</p>
+<p>두 사람이 모르는 것은 내년의 1등만이 아니었습니다. 예금과 주식과 금은 애초에 무엇을 사는 것인지, 경기가 나빠질 때 어떤 자산이 버텼는지, 지난 20년 동안 실제로 어떤 일이 있었는지도 정확히 몰랐습니다. 이 장은 그 빈칸을 채웁니다. 5장에서 본 경기의 확장과 수축, 6장의 군중 심리, 7장의 위기 역사가 우리 집 돈의 자리에서는 어떻게 나타나는지 실제 통계로 계산해 봅니다. 다만 이 장은 축의금을 어디에 넣으라고 답하지 않습니다. 대신 어떤 질문을 던져야 하는지를 보여 줍니다.</p>
+<section id="sec-ch8-five" class="level2" data-number="8.1">
+<h2 data-number="8.1" class="anchored" data-anchor-id="sec-ch8-five"><span class="header-section-number">8.1</span> 다섯 가지 자산의 성격</h2>
+<section id="sec-ch8-kinds" class="level3" data-number="8.1.1">
+<h3 data-number="8.1.1" class="anchored" data-anchor-id="sec-ch8-kinds"><span class="header-section-number">8.1.1</span> 예금, 채권, 주식, 부동산, 금과 달러</h3>
+<p>현우의 표에 적힌 여섯 칸은 모두 <strong>자산</strong>입니다. 자산이라고 하면 거창하게 들리지만, 지금 가진 돈을 나중에 쓰려고 맡겨 두는 그릇이라고 생각하면 됩니다. 그릇마다 모양이 다르듯 자산마다 무엇을 갖는지, 돈이 어떻게 불어나는지, 값이 왜 흔들리는지가 다릅니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 자산
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>자산</strong>은 가지고 있으면서 나중에 돈으로 바꾸거나 돈을 벌어 주는 것입니다. 예금, 채권, 주식, 집 같은 부동산, 금, 외국 돈이 모두 자산입니다. 10장의 우리 집 재무상태표에서는 자산에서 빚(부채)을 뺀 순자산을 다룹니다.</p>
+</div>
+</div>
+<div id="fig-ch08-five-assets" class="quarto-float quarto-figure quarto-figure-center anchored" alt="예금, 채권, 주식, 부동산, 금과 달러 다섯 칸에 각각 내가 갖는 것, 들어오는 돈, 값을 흔드는 것을 적은 표 모양의 그림. 예금의 값을 흔드는 것은 거의 없음이고, 나머지 네 칸은 음영 칸에 시장금리, 회사의 이익과 기대, 금리와 공급과 인구와 정책, 세계의 불안과 환율이 적혀 있습니다.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch08-five-assets-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch08-five-assets.svg" class="img-fluid figure-img" style="width:100.0%" alt="예금, 채권, 주식, 부동산, 금과 달러 다섯 칸에 각각 내가 갖는 것, 들어오는 돈, 값을 흔드는 것을 적은 표 모양의 그림. 예금의 값을 흔드는 것은 거의 없음이고, 나머지 네 칸은 음영 칸에 시장금리, 회사의 이익과 기대, 금리와 공급과 인구와 정책, 세계의 불안과 환율이 적혀 있습니다.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch08-five-assets-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;8.1: 다섯 가지 자산의 성격
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-ch08-five-assets" class="quarto-xref">그림&nbsp;<span>8.1</span></a>의 다섯 칸을 왼쪽부터 읽어 봅시다. <strong>예금</strong>은 은행에 돈을 빌려주고 약속한 이자를 받는 것입니다. 맡긴 원금의 숫자는 줄지 않고, 일정 금액까지는 예금자보호 제도가 지켜 줍니다(9장). 다만 2장에서 본 것처럼 물가가 이자보다 빨리 오르면 살 수 있는 양은 줄어듭니다.</p>
+<p><strong>채권</strong>도 돈을 빌려주는 것이지만, 빌려준 증서(채권)를 시장에서 사고팔 수 있다는 점이 다릅니다. 나라가 발행하면 국채, 회사가 발행하면 회사채입니다. 만기까지 들고 있으면 약속한 이자와 원금을 받지만, 중간에 팔면 2장의 <a href="02_interest.html#fig-ch02-seesaw" class="quarto-xref">그림&nbsp;<span>2.14</span></a>에서 본 시소처럼 시장금리가 오를 때 값이 내리고 내릴 때 값이 오릅니다.</p>
+<p><strong>주식</strong>은 돈을 빌려주는 것이 아니라 회사의 몫(지분)을 사는 것입니다. 회사가 이익을 내면 그 일부를 배당으로 받고, 회사의 이익이 늘 것이라는 기대가 커지면 주식의 값이 오릅니다. 약속된 이자가 없으므로 회사의 실적, 경기, 그리고 6장에서 본 사람들의 기분에 따라 값이 크게 흔들립니다.</p>
+<p><strong>부동산</strong>은 땅과 건물입니다. 남에게 빌려주면 임대료가 들어오고, 내가 살면 그만큼 주거비를 아낍니다. 값은 금리, 공급, 인구, 정책에 따라 움직이며, 이 이야기는 10장에서 자세히 다룹니다. 한 번에 큰돈이 들고 사고팔 때 세금과 수수료가 많이 든다는 점도 다른 자산과 다릅니다.</p>
+<p><strong>금과 달러</strong>는 성격이 조금 다른 둘을 한 칸에 묶었습니다. 금은 이자도 배당도 없는 실물입니다. 가진다고 돈이 들어오지 않으므로, 수익은 오직 값의 변화에서 나옵니다. 세계가 불안할 때 찾는 사람이 많아지는 경향이 있습니다. 달러는 4장에서 본 세계의 돈입니다. 원화를 쓰는 우리에게 달러를 갖는다는 것은 원/달러 환율이 오르면 이익을 보고 내리면 손해를 보는 자리에 서는 것입니다.</p>
+<p>같은 2천만 원이라도 어느 그릇에 담느냐에 따라 1년 뒤의 숫자는 크게 달라집니다. 그 숫자를 비교하려면 먼저 수익률을 같은 방식으로 재야 합니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 수익률
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>수익률</strong>은 일정 기간(보통 1년) 동안 늘어난 돈을 처음 넣은 돈으로 나눈 비율입니다. 늘어난 돈에는 그동안 들어온 돈(이자, 배당, 임대료)과 값의 변화가 모두 들어갑니다. 값이 내리면 수익률은 마이너스가 됩니다.</p>
+</div>
+</div>
+<div id="fig-ch08-return-parts" class="quarto-float quarto-figure quarto-figure-center anchored" alt="들어오는 돈(이자, 배당, 임대료) 더하기 값의 변화 더하기 점선 칸의 환율 변화(해외 자산만)가 수익률이 되는 그림. 아래에 이 장의 표는 예금과 국채는 이자를 넣었고 코스피와 미국 주식의 배당, 아파트의 임대료는 넣지 않았다는 설명이 있습니다.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch08-return-parts-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch08-return-parts.svg" class="img-fluid figure-img" style="width:100.0%" alt="들어오는 돈(이자, 배당, 임대료) 더하기 값의 변화 더하기 점선 칸의 환율 변화(해외 자산만)가 수익률이 되는 그림. 아래에 이 장의 표는 예금과 국채는 이자를 넣었고 코스피와 미국 주식의 배당, 아파트의 임대료는 넣지 않았다는 설명이 있습니다.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch08-return-parts-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;8.2: 수익률을 이루는 조각
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-ch08-return-parts" class="quarto-xref">그림&nbsp;<span>8.2</span></a>에서 수익률은 세 조각으로 나뉩니다. 예금은 첫 조각(이자)만 있고, 금은 둘째 조각(값의 변화)만 있습니다. 주식과 부동산은 두 조각이 다 있습니다. 해외 자산에는 셋째 조각인 환율 변화가 더해집니다. 엄밀하게는 더하는 것이 아니라 곱하는 것인데, 이 이야기는 8.3.2의 노트에서 다룹니다. 그림 아래 문장처럼 이 장에서 직접 계산한 표는 주식의 배당과 아파트의 임대료를 빼고 값의 변화만 쟀습니다. 공개 통계로 해마다 같은 방법으로 계산하기 어렵기 때문이고, 그만큼 주식과 아파트의 성적은 실제보다 낮게 나온다는 점을 기억해 둡시다.</p>
+<p><strong>손으로 해 보기.</strong> 축의금 2천만 원을 세 그릇에 각각 1년 동안 담았다고 해 봅시다. 숫자는 모두 가상입니다.</p>
+<div id="tbl-ch08-hand" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch08-hand-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+표&nbsp;8.1: 같은 2천만 원, 세 그릇의 1년(가상)
+</figcaption>
+<div aria-describedby="tbl-ch08-hand-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 22%">
+<col style="width: 21%">
+<col style="width: 28%">
+<col style="width: 15%">
+<col style="width: 11%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>그릇</th>
+<th>들어오는 돈</th>
+<th>값의 변화</th>
+<th>1년 뒤</th>
+<th>수익률</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>정기예금, 연 3%</td>
+<td>이자 60만 원</td>
+<td>없음</td>
+<td>2,060만 원</td>
+<td>3%</td>
+</tr>
+<tr class="even">
+<td>주식, 배당 2%, 값 10% 내림</td>
+<td>배당 40만 원</td>
+<td>-200만 원</td>
+<td>1,840만 원</td>
+<td>-8%</td>
+</tr>
+<tr class="odd">
+<td>달러 예금, 이자 4%, 환율 1,250원에서 1,350원으로</td>
+<td>이자 640달러</td>
+<td>16,640달러 × 1,350원</td>
+<td>2,246.4만 원</td>
+<td>약 12.3%</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><a href="#tbl-ch08-hand" class="quarto-xref">표&nbsp;<span>8.1</span></a>의 셋째 줄은 조금 길게 계산합니다. 2천만 원을 1달러에 1,250원으로 바꾸면 16,000달러입니다. 연 4% 이자가 붙어 1년 뒤 16,640달러가 되었고, 그때 환율이 1,350원이면 원화로 22,464,000원입니다. 이자는 4%였지만 환율이 8% 오른 덕분에 원화 수익률은 약 12.3%가 되었습니다. 환율이 반대로 1,150원으로 내렸다면 16,640 × 1,150 = 19,136,000원으로 원금보다 줄었을 것입니다. 첫째 줄도 실제로 손에 쥐는 돈은 조금 적습니다. 이자에는 이자소득세 15.4%(지방소득세 포함, 2026년 기준)가 붙으므로 60만 원 가운데 9만 2,400원을 떼고 50만 7,600원을 받습니다. 이 장의 수익률은 모두 세금과 수수료를 빼기 전의 숫자입니다.</p>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">힌트</span>팁: 수익률 숫자를 볼 때 확인할 세 가지
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>뉴스나 광고에서 “몇 % 수익”이라는 숫자를 보면 세 가지를 확인합니다. 첫째, 몇 년 동안의 수익률인지(1년인지 누적인지). 둘째, 배당이나 이자를 넣은 숫자인지, 값의 변화만인지. 셋째, 어느 나라 돈으로 잰 숫자인지. 같은 미국 주식이라도 달러로 잰 수익률과 원화로 잰 수익률은 해마다 크게 다릅니다.</p>
+</div>
+</div>
+</section>
+<section id="sec-ch8-cycle" class="level3" data-number="8.1.2">
+<h3 data-number="8.1.2" class="anchored" data-anchor-id="sec-ch8-cycle"><span class="header-section-number">8.1.2</span> 경기가 확장할 때와 수축할 때 강한 자산, 약한 자산</h3>
+<p>5장에서 경기는 확장과 수축을 되풀이하고, 국가데이터처가 그 정점과 저점을 기준순환일로 공식 발표한다고 했습니다. 그렇다면 경기가 수축하던 때와 확장하던 때 자산들의 성적은 어떻게 달랐을까? 지난 일을 실제 자료로 확인해 봅시다.</p>
+<p>방법은 이렇습니다. 2006년 1월부터 2020년 5월까지 매달의 수익률을 자산마다 계산하고, 그 달이 5장의 기준순환일로 수축기(정점 다음 달부터 저점까지)에 속하는지 확장기에 속하는지 나눕니다. 이 기간에 수축기는 2008년 1월~2009년 2월, 2011년 8월~2013년 3월, 2017년 9월~2020년 5월 세 번이고, 모두 64개월입니다. 나머지 109개월이 확장기입니다. 2020년 5월에서 멈춘 까닭은 그 뒤의 정점이 2026년 11월까지 공표되지 않아 확장과 수축을 아직 나눌 수 없기 때문입니다. 끝으로 길이가 다른 두 묶음을 비교하기 쉽게 한 달 평균 수익률을 1년 수익률로 바꿉니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 연율 환산
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>연율 환산</strong>은 한 달, 석 달처럼 짧은 기간의 수익률을 같은 속도로 1년 동안 이어졌다고 보고 1년 수익률로 바꾸는 것입니다. 한 달 수익률이 <span class="math inline">\(r\)</span>이면 연율은 <span class="math inline">\((1 + r)^{12} - 1\)</span>입니다.</p>
+</div>
+</div>
+<p><strong>손으로 해 보기.</strong> 수축기 64개월 동안 코스피의 한 달 평균(기하평균) 수익률은 약 -0.85%였습니다. 이것을 연율로 바꾸면 <span class="math inline">\((1 - 0.0085)^{12} - 1\)</span>입니다. 계산기로 0.9915를 열두 번 곱하면 약 0.9026이 나오므로 연율은 약 -9.7%입니다. 단순히 -0.85 × 12 = -10.2%로 계산해도 크게 다르지 않지만, 기간이 길고 수익률이 클수록 차이가 커집니다.</p>
+<div id="fig-ch08-cycle" class="quarto-float quarto-figure quarto-figure-center anchored" alt="예금, 국채, 코스피, 미국주식, 금, 달러, 아파트 일곱 자산의 수축기(진한 막대)와 확장기(흰 막대) 연율 수익률. 코스피는 수축기 -9.7%, 확장기 10.8%이고, 달러는 수축기 10.4%, 확장기 -3.7%입니다. 금은 수축기 15.2%, 확장기 7.3%입니다.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch08-cycle-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch08-cycle.svg" class="img-fluid figure-img" style="width:100.0%" alt="예금, 국채, 코스피, 미국주식, 금, 달러, 아파트 일곱 자산의 수축기(진한 막대)와 확장기(흰 막대) 연율 수익률. 코스피는 수축기 -9.7%, 확장기 10.8%이고, 달러는 수축기 10.4%, 확장기 -3.7%입니다. 금은 수축기 15.2%, 확장기 7.3%입니다.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch08-cycle-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;8.3: 경기 수축기와 확장기의 자산 수익률
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch08-cycle" class="quarto-xref">그림&nbsp;<span>8.3</span></a>의 진한 막대가 수축기, 흰 막대가 확장기의 연율 수익률입니다. 두 시기에 가장 뚜렷하게 반대로 움직인 것은 코스피와 달러입니다. 코스피는 수축기에 연 -9.7%, 확장기에 연 10.8%였고, 달러는 거꾸로 수축기에 연 10.4%, 확장기에 연 -3.7%였습니다. 경기가 나빠지면 주가가 내리고, 불안해진 돈이 달러로 몰려 원/달러 환율이 오르는 모습이 7장의 위기 이야기와 같습니다. 금은 수축기 15.2%, 확장기 7.3%로 두 시기 모두 올랐지만 수축기에 더 많이 올랐습니다. 국채는 수축기 4.8%, 확장기 3.5%입니다. 경기가 나빠지면 한국은행이 기준금리를 내리고 시장금리도 내려가므로 채권값이 오른 것입니다(2장). 예금은 3.1%와 3.0%로 거의 같습니다. 원화로 본 미국 주식은 수축기 1.4%, 확장기 5.4%로, 코스피보다 차이가 훨씬 작았습니다. 미국 주가가 내릴 때 환율이 올라 손실을 메워 준 일이 많았기 때문입니다.</p>
+<p>평균만 보면 규칙이 있는 것처럼 보입니다. 그런데 세 번의 수축기를 하나씩 떼어 보면 이야기가 달라집니다.</p>
+<div id="tbl-ch08-contractions" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch08-contractions-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+표&nbsp;8.2: 세 번의 수축기, 정점 달에서 저점 달까지의 누적 변화(월평균 기준)
+</figcaption>
+<div aria-describedby="tbl-ch08-contractions-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 13%">
+<col style="width: 13%">
+<col style="width: 13%">
+<col style="width: 13%">
+<col style="width: 13%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>수축기</th>
+<th>코스피</th>
+<th>미국 주식(원화)</th>
+<th>금(원화)</th>
+<th>달러</th>
+<th>아파트</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2008년 1월~2009년 2월</td>
+<td>-34.2%</td>
+<td>-16.4%</td>
+<td>+60.8%</td>
+<td>+51.7%</td>
+<td>+3.5%</td>
+</tr>
+<tr class="even">
+<td>2011년 8월~2013년 3월</td>
+<td>+6.5%</td>
+<td>+26.5%</td>
+<td>-6.8%</td>
+<td>+2.7%</td>
+<td>-1.1%</td>
+</tr>
+<tr class="odd">
+<td>2017년 9월~2020년 5월</td>
+<td>-17.1%</td>
+<td>+1.6%</td>
+<td>+41.7%</td>
+<td>+8.6%</td>
+<td>+1.0%</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><a href="#tbl-ch08-contractions" class="quarto-xref">표&nbsp;<span>8.2</span></a>에서 2011년부터 2013년까지의 수축기에는 코스피가 6.5% 올랐고 금은 6.8% 내렸습니다. 평균으로 본 그림과 정반대입니다. 이 시기의 수축은 2008년처럼 금융시장이 무너진 것이 아니라 유럽의 재정위기 속에서 수출과 생산이 완만하게 식은 것이었습니다(5장 <a href="05_cycle.html#fig-ch05-reference" class="quarto-xref">그림&nbsp;<span>5.4</span></a>). <a href="#fig-ch08-cycle" class="quarto-xref">그림&nbsp;<span>8.3</span></a>의 평균은 사실상 2008년 한 번이 크게 끌어당긴 숫자입니다. 표본이 세 번뿐이라는 점, 수축기마다 원인이 달랐다는 점을 함께 읽어야 합니다.</p>
+<div id="fig-ch08-2008" class="quarto-float quarto-figure quarto-figure-center anchored" alt="2007년 12월을 100으로 놓고 2010년 12월까지 코스피, 원화로 본 미국 주식, 원화로 본 금, 달러, 예금을 그린 그래프. 2008년 1월에서 2009년 2월까지 수축기 음영이 있습니다. 2010년 12월 값은 금 214, 달러 123, 예금 113, 코스피 105, 미국 주식 99입니다.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch08-2008-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch08-2008.svg" class="img-fluid figure-img" style="width:100.0%" alt="2007년 12월을 100으로 놓고 2010년 12월까지 코스피, 원화로 본 미국 주식, 원화로 본 금, 달러, 예금을 그린 그래프. 2008년 1월에서 2009년 2월까지 수축기 음영이 있습니다. 2010년 12월 값은 금 214, 달러 123, 예금 113, 코스피 105, 미국 주식 99입니다.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch08-2008-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;8.4: 2008년 수축기 전후의 자산 값
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch08-2008" class="quarto-xref">그림&nbsp;<span>8.4</span></a>은 표의 첫 줄을 달마다 펼친 것입니다. 음영이 수축기이고, 모든 선은 2007년 12월 평균을 100으로 놓았습니다. 코스피(굵은 실선)는 2008년 11월 56.4까지 내려가 1년도 안 되어 값이 거의 반이 되었습니다. 같은 때 달러(점선)는 계속 올라 2009년 3월 157.2가 되었고, 금(회색 실선)은 2009년 2월 180.4였습니다. 원화로 본 미국 주식(파선)은 달러로는 크게 내렸지만 환율이 오른 덕에 낙폭이 코스피보다 작았습니다. 수축기가 끝난 뒤의 모습도 봅시다. 코스피는 2010년 12월 105.2로 출발점을 되찾았지만, 달러는 환율이 내려가면서 123으로 꺾였습니다. 수축기에 강했던 자산이 확장기에도 계속 강한 것은 아니었습니다. 그리고 이 그림을 2008년 1월에 미리 볼 수 있었던 사람은 없었습니다.</p>
+<div class="callout callout-style-default callout-warning no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">경고</span>주의: 지난 수축기의 성적은 다음 수축기의 예고가 아닙니다
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>이 절의 숫자는 지나간 세 번의 수축기를 정리한 기록입니다. 다음 수축기에도 코스피가 내리고 달러와 금이 오를 것이라는 뜻이 아닙니다. 5장에서 본 것처럼 기준순환일은 정점이나 저점을 지나고 2~3년 뒤에야 정해지므로, 지금이 수축기인지 확장기인지는 그 시기를 사는 동안에는 공식적으로 알 수 없습니다. 2022년처럼 주가와 집값이 함께 내렸는데 공식 수축기로 정해지지 않은 때도 있었습니다. 이 책이 지금이 경기의 어디쯤인지 판정하지 않는 이유입니다.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span>직접 찾아보기: 수축기의 코스피와 환율
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>5장의 “직접 찾아보기: 기준순환일”을 따라 국가통계포털(kosis.kr)의 경기순환시계 화면에서 기준순환일 표를 열고, 2008년 1월 정점과 2009년 2월 저점을 확인합니다.</li>
+<li>ECOS 검색창에 “주식시장”을 입력하고 통계표 “1.5.1.2. 주식시장(월,년)”에서 “KOSPI_종가”를 고릅니다. 이 표는 매달 마지막 날의 종가입니다.</li>
+<li>ECOS에서 “대원화환율”을 검색해 통계표 “3.1.2.1. 주요국 통화의 대원화환율”을 열고 “원/미국달러(매매기준율)”의 “평균자료”를 월 주기로 조회합니다.</li>
+<li>2008년 1월과 2009년 2월의 두 값을 비교해 보세요. 그림은 월평균으로 계산했으므로 종가로 계산한 값과 조금 다릅니다.</li>
+</ol>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-ch8-table" class="level2" data-number="8.2">
+<h2 data-number="8.2" class="anchored" data-anchor-id="sec-ch8-table"><span class="header-section-number">8.2</span> 해마다 1등이 바뀝니다: 자산 수익률 표</h2>
+<section id="sec-ch8-build" class="level3" data-number="8.2.1">
+<h3 data-number="8.2.1" class="anchored" data-anchor-id="sec-ch8-build"><span class="header-section-number">8.2.1</span> 한국판 표 만들기(2006~2025)</h3>
+<p>단톡방의 질문, “그래서 1등은 뭐야?”에 답하는 가장 정직한 방법은 해마다의 1등을 모두 늘어놓는 것입니다. 해마다 여러 자산의 수익률을 큰 것부터 줄 세우고, 한 해를 한 열로 삼아 옆으로 붙이면 수익률 순위 표가 됩니다. 이런 형식의 원조로는 미국의 투자 자문 회사 Callan이 해마다 내놓는 자산별 수익률 순위 표가 널리 알려져 있습니다. 그 표는 미국 달러로 잰 미국 투자자의 성적표이므로, 원화로 살림을 하는 우리에게는 맞지 않습니다. 그래서 이 책은 한국 생활자의 자리에서 일곱 가지 자산의 수익률을 공개 통계로 직접 계산해 새로 만들었습니다.</p>
+<div id="fig-ch08-table-steps" class="quarto-float quarto-figure quarto-figure-center anchored" alt="값 모으기, 변화율, 줄 세우기, 옆으로 붙이기 네 칸이 화살표로 이어진 흐름도. 아래에 예로 2008년 코스피는 2008년 12월 평균 나누기 2007년 12월 평균 빼기 1, -41.4%라고 적혀 있습니다.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch08-table-steps-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch08-table-steps.svg" class="img-fluid figure-img" style="width:100.0%" alt="값 모으기, 변화율, 줄 세우기, 옆으로 붙이기 네 칸이 화살표로 이어진 흐름도. 아래에 예로 2008년 코스피는 2008년 12월 평균 나누기 2007년 12월 평균 빼기 1, -41.4%라고 적혀 있습니다.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch08-table-steps-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;8.5: 수익률 표를 만드는 네 단계
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-ch08-table-steps" class="quarto-xref">그림&nbsp;<span>8.5</span></a>의 첫 단계에서 고른 일곱 자산은 예금(정기예금), 국채(국고채 3년), 코스피, 미국 주식(원화로 환산), 금(원화로 환산), 달러(원/달러 환율), 아파트(전국 아파트 매매가격지수)입니다. 모두 한국 사람이 원화로 사거나 맡길 수 있는 자산의 대표입니다. 계산은 둘째 단계부터 해마다 되풀이합니다.</p>
+<p><strong>손으로 해 보기.</strong> 2008년 한 열을 직접 채워 봅시다. 숫자는 모두 이 장에서 받은 실제 통계입니다.</p>
+<div id="tbl-ch08-2008" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch08-2008-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+표&nbsp;8.3: 2008년 열 채우기(12월 평균값, 지수는 단위 없음)
+</figcaption>
+<div aria-describedby="tbl-ch08-2008-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 19%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 32%">
+<col style="width: 12%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>자산</th>
+<th>2007년 12월</th>
+<th>2008년 12월</th>
+<th>계산</th>
+<th>2008년 수익률</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>예금</td>
+<td>금리 연 5.74%</td>
+<td></td>
+<td>2007년 12월 금리를 1년 받음</td>
+<td>+5.7%</td>
+</tr>
+<tr class="even">
+<td>국채</td>
+<td>금리 연 5.89%</td>
+<td>금리 연 3.97%</td>
+<td>이자 + 값의 변화, 아래 노트 참고</td>
+<td>+9.5%</td>
+</tr>
+<tr class="odd">
+<td>코스피</td>
+<td>1,903.99</td>
+<td>1,114.90</td>
+<td>1,114.90 ÷ 1,903.99 - 1</td>
+<td>-41.4%</td>
+</tr>
+<tr class="even">
+<td>미국 주식</td>
+<td>91.88</td>
+<td>51.74</td>
+<td>(51.74 ÷ 91.88) × (1,373.84 ÷ 930.24) - 1</td>
+<td>-16.8%</td>
+</tr>
+<tr class="odd">
+<td>금</td>
+<td>803.2달러</td>
+<td>816.09달러</td>
+<td>(816.09 ÷ 803.2) × (1,373.84 ÷ 930.24) - 1</td>
+<td>+50.1%</td>
+</tr>
+<tr class="even">
+<td>달러</td>
+<td>930.24원</td>
+<td>1,373.84원</td>
+<td>1,373.84 ÷ 930.24 - 1</td>
+<td>+47.7%</td>
+</tr>
+<tr class="odd">
+<td>아파트</td>
+<td>69.0</td>
+<td>72.4</td>
+<td>72.4 ÷ 69.0 - 1</td>
+<td>+4.9%</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><a href="#tbl-ch08-2008" class="quarto-xref">표&nbsp;<span>8.3</span></a>의 수익률을 큰 것부터 세우면 금, 달러, 국채, 예금, 아파트, 미국 주식, 코스피 순입니다. 이 순서가 아래 표의 2008년 열입니다. 미국 주식과 금은 달러로 잰 값의 변화에 원/달러 환율의 변화를 곱했습니다. 미국 주가지수는 2008년에 달러로 43.7% 내렸지만 환율이 47.7% 오르면서 원화로는 16.8% 손실에 그쳤습니다. 이 계산은 8.3.2의 노트에서 다시 다룹니다.</p>
+<div id="fig-ch08-table" class="quarto-float quarto-figure quarto-figure-center anchored" alt="위아래 두 표. 위: 2006년부터 2015년까지 열 개의 열에 해마다 일곱 자산을 수익률 순서로 1위부터 7위까지 쌓은 표. 칸마다 자산 이름과 수익률이 있고, 20% 이상은 가장 진한 칸, 10~20%는 중간, 0~10%는 옅은 칸, 마이너스는 흰 칸입니다. 2008년은 금 +50.1, 달러 +47.7이 위에, 코스피 -41.4가 맨 아래에 있습니다. 아래: 2016년부터 2025년까지 열 개의 열에 해마다 일곱 자산을 수익률 순서로 쌓은 표. 2025년은 코스피 +67.3, 금 +67.1이 위에, 아파트 +1.0이 맨 아래에 있습니다. 2022년은 금 +10.2가 1위, 코스피 -21.0이 7위입니다.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch08-table-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch08-table.svg" class="img-fluid figure-img" style="width:100.0%" alt="위아래 두 표. 위: 2006년부터 2015년까지 열 개의 열에 해마다 일곱 자산을 수익률 순서로 1위부터 7위까지 쌓은 표. 칸마다 자산 이름과 수익률이 있고, 20% 이상은 가장 진한 칸, 10~20%는 중간, 0~10%는 옅은 칸, 마이너스는 흰 칸입니다. 2008년은 금 +50.1, 달러 +47.7이 위에, 코스피 -41.4가 맨 아래에 있습니다. 아래: 2016년부터 2025년까지 열 개의 열에 해마다 일곱 자산을 수익률 순서로 쌓은 표. 2025년은 코스피 +67.3, 금 +67.1이 위에, 아파트 +1.0이 맨 아래에 있습니다. 2022년은 금 +10.2가 1위, 코스피 -21.0이 7위입니다.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch08-table-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;8.6: 한국판 자산 수익률 표(2006~2025)
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch08-table" class="quarto-xref">그림&nbsp;<span>8.6</span></a>은 위아래 두 표 모두 한 해가 한 열입니다. 위로 갈수록 그해 수익률이 높고, 칸의 명암은 수익률의 크기(20% 이상, 10~20%, 0~10%, 마이너스)를 나타냅니다. 먼저 맨 윗줄을 왼쪽에서 오른쪽으로 읽어 봅시다. 아파트, 코스피, 금, 코스피, 코스피, 금, 미국주식, 미국주식, 미국주식, 달러로 첫 10년에만 1위가 다섯 자산을 오갔습니다. 다음으로 2008년과 2009년 두 열을 나란히 봅니다. 2008년 2위였던 달러(+47.7%)는 2009년 7위(-15.1%)로, 2008년 7위였던 코스피(-41.4%)는 2009년 1위(+47.7%)로 자리를 바꾸었습니다. 진한 칸과 흰 칸이 한 열에 함께 있는 해가 많다는 점도 눈에 띕니다. 같은 해에도 어떤 자산은 크게 벌고 어떤 자산은 크게 잃었다는 뜻입니다. 뒤의 10년에서는 2022년이 두드러집니다. 금리가 빠르게 오른 이 해에 코스피(-21.0%), 아파트(-7.5%), 국채(-1.7%)가 함께 내렸고, 금(+10.2%)과 달러(+9.5%)가 위에 섰습니다. 2025년에는 코스피(+67.3%)와 금(+67.1%)이 나란히 1, 2위였습니다.</p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span>노트: 이 표를 계산한 방법과 한계
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>이 표의 숫자는 지은이가 공개 통계로 직접 계산한 근사값입니다. 어느 기관도 이 숫자를 공식으로 발표하지 않습니다. 계산 방법은 다음과 같습니다.</p>
+<ul>
+<li><strong>기준 시점</strong>: 코스피, 미국 주식, 금, 달러는 해마다 12월 평균끼리 비교했습니다. 미국 주가지수와 금 값은 공개 자료가 월평균으로 나오므로, 모든 자산에 같은 잣대를 쓰려는 것입니다. 그래서 흔히 보는 연말 종가 기준 수익률과 다릅니다. 예를 들어 코스피 연말 종가로 계산하면 2008년은 -40.7%, 2025년은 +75.6%이지만 이 표에서는 -41.4%와 +67.3%입니다. 아파트는 12월 지수끼리 비교했습니다.</li>
+<li><strong>예금</strong>: 예금은행이 그달 새로 받은 정기예금의 평균 금리(ECOS)입니다. 전년 12월에 1년 만기로 넣었다고 보고 그 금리를 그해 수익률로 썼습니다. 세금 전입니다.</li>
+<li><strong>국채</strong>: 실제 채권 지수가 아니라 근사입니다. 전년 12월 국고채 3년 금리로 만기 3년, 해마다 이자를 주는 채권을 사서, 1년 뒤 그해 12월의 국고채 3년 금리로 판다고 보고 이자와 값의 변화를 더했습니다. 남은 만기 2년짜리를 3년 금리로 할인했으므로 실제와 조금 다를 수 있습니다.</li>
+<li><strong>코스피</strong>: 한국거래소의 코스피 지수(ECOS)이고 배당을 넣지 않았습니다. 배당까지 넣으면 해마다 대략 1~2%p 높아집니다.</li>
+<li><strong>미국 주식</strong>: OECD가 집계해 FRED와 ECOS에 공개하는 미국 주가지수(월평균)에 원/달러 환율(매매기준율 월평균)을 곱했습니다. 역시 배당은 넣지 않았습니다.</li>
+<li><strong>금</strong>: 국제통화기금(IMF)이 집계해 ECOS에 공개하는 국제 금 값(달러/트로이온스, 월평균)에 원/달러 환율을 곱했습니다. 국내 금 시장 가격이나 금을 사고팔 때의 수수료와 세금은 반영하지 않았습니다.</li>
+<li><strong>아파트</strong>: 한국부동산원의 전국 아파트 매매가격지수(ECOS)입니다. 2024년 12월까지는 기준월이 2021년 6월인 지수를, 2025년부터는 기준월이 2026년 6월인 새 지수의 변화율을 이어 붙였습니다. 전국 평균이므로 서울과 지방의 차이가 보이지 않고, 임대료나 내가 살면서 아끼는 주거비, 취득세와 보유세, 중개 수수료가 빠져 있습니다.</li>
+</ul>
+<p>정리하면 이 표는 주식과 아파트에 조금 불리하고(배당과 임대료가 빠짐), 실제로 사고팔 때 드는 비용은 어느 자산에도 넣지 않았습니다. 순위가 비슷한 두 자산은 계산 방법에 따라 자리가 바뀔 수 있습니다. 표의 목적은 정확한 성적 매기기가 아니라 해마다 순위가 얼마나 크게 바뀌는지 보여 주는 데 있습니다.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span>직접 찾아보기: 2025년 열의 숫자
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>ECOS 검색창에 “주식시장”을 입력해 통계표 “1.5.1.1. 주식시장(일)”을 열고 “KOSPI지수”를 고릅니다. 기간을 2025년 12월 한 달로 정해 조회한 뒤 엑셀로 내려받아 평균을 내면 약 4,088이 나옵니다. 2024년 12월 평균은 약 2,444입니다.</li>
+<li>“국제상품가격”을 검색해 통계표 “9.1.6.3. 국제상품가격”에서 “금”을 월 주기로 조회합니다. 2024년 12월 2,640.61달러, 2025년 12월 4,313.94달러를 확인하세요.</li>
+<li>“3.1.2.1. 주요국 통화의 대원화환율”에서 원/미국달러 평균자료를 보면 2024년 12월 1,434.42원, 2025년 12월 1,467.4원입니다.</li>
+<li>“국제 주요국 주가지수”를 검색해 통계표 “9.1.6.2. 국제 주요국 주가지수”에서 “미국”을 고르면 OECD 미국 주가지수가 나옵니다(FRED에서는 SPASTT01USM661N). 2024년 12월 183.5, 2025년 12월 205.6 안팎입니다.</li>
+<li>“유형별 주택매매가격지수”를 검색해 기준월이 가장 최근인 표를 열고 “아파트”, “전국”을 고릅니다. 2024년 12월 97.4, 2025년 12월 98.4가 보입니다(기준월이 2026년 6월인 표).</li>
+</ol>
+</div>
+</div>
+</section>
+<section id="sec-ch8-three" class="level3" data-number="8.2.2">
+<h3 data-number="8.2.2" class="anchored" data-anchor-id="sec-ch8-three"><span class="header-section-number">8.2.2</span> 표에서 보이는 세 가지</h3>
+<p>표를 한참 들여다보면 세 가지가 보입니다.</p>
+<p><strong>첫째, 1등은 계속 바뀌었습니다.</strong> 20년 동안 1위에 오른 자산은 코스피와 금이 6번씩, 미국 주식 5번, 달러 2번, 아파트 1번이었습니다. 지난해 1위가 이듬해에도 1위를 지킨 일은 19번 가운데 5번뿐입니다. 코스피는 2007년, 2010년, 2017년에 1위를 했는데 세 번 모두 바로 다음 해에 7위로 떨어졌습니다.</p>
+<div id="fig-ch08-ranks" class="quarto-float quarto-figure quarto-figure-center anchored" alt="일곱 자산마다 작은 그래프를 하나씩 두고 2006년부터 2025년까지 해마다의 순위(1위부터 7위)를 점으로 이은 그림. 그래프 아래에 1위와 7위 횟수가 적혀 있습니다. 예금은 1위 0번 7위 0번, 코스피는 1위 6번 7위 6번, 달러는 1위 2번 7위 7번입니다.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch08-ranks-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch08-ranks.svg" class="img-fluid figure-img" style="width:100.0%" alt="일곱 자산마다 작은 그래프를 하나씩 두고 2006년부터 2025년까지 해마다의 순위(1위부터 7위)를 점으로 이은 그림. 그래프 아래에 1위와 7위 횟수가 적혀 있습니다. 예금은 1위 0번 7위 0번, 코스피는 1위 6번 7위 6번, 달러는 1위 2번 7위 7번입니다.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch08-ranks-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;8.7: 자산별 순위의 20년
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch08-ranks" class="quarto-xref">그림&nbsp;<span>8.7</span></a>는 표를 자산별로 다시 읽은 것입니다. 작은 그래프 하나가 자산 하나이고, 점이 위에 있을수록 그해 순위가 높습니다. 코스피의 점은 1위와 7위 사이를 오르내리며 위아래 끝에 몰려 있습니다. 1위 6번, 7위 6번입니다. 달러도 1위 2번, 7위 7번으로 양 끝을 오갔습니다. 반대로 예금은 20년 동안 한 번도 1위나 7위를 하지 않고 2~6위에 머물렀습니다. 국채도 1위는 없고 7위가 한 번(2021년)입니다. 미국 주식은 7위가 한 번도 없었지만 점이 위아래로 고르게 흩어져 있습니다. 이렇게 흩어진 점을 보고 내년의 점이 어디에 찍힐지 말하기는 어렵습니다.</p>
+<p><strong>둘째, 크게 오른 자산은 크게 내리기도 했습니다.</strong> 1위를 자주 한 자산과 7위를 자주 한 자산이 같다는 것은 그 자산의 수익률이 넓은 범위를 오갔다는 뜻입니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 변동성
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>변동성</strong>은 자산의 값이나 수익률이 얼마나 크게 흔들리는지를 나타내는 말입니다. 해마다의 수익률이 넓은 범위에 흩어져 있을수록 변동성이 큽니다. 투자에서 말하는 위험은 대개 이 흔들림을 가리킵니다(9장).</p>
+</div>
+</div>
+<div id="fig-ch08-range" class="quarto-float quarto-figure quarto-figure-center anchored" alt="일곱 자산의 2006년부터 2025년까지 연 수익률을 가로 막대 위에 점으로 찍은 그림. 막대의 양 끝에 최저와 최고 연도가 적혀 있습니다. 코스피는 -41.4%(2008)에서 +67.3%(2025), 예금은 +0.9%(2021)에서 +5.7%(2008)입니다. 마름모는 20년 연평균입니다.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch08-range-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch08-range.svg" class="img-fluid figure-img" style="width:100.0%" alt="일곱 자산의 2006년부터 2025년까지 연 수익률을 가로 막대 위에 점으로 찍은 그림. 막대의 양 끝에 최저와 최고 연도가 적혀 있습니다. 코스피는 -41.4%(2008)에서 +67.3%(2025), 예금은 +0.9%(2021)에서 +5.7%(2008)입니다. 마름모는 20년 연평균입니다.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch08-range-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;8.8: 자산별 연 수익률의 범위
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch08-range" class="quarto-xref">그림&nbsp;<span>8.8</span></a>에서 막대의 길이가 그 자산이 20년 동안 오간 범위입니다. 아래의 예금은 가장 나쁜 해가 +0.9%(2021년), 가장 좋은 해가 +5.7%(2008년)여서 막대가 점처럼 짧습니다. 맨 위의 코스피는 -41.4%(2008년)에서 +67.3%(2025년)까지 100%p가 넘게 벌어져 있습니다. 금도 -28.8%(2013년)에서 +67.1%(2025년)까지 넓습니다. 마이너스였던 해를 세면 예금 0번, 국채 2번, 아파트 4번, 미국 주식 5번, 코스피 6번, 달러 8번입니다. 마름모로 찍은 20년 연평균을 보면 막대가 긴 자산의 마름모가 대체로 더 오른쪽에 있습니다. 더 크게 흔들린 자산이 길게 보면 더 많이 불어나는 경향이 있었다는 뜻이지만, 달러처럼 막대가 길면서 연평균은 1.81%로 낮은 자산도 있습니다.</p>
+<p><strong>셋째, 오래 들고 있으면 순위가 또 다르게 보이고, 언제 시작해 언제 끝나느냐에 따라서도 달라집니다.</strong> 해마다의 1등이 아니라 20년을 통째로 들고 있었다면 어땠을까?</p>
+<div id="fig-ch08-growth" class="quarto-float quarto-figure quarto-figure-center anchored" alt="일곱 자산과 소비자물가를 작은 그래프 여덟 개로 나누어 2005년 12월 100에서 2025년까지의 누적 값을 로그 눈금으로 그린 그림. 2025년 값은 예금 183, 국채 186, 코스피 305, 미국주식 404, 금 1212, 달러 143, 아파트 163, 소비자물가 157입니다.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch08-growth-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch08-growth.svg" class="img-fluid figure-img" style="width:100.0%" alt="일곱 자산과 소비자물가를 작은 그래프 여덟 개로 나누어 2005년 12월 100에서 2025년까지의 누적 값을 로그 눈금으로 그린 그림. 2025년 값은 예금 183, 국채 186, 코스피 305, 미국주식 404, 금 1212, 달러 143, 아파트 163, 소비자물가 157입니다.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch08-growth-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;8.9: 2005년 말 100이 2025년 말에 된 값
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch08-growth" class="quarto-xref">그림&nbsp;<span>8.9</span></a>의 작은 그래프마다 굵은 선이 그 자산이고, 옅은 선은 나머지 자산입니다. 2005년 말에 100만 원을 넣었다면 2025년 말에는 금 1,212만 원, 미국 주식 404만 원, 코스피 305만 원, 국채 186만 원, 예금 183만 원, 아파트 163만 원, 달러 143만 원이 되었습니다. 같은 기간 소비자물가는 157로 올랐습니다. 100만 원으로 사던 물건이 157만 원이 된 것이니, 예금 183만 원으로 늘어난 구매력은 약 16%입니다(183 ÷ 157 = 1.16). 금의 선은 2011년 무렵 크게 오른 뒤 몇 년 동안 내려앉았고, 코스피의 선은 2010년 150에서 2024년 183까지 14년 동안 150~220 사이를 오르내리며 크게 나아가지 못했습니다.</p>
+<p>마지막 문장이 중요합니다. 이 그림을 1년 일찍, 2024년 말에서 끊었다면 코스피는 182.5, 예금은 176.9, 국채는 182.9로 셋이 거의 같았습니다. 19년 동안 주가가 크게 흔들린 값을 치르고도 예금과 비슷한 결과였던 것이 2025년 한 해(+67.3%)로 뒤집혔습니다. 금도 2011년 말에 샀다면 그 뒤 4년(2012~2015년) 동안 34% 손실을 봐야 했습니다. 20년 성적표의 순위는 어느 해에 시작하고 어느 해에 끝나느냐에 크게 기대고 있습니다.</p>
+<div class="callout callout-style-default callout-warning no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">경고</span>주의: 지난 20년의 1등을 내일의 1등으로 읽지 않습니다
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>이 표에서 금의 20년 성적이 가장 좋았다고 해서 금이 가장 좋은 자산이라는 뜻은 아닙니다. 2006~2025년은 금 값이 달러로 8배 넘게(510달러에서 4,314달러로) 오르고 원/달러 환율도 오른 특별한 시기였습니다. 6장에서 본 것처럼 크게 오른 자산에는 사람들이 몰리고, 몰린 뒤에 들어간 사람이 가장 오래 버텨야 하는 일이 되풀이되었습니다. 표는 무엇을 사야 했는지가 아니라, 미리 맞히는 것이 얼마나 어려웠는지를 보여 주는 기록입니다.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-ch8-split" class="level2" data-number="8.3">
+<h2 data-number="8.3" class="anchored" data-anchor-id="sec-ch8-split"><span class="header-section-number">8.3</span> 예측보다 나누기</h2>
+<p>해마다 1등을 맞힐 수 없다면 무엇을 할 수 있을까? 오래된 답은 “달걀을 한 바구니에 담지 말라”는 속담입니다. 여러 자산에 나누어 담으면 한 자산이 크게 내리는 해에 다른 자산이 버텨 줄 수 있습니다. <a href="#fig-ch08-table" class="quarto-xref">그림&nbsp;<span>8.6</span></a>의 2008년 열에서 코스피가 맨 아래로 내려간 해에 금과 달러가 맨 위에 있었던 것처럼 말입니다.</p>
+<p>이 생각을 수학으로 정리한 사람은 미국 경제학자 해리 마코위츠입니다. 마코위츠는 1952년 학술지 《Journal of Finance》에 낸 논문 「포트폴리오 선택(Portfolio Selection)」에서, 서로 다르게 움직이는 자산을 섞으면 같은 기대 수익에서 전체의 흔들림을 줄일 수 있다는 것을 보였습니다. 이 연구는 1990년 노벨 경제학상으로 이어졌습니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 분산 투자와 자산 배분, 리밸런싱
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>분산 투자</strong>는 돈을 여러 자산에 나누어 담아 한 자산의 손실이 전체에 미치는 영향을 줄이는 것입니다. 어느 자산에 몇 %씩 담을지 정하는 일을 <strong>자산 배분</strong>이라고 합니다. 시간이 지나 값이 변하면 처음 정한 비율이 흐트러지는데, 이를 처음 비율로 되돌리는 일을 <strong>리밸런싱</strong>(비율 다시 맞추기)이라고 합니다.</p>
+</div>
+</div>
+<section id="sec-ch8-basket" class="level3" data-number="8.3.1">
+<h3 data-number="8.3.1" class="anchored" data-anchor-id="sec-ch8-basket"><span class="header-section-number">8.3.1</span> 손으로 해 보기: 나눠 담은 바구니의 20년</h3>
+<p>현우가 노트북에 가상의 바구니 하나를 만들었습니다. 축의금 2천만 원을 예금 30%(600만 원), 국채 20%(400만 원), 코스피 20%(400만 원), 미국 주식 20%(400만 원), 금 10%(200만 원)로 나누어 2007년 말에 담았다고 하고, 2008년 한 해를 <a href="#tbl-ch08-2008" class="quarto-xref">표&nbsp;<span>8.3</span></a>의 수익률로 계산해 봅니다.</p>
+<div class="callout callout-style-default callout-warning no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">경고</span>주의: 이 바구니의 비율은 가상의 예입니다
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>예금 30, 국채 20, 코스피 20, 미국 주식 20, 금 10%라는 비율은 계산을 쉽게 하려고 지은이가 정한 가상의 숫자입니다. 이 비율을 권하는 것이 아니며, 더 좋은 비율이라는 뜻도 아닙니다. 알맞은 비율은 돈을 언제 쓸지, 얼마나 흔들림을 견딜 수 있는지, 다른 재산과 빚이 얼마인지에 따라 집집마다 다릅니다.</p>
+</div>
+</div>
+<p>2008년 한 해 동안 예금 600만 원은 5.7% 늘어 634.2만 원, 국채 400만 원은 9.5% 늘어 438.0만 원이 됩니다. 코스피 400만 원은 41.4% 줄어 234.4만 원, 미국 주식 400만 원은 16.8% 줄어 332.8만 원이 되고, 금 200만 원은 50.1% 늘어 300.2만 원이 됩니다. 모두 더하면 1,939.6만 원입니다. 2천만 원에서 60.4만 원, 약 3.0% 줄었습니다. 같은 해 코스피에만 담았다면 2천만 원이 1,172만 원으로 줄었을 것입니다.</p>
+<div id="fig-ch08-rebalance" class="quarto-float quarto-figure quarto-figure-center anchored" alt="세 개의 쌓은 막대. 처음 2,000만 원은 예금 30%, 국채 20%, 코스피 20%, 미국 주식 20%, 금 10%입니다. 2008년 말 1,939.6만 원은 예금 32.7%, 국채 22.6%, 코스피 12.1%, 미국 주식 17.2%, 금 15.5%로 흐트러졌습니다. 다시 맞춘 뒤에는 처음 비율로 돌아갑니다.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch08-rebalance-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch08-rebalance.svg" class="img-fluid figure-img" style="width:100.0%" alt="세 개의 쌓은 막대. 처음 2,000만 원은 예금 30%, 국채 20%, 코스피 20%, 미국 주식 20%, 금 10%입니다. 2008년 말 1,939.6만 원은 예금 32.7%, 국채 22.6%, 코스피 12.1%, 미국 주식 17.2%, 금 15.5%로 흐트러졌습니다. 다시 맞춘 뒤에는 처음 비율로 돌아갑니다.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch08-rebalance-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;8.10: 흐트러진 바구니를 다시 맞추기(가상)
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-ch08-rebalance" class="quarto-xref">그림&nbsp;<span>8.10</span></a>의 가운데 막대가 2008년 말의 바구니입니다. 코스피의 몫이 20%에서 12.1%로 줄고, 금의 몫이 10%에서 15.5%로 늘었습니다. 처음 비율로 되돌리려면 금에서 106.2만 원, 예금에서 52.3만 원, 국채에서 50.1만 원을 덜어 코스피에 153.5만 원, 미국 주식에 55.1만 원을 채웁니다. 많이 오른 것을 덜고 많이 내린 것을 채우는 일이라 마음으로는 하기 어렵습니다. 그래서 날짜(예: 해마다 12월)나 기준(예: 비율이 5%p 넘게 벗어날 때)을 미리 정해 두고 기계적으로 하는 경우가 많습니다.</p>
+<p>한 해를 더 계산해 봅시다. 2009년에는 예금 5.7%, 국채 3.5%, 코스피 47.7%, 미국 주식 10.2%, 금 18.1%였습니다. 다시 맞춘 바구니(581.9, 387.9, 387.9, 387.9, 194.0만 원)는 2009년 말 2,246.1만 원이 됩니다. 다시 맞추지 않은 바구니(634.2, 438.0, 234.4, 332.8, 300.2만 원)는 2,191.0만 원입니다. 이 해에는 내린 코스피를 채워 둔 덕분에 55.1만 원이 더 많았습니다.</p>
+<p>이 계산을 2006년부터 2025년까지 해마다 되풀이한 결과가 다음 그림입니다(2005년 말에 시작하고 해마다 12월에 처음 비율로 다시 맞춘다고 했습니다).</p>
+<div id="fig-ch08-basket" class="quarto-float quarto-figure quarto-figure-center anchored" alt="2005년 말 100에서 2025년까지 가상의 나눠 담은 바구니, 모두 코스피, 모두 미국주식, 모두 예금의 누적 값을 로그 눈금으로 그린 그래프. 2025년 값은 모두 미국주식 404, 나눠 담은 바구니 326, 모두 코스피 305, 모두 예금 183입니다.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch08-basket-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch08-basket.svg" class="img-fluid figure-img" style="width:100.0%" alt="2005년 말 100에서 2025년까지 가상의 나눠 담은 바구니, 모두 코스피, 모두 미국주식, 모두 예금의 누적 값을 로그 눈금으로 그린 그래프. 2025년 값은 모두 미국주식 404, 나눠 담은 바구니 326, 모두 코스피 305, 모두 예금 183입니다.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch08-basket-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;8.11: 나눠 담은 바구니의 20년(가상)
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch08-basket" class="quarto-xref">그림&nbsp;<span>8.11</span></a>의 굵은 실선이 나눠 담은 바구니입니다. 2025년 말 326으로, 2005년 말 100만 원이 326만 원이 되었고 연평균으로는 약 6.1%입니다. 모두 미국 주식(404)보다는 적고 모두 코스피(305)보다는 조금 많으며, 모두 예금(183)의 두 배에 가깝습니다. 결과의 크기보다 눈여겨볼 것은 선의 모양입니다. 파선의 코스피는 2008년에 크게 꺾이고 몇 번이나 위아래로 출렁였지만, 굵은 실선은 비교적 매끈하게 올라갑니다.</p>
+<div id="fig-ch08-basket-years" class="quarto-float quarto-figure quarto-figure-center anchored" alt="2006년부터 2025년까지 해마다 일곱 자산 가운데 1위와 7위 수익률 사이를 회색 세로 막대로 그리고, 가상의 바구니 수익률을 점과 선으로 이은 그래프. 바구니는 2008년 -3.0%, 2022년 -3.1%, 2025년 24.4%입니다.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch08-basket-years-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch08-basket-years.svg" class="img-fluid figure-img" style="width:100.0%" alt="2006년부터 2025년까지 해마다 일곱 자산 가운데 1위와 7위 수익률 사이를 회색 세로 막대로 그리고, 가상의 바구니 수익률을 점과 선으로 이은 그래프. 바구니는 2008년 -3.0%, 2022년 -3.1%, 2025년 24.4%입니다.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch08-basket-years-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;8.12: 해마다의 바구니(가상) 수익률과 1위, 7위 자산
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch08-basket-years" class="quarto-xref">그림&nbsp;<span>8.12</span></a>의 회색 막대는 해마다 1위 자산과 7위 자산 사이의 거리이고, 점을 이은 선이 바구니입니다. 바구니의 점은 20년 동안 한 번도 막대의 맨 위나 맨 아래에 닿지 않았습니다. 일곱 자산에 바구니를 더한 여덟 가운데 순위는 가장 좋은 해가 2위(2017년), 가장 나쁜 해가 6위였습니다. 마이너스였던 해는 2008년(-3.0%), 2018년(-3.0%), 2022년(-3.1%) 세 번이고, 가장 좋았던 해는 2025년(+24.4%)입니다. 나누어 담는 것은 1등을 하는 방법이 아니라 꼴찌를 피하는 방법이었습니다.</p>
+<p>정직하게 덧붙일 것이 하나 있습니다. 같은 바구니를 20년 동안 한 번도 다시 맞추지 않았다면 2025년 말 값은 355로, 해마다 다시 맞춘 바구니(326)보다 많았습니다. 그사이 금이 크게 오르면서 금의 몫이 처음 10%에서 34.1%까지 커졌기 때문입니다. 다시 맞추기는 늘 돈을 더 벌어 주는 방법이 아닙니다. 처음 정한 흔들림의 크기를 지키는 방법입니다. 금이 바구니의 3분의 1을 차지한 바구니는 처음 만든 바구니와 다른 바구니이고, 금 값이 2013년처럼 29% 내리는 해에는 처음보다 훨씬 크게 흔들립니다.</p>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">힌트</span>팁: 엑셀로 바구니를 따라 계산하기
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><a href="#fig-ch08-table" class="quarto-xref">그림&nbsp;<span>8.6</span></a>의 수익률을 엑셀에 옮기면 나만의 가상 바구니를 계산해 볼 수 있습니다. A열에 연도, B~F열에 예금, 국채, 코스피, 미국 주식, 금의 수익률(%)을 적고, G열에 해마다 처음 비율로 다시 맞춘 바구니의 수익률을 계산합니다.</p>
+<pre><code>G2 =B2*0.3 + C2*0.2 + D2*0.2 + E2*0.2 + F2*0.1
+H1 =100
+H2 =H1*(1 + G2/100)</code></pre>
+<p>H열이 2005년 말 100에서 출발한 바구니의 값입니다. 비율을 바꿔 가며 가장 나쁜 해의 숫자가 어떻게 변하는지 보면, 수익과 흔들림이 함께 움직인다는 것을 숫자로 느낄 수 있습니다.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">힌트</span>팁: 비율보다 먼저 정할 것
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>바구니의 비율을 고민하기 전에 두 가지를 먼저 정합니다. 첫째, 이 돈을 언제 쓸 것인가. 1~2년 안에 전세 보증금이나 집값에 보탤 돈이라면 2008년이나 2022년 같은 해를 만났을 때 기다릴 시간이 없습니다. 둘째, 갑자기 돈이 필요할 때 꺼내 쓸 비상금이 따로 있는가. 비상금이 없으면 값이 크게 내린 날 어쩔 수 없이 팔게 됩니다. 두 질문은 10장의 우리 집 재무 계획에서 다시 다룹니다.</p>
+</div>
+</div>
+</section>
+<section id="sec-ch8-fx" class="level3" data-number="8.3.2">
+<h3 data-number="8.3.2" class="anchored" data-anchor-id="sec-ch8-fx"><span class="header-section-number">8.3.2</span> 원화로 계산한 해외 자산</h3>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span>노트: 원화로 계산한 해외 자산
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>미국 주식이나 금처럼 달러로 값이 매겨지는 자산을 원화로 가진 사람의 수익률은 두 가지가 함께 정합니다. 달러로 잰 값의 변화, 그리고 원/달러 환율의 변화입니다. 둘은 더해지는 것이 아니라 곱해집니다.</p>
+<p><span class="math display">\[
+1 + \text{원화 수익률} = (1 + \text{달러로 잰 수익률}) \times (1 + \text{원/달러 변화율})
+\]</span></p>
+<div id="fig-ch08-fx-cases" class="quarto-float quarto-figure quarto-figure-center anchored" alt="두 줄 두 칸의 표. 달러로 잰 주가가 10% 오르고 원/달러가 10% 오르면 +21%, 주가 10% 오르고 원/달러 10% 내리면 -1%, 주가 10% 내리고 원/달러 10% 오르면 -1%, 둘 다 10% 내리면 -19%입니다.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch08-fx-cases-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch08-fx-cases.svg" class="img-fluid figure-img" style="width:100.0%" alt="두 줄 두 칸의 표. 달러로 잰 주가가 10% 오르고 원/달러가 10% 오르면 +21%, 주가 10% 오르고 원/달러 10% 내리면 -1%, 주가 10% 내리고 원/달러 10% 오르면 -1%, 둘 다 10% 내리면 -19%입니다.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch08-fx-cases-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;8.13: 주가와 환율의 네 가지 조합
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-ch08-fx-cases" class="quarto-xref">그림&nbsp;<span>8.13</span></a>의 네 칸은 주가와 환율이 각각 10%씩 움직이는 경우입니다. 둘 다 오르면 1.1 × 1.1 - 1 = 21%로, 10 + 10 = 20%보다 조금 많습니다. 주가가 10% 올라도 환율이 10% 내리면 1.1 × 0.9 - 1 = -1%로 오히려 손해입니다. 해외 자산을 원화로 가진 사람은 주가와 환율 두 가지에 한꺼번에 노출됩니다.</p>
+<div id="fig-ch08-fx-split" class="quarto-float quarto-figure quarto-figure-center anchored" alt="2006년부터 2025년까지 해마다 달러로 잰 미국 주가 변화(회색 막대), 원/달러 변화(흰 막대), 원화로 본 미국 주식 수익률(점과 선)을 함께 그린 그래프. 2008년은 주가 -43.7%, 환율 +47.7%, 원화 수익률 -16.8%입니다.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch08-fx-split-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch08-fx-split.svg" class="img-fluid figure-img" style="width:100.0%" alt="2006년부터 2025년까지 해마다 달러로 잰 미국 주가 변화(회색 막대), 원/달러 변화(흰 막대), 원화로 본 미국 주식 수익률(점과 선)을 함께 그린 그래프. 2008년은 주가 -43.7%, 환율 +47.7%, 원화 수익률 -16.8%입니다.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch08-fx-split-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;8.14: 미국 주식의 달러 기준 수익률과 원/달러 변화
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch08-fx-split" class="quarto-xref">그림&nbsp;<span>8.14</span></a>의 회색 막대가 달러로 잰 미국 주가의 변화, 흰 막대가 원/달러 환율의 변화, 점을 이은 선이 두 가지를 곱한 원화 수익률입니다. 2008년에는 주가가 43.7% 내렸지만 환율이 47.7% 올라 원화 수익률은 -16.8%였습니다. 이듬해 2009년에는 주가가 29.8% 올랐지만 환율이 15.1% 내려 원화로는 10.2%에 그쳤습니다. 회색 막대와 흰 막대가 반대 방향을 가리킨 해가 많다는 점이 눈에 띕니다. 미국 주가가 크게 내리는 불안한 때에 달러가 강해지는 일이 잦았기 때문이고, 4장의 달러 스마일 이야기와 이어집니다. 반대로 2021년(주가 16.9%, 환율 8.1%, 원화 26.4%)과 2024년(18.5%, 10.0%, 30.3%)에는 두 막대가 함께 올라 원화 수익률이 커졌습니다. 원화로 본 미국 주식의 흔들림이 달러로 본 것보다 작았던 해가 많았지만, 이것은 지난 20년의 모습이고 언제나 그렇다는 법칙은 아닙니다.</p>
+<p>환율 변화의 영향을 없애고 싶다면 환율을 미리 묶어 두는 계약을 함께 맺는 방법이 있고, 이를 <strong>환헤지</strong>라고 합니다. 환헤지에는 비용이 들고, 환율이 올라 얻을 수 있었던 이익도 함께 포기하게 됩니다. 상품 설명서에서 환헤지 여부를 읽는 법은 9장에서 다룹니다.</p>
+</div>
+</div>
+<p>일요일 밤, 현우의 노트북에는 처음과 다른 표가 열려 있었습니다. 내년의 1등을 적으려던 칸 대신 20년치 수익률이 열 개씩 두 장으로 들어차 있었습니다. 수아는 2008년과 2009년 두 열을 번갈아 가리키며 말했습니다. “단톡방에서 작년 1등이라고 올라온 게 이런 식으로 다음 해에 꼴찌가 되기도 했던 거네.”</p>
+<p>두 사람은 축의금을 어디에 넣을지 그날 정하지 않았습니다. 대신 순서를 정했습니다. 먼저 전세 만기 때 보증금에 보탤 돈이 얼마인지 따져 보고, 석 달 치 생활비를 비상금으로 떼어 둔 다음, 남는 돈이 있으면 그 돈은 몇 년 동안 쓰지 않아도 되는지 생각해 보기로 했습니다. 현우는 표 아래에 한 줄을 적었습니다. “1등을 맞히려 하지 말 것. 2008년 같은 해에 몇 %까지 잃어도 견딜 수 있는지 먼저 정할 것.” 다음 장에서 두 사람은 수아에게 온 낯선 초대 링크를 계기로, 상품을 고르기 전에 알아야 할 원리와 제도를 만납니다.</p>
+</section>
+</section>
+<section id="sec-ch8-summary" class="level2" data-number="8.4">
+<h2 data-number="8.4" class="anchored" data-anchor-id="sec-ch8-summary"><span class="header-section-number">8.4</span> 장 정리</h2>
+<section id="배운-것" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="배운-것">배운 것</h3>
+<div id="tbl-ch08-summary" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch08-summary-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+표&nbsp;8.4: 8장에서 배운 것
+</figcaption>
+<div aria-describedby="tbl-ch08-summary-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 18%">
+<col style="width: 40%">
+<col style="width: 40%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>개념</th>
+<th>뜻</th>
+<th>기억할 점</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>자산</td>
+<td>나중에 돈으로 바꾸거나 돈을 벌어 주는 것</td>
+<td>무엇을 갖는지(빌려준 돈, 회사의 몫, 실물)가 자산마다 다름</td>
+</tr>
+<tr class="even">
+<td>수익률</td>
+<td>들어온 돈 + 값의 변화를 처음 돈으로 나눈 비율</td>
+<td>이 장의 표는 배당과 임대료를 빼고, 세금과 수수료 전</td>
+</tr>
+<tr class="odd">
+<td>수축기와 확장기의 성적</td>
+<td>기준순환일로 나눠 계산한 연율 수익률</td>
+<td>2006~2020년 코스피는 수축기 -9.7%, 달러는 +10.4%. 수축기마다 달랐음</td>
+</tr>
+<tr class="even">
+<td>자산 수익률 표</td>
+<td>해마다 수익률 순위를 한 열로 늘어놓은 표</td>
+<td>20년 동안 1위가 다섯 자산을 오감, 예금은 1위도 7위도 없음</td>
+</tr>
+<tr class="odd">
+<td>변동성</td>
+<td>수익률이 흔들리는 정도</td>
+<td>코스피 -41.4~+67.3%, 예금 +0.9~+5.7%</td>
+</tr>
+<tr class="even">
+<td>기간의 함정</td>
+<td>언제 시작하고 끝내느냐에 따라 달라지는 누적 성적</td>
+<td>2024년 말까지는 코스피와 예금이 거의 같았음</td>
+</tr>
+<tr class="odd">
+<td>분산 투자</td>
+<td>여러 자산에 나누어 담기</td>
+<td>가상의 바구니는 20년 동안 1위도 7위도 하지 않음</td>
+</tr>
+<tr class="even">
+<td>리밸런싱</td>
+<td>흐트러진 비율을 처음대로 되돌리기</td>
+<td>수익을 늘리는 방법이 아니라 흔들림의 크기를 지키는 방법</td>
+</tr>
+<tr class="odd">
+<td>원화 수익률</td>
+<td>(1 + 달러 수익률) × (1 + 환율 변화율) - 1</td>
+<td>2008년 미국 주식은 달러로 -43.7%, 원화로 -16.8%</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="흔한-실수-모음" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="흔한-실수-모음">흔한 실수 모음</h3>
+<ul>
+<li><strong>작년 1등을 올해의 정답으로 생각합니다.</strong> 20년 동안 지난해 1위가 이듬해에도 1위였던 것은 19번 가운데 5번이었고, 코스피는 1위 다음 해에 7위로 떨어진 일이 세 번 있었습니다.</li>
+<li><strong>20년 성적표의 1등을 가장 좋은 자산으로 읽습니다.</strong> 누적 성적은 시작한 해와 끝난 해에 크게 기댑니다. 1년만 일찍 끊어도 순위가 바뀌었습니다.</li>
+<li><strong>값의 변화만 보고 수익률을 말합니다.</strong> 주식의 배당, 부동산의 임대료, 예금의 세금, 거래 비용을 넣으면 숫자가 달라집니다.</li>
+<li><strong>달러로 잰 해외 주식의 수익률을 내 수익률로 생각합니다.</strong> 원화로 가진 사람의 수익률에는 환율 변화가 곱해집니다.</li>
+<li><strong>지난 수축기에 강했던 자산이 다음 수축기에도 강하다고 생각합니다.</strong> 세 번의 수축기는 원인도 결과도 달랐고, 지금이 수축기인지는 2~3년 뒤에야 공식으로 정해집니다.</li>
+<li><strong>다시 맞추기(리밸런싱)를 하면 늘 수익이 늘어난다고 생각합니다.</strong> 이 장의 가상 바구니는 20년 동안 다시 맞추지 않은 쪽이 더 많이 불어났습니다. 대신 금의 몫이 세 배 넘게 커져 흔들림도 커졌습니다.</li>
+</ul>
+</section>
+<section id="친구에게-설명해-보기" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="친구에게-설명해-보기">친구에게 설명해 보기</h3>
+<p>아래 질문에 친구에게 말하듯 두세 문장으로 답해 보세요.</p>
+<ol type="1">
+<li>예금과 채권은 둘 다 돈을 빌려주는 것인데 왜 채권만 값이 오르내리는지 설명하세요.</li>
+<li>친구가 “작년에 금이 1등이었으니 올해도 금”이라고 합니다. 이 장의 수익률 표를 근거로 무엇을 함께 생각해 보자고 말할지 설명하세요.</li>
+<li>미국 주가가 10% 올랐는데 원화로 가진 사람은 손해를 볼 수 있는 이유를 설명하세요.</li>
+<li>나누어 담은 바구니가 해마다 1등을 하지 못하는데도 의미가 있는 이유를 설명하세요.</li>
+</ol>
+</section>
+</section>
+<section id="sec-ch8-quiz" class="level2" data-number="8.5">
+<h2 data-number="8.5" class="anchored" data-anchor-id="sec-ch8-quiz"><span class="header-section-number">8.5</span> 마무리 퀴즈</h2>
+<section id="ox-문제" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="ox-문제">OX 문제</h3>
+<div class="callout callout-style-default callout-caution no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">주의</span>퀴즈: OX
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>1.</strong> 금은 이자나 배당이 없으므로 금의 수익률은 값의 변화에서만 나옵니다. ( )</p>
+<p><strong>2.</strong> 이 장의 자산 수익률 표에서 코스피와 아파트의 수익률에는 배당과 임대료가 들어 있습니다. ( )</p>
+<p><strong>3.</strong> 2006~2025년 동안 예금은 수익률 표에서 한 번도 1위나 7위를 하지 않았습니다. ( )</p>
+<p><strong>4.</strong> 2006~2020년의 세 번의 수축기 모두에서 코스피는 내리고 금은 올랐습니다. ( )</p>
+<p><strong>5.</strong> 달러로 잰 미국 주가가 10% 오르고 원/달러 환율이 10% 내리면 원화로 본 수익률은 약 -1%입니다. ( )</p>
+</div>
+</div>
+</section>
+<section id="객관식" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="객관식">객관식</h3>
+<div class="callout callout-style-default callout-caution no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">주의</span>퀴즈: 객관식
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>6.</strong> 회사의 몫(지분)을 사는 자산을 고르세요.</p>
+<p>① 예금 ② 국채 ③ 주식 ④ 금</p>
+<p><strong>7.</strong> 한 달 수익률이 1%인 상태가 1년 동안 이어졌을 때의 연율 수익률에 가장 가까운 것을 고르세요.</p>
+<p>① 1% ② 10.5% ③ 12% ④ 12.7%</p>
+<p><strong>8.</strong> 2008년 말 가상 바구니의 비율이 예금 32.7%, 국채 22.6%, 코스피 12.1%, 미국 주식 17.2%, 금 15.5%로 흐트러졌습니다. 처음 비율(30, 20, 20, 20, 10%)로 되돌릴 때 돈을 더 채워 넣는 자산끼리 묶은 것을 고르세요.</p>
+<p>① 예금, 국채 ② 코스피, 미국 주식 ③ 금, 예금 ④ 국채, 금</p>
+<p><strong>9.</strong> 리밸런싱(비율 다시 맞추기)에 대한 설명으로 옳은 것을 고르세요.</p>
+<p>① 언제나 수익률을 높여 줍니다. ② 많이 오른 자산을 더 사는 일입니다. ③ 처음 정한 흔들림의 크기를 지키는 방법입니다. ④ 한 자산에 모두 담을 때만 쓰는 방법입니다.</p>
+<p><strong>10.</strong> 이 장의 표를 만든 방법으로 옳지 않은 것을 고르세요.</p>
+<p>① 코스피, 미국 주식, 금, 달러는 12월 평균끼리 비교했습니다. ② 국채는 국고채 3년 금리로 계산한 근사값입니다. ③ 미국 주식은 달러 기준 지수 변화율만 썼습니다. ④ 아파트는 한국부동산원의 전국 아파트 매매가격지수를 썼습니다.</p>
+</div>
+</div>
+</section>
+<section id="그래프와-표-해석" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="그래프와-표-해석">그래프와 표 해석</h3>
+<div class="callout callout-style-default callout-caution no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">주의</span>퀴즈: 그래프와 표 해석
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>11.</strong> <a href="#fig-ch08-table" class="quarto-xref">그림&nbsp;<span>8.6</span></a>의 위 표를 보고 답하세요.</p>
+<ol type="1">
+<li><p>2008년과 2009년의 1위 자산과 7위 자산을 각각 쓰세요.</p></li>
+<li><p>2008년 2위였던 자산이 2009년에 몇 위였는지 쓰고, 그해 수익률을 쓰세요.</p></li>
+</ol>
+<p><strong>12.</strong> <a href="#fig-ch08-cycle" class="quarto-xref">그림&nbsp;<span>8.3</span></a>을 보고 답하세요.</p>
+<ol type="1">
+<li><p>수축기와 확장기의 연율 수익률이 반대 부호(하나는 플러스, 하나는 마이너스)인 자산 두 가지를 찾아 각각의 숫자를 쓰세요.</p></li>
+<li><p><a href="#tbl-ch08-contractions" class="quarto-xref">표&nbsp;<span>8.2</span></a>를 함께 보고, 이 평균을 “다음 수축기에도 그렇다”로 읽으면 안 되는 이유를 한 문장으로 쓰세요.</p></li>
+</ol>
+<p><strong>13.</strong> <a href="#fig-ch08-growth" class="quarto-xref">그림&nbsp;<span>8.9</span></a>를 보고 답하세요.</p>
+<ol type="1">
+<li><p>2005년 말 100만 원을 예금에 넣었다면 2025년 말에 얼마가 되었는지 쓰고, 같은 기간 소비자물가(157)와 비교해 구매력이 약 몇 % 늘었는지 계산하세요.</p></li>
+<li><p>이 그림을 2024년 말에서 끊었다면 코스피와 예금의 값이 각각 얼마였는지 본문에서 찾아 쓰고, 여기서 얻을 수 있는 교훈을 한 문장으로 쓰세요.</p></li>
+</ol>
+<p><strong>14.</strong> <a href="#fig-ch08-fx-split" class="quarto-xref">그림&nbsp;<span>8.14</span></a>에서 2009년 미국 주가는 달러로 29.8% 올랐고, 원/달러 환율은 15.1% 내렸습니다. 원화로 본 수익률을 계산하세요.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="정답과-해설" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="정답과-해설">정답과 해설</h2>
+<div class="callout callout-style-default callout-caution no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-20-contents" aria-controls="callout-20" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">주의</span>정답 보기
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-20" class="callout-20-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><strong>1.</strong> O. 금은 가지고 있어도 돈이 들어오지 않으므로 수익은 값의 변화에서만 나옵니다. 금을 맡아 주는 비용을 내면 오히려 줄어듭니다.</p>
+<p><strong>2.</strong> X. 공개 통계로 해마다 같은 방법으로 계산하기 어려워 배당과 임대료를 빼고 값의 변화만 계산했습니다. 그만큼 두 자산의 성적은 실제보다 낮게 나옵니다.</p>
+<p><strong>3.</strong> O. 예금은 20년 동안 2~6위 사이에 머물렀습니다(<a href="#fig-ch08-ranks" class="quarto-xref">그림&nbsp;<span>8.7</span></a>).</p>
+<p><strong>4.</strong> X. 2011년 8월~2013년 3월 수축기에는 코스피가 6.5% 오르고 금이 6.8% 내렸습니다(<a href="#tbl-ch08-contractions" class="quarto-xref">표&nbsp;<span>8.2</span></a>).</p>
+<p><strong>5.</strong> O. 1.1 × 0.9 - 1 = -0.01이므로 약 -1%입니다.</p>
+<p><strong>6.</strong> ③. 주식은 회사의 몫을 사는 것이고, 예금과 국채는 돈을 빌려주는 것, 금은 실물입니다.</p>
+<p><strong>7.</strong> ④. <span class="math inline">\((1.01)^{12} - 1 \approx 0.127\)</span>이므로 약 12.7%입니다. 단순히 1 × 12 = 12%로 계산하면 조금 적게 나옵니다.</p>
+<p><strong>8.</strong> ②. 몫이 처음보다 줄어든 코스피(12.1%)와 미국 주식(17.2%)을 채웁니다. 코스피에 153.5만 원, 미국 주식에 55.1만 원을 넣고, 금, 예금, 국채에서 덜어 냅니다.</p>
+<p><strong>9.</strong> ③. 리밸런싱은 수익을 늘리는 방법이 아니라 처음 정한 비율, 곧 흔들림의 크기를 지키는 방법입니다. 이 장의 가상 바구니는 다시 맞추지 않은 쪽이 20년 뒤 더 많았습니다(355 대 326).</p>
+<p><strong>10.</strong> ③. 미국 주식은 달러 기준 지수 변화율에 원/달러 환율 변화율을 곱해 원화로 바꿨습니다.</p>
+<p><strong>11.</strong> (1) 2008년 1위 금(+50.1%), 7위 코스피(-41.4%). 2009년 1위 코스피(+47.7%), 7위 달러(-15.1%). (2) 2008년 2위는 달러(+47.7%)였고, 2009년에는 7위로 수익률은 -15.1%였습니다.</p>
+<p><strong>12.</strong> (1) 코스피(수축기 -9.7%, 확장기 10.8%)와 달러(수축기 10.4%, 확장기 -3.7%)입니다. (2) 수축기가 세 번뿐이고 수축기마다 원인과 결과가 달라서(2011~2013년에는 코스피가 오르고 금이 내림), 평균은 사실상 2008년 한 번이 끌어당긴 숫자이기 때문입니다.</p>
+<p><strong>13.</strong> (1) 약 183만 원입니다. 183 ÷ 157 ≈ 1.16이므로 구매력은 약 16% 늘었습니다. (2) 코스피 182.5, 예금 176.9로 거의 같았습니다. 누적 성적의 순위는 어느 해에 시작하고 끝나느냐에 크게 기대므로, 한 기간의 1등을 언제나의 1등으로 읽으면 안 됩니다.</p>
+<p><strong>14.</strong> 1.298 × 0.849 - 1 ≈ 0.102이므로 약 10.2%입니다. 달러로는 29.8% 올랐지만 환율이 내려 원화 수익률은 3분의 1 남짓이 되었습니다.</p>
+</div>
+</div>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script>
+// 캡션과 상호참조를 "[그림 1-1]" 형식으로 바꾼다(Quarto 기본은 "그림 1.1:").
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll("figcaption, caption").forEach(function (el) {
+    var n = el.firstChild;
+    while (n && n.nodeType !== 3) n = n.firstChild;   // 첫 글자 노드
+    if (!n) return;
+    n.nodeValue = n.nodeValue.replace(/^\s*(그림|표)[\s ]*(\d+)\.(\d+):\s*/, "[$1 $2-$3] ");
+  });
+  document.querySelectorAll("a.quarto-xref").forEach(function (a) {
+    a.textContent = a.textContent.replace(/(그림|표)[\s ]*(\d+)\.(\d+)/, "[$1 $2-$3]");
+  });
+});
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "복사완료!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "복사완료!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"스크롤 가능한 코드","output":"스크롤 가능한 출력"};
+  </script>
+<nav class="page-navigation" aria-label="페이지">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/07_crises.html" class="pagination-link" aria-label="거품과 위기의 역사: 미국과 한국">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">거품과 위기의 역사: 미국과 한국</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/09_before_investing.html" class="pagination-link" aria-label="투자를 시작하기 전에">
+        <span class="nav-page-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">투자를 시작하기 전에</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

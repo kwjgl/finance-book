@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" width="640" height="290" role="img">
+<title>국제 원자재 가격이 장바구니에 오는 길</title>
+<desc>국제 원유와 곡물 가격에 환율이 곱해져 수입 가격이 되고, 세금과 가공, 유통을 거쳐 소비자 가격이 됩니다</desc>
+<rect x="0" y="0" width="640" height="290" fill="#ffffff"/>
+<text x="20" y="26" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#000000">원유</text>
+<rect x="20" y="38" width="104" height="62" rx="8" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="72.0" y="65.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">국제 유가</text>
+<text x="72.0" y="85.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">달러 가격</text>
+<line x1="126" y1="69.0" x2="133" y2="69.0" stroke="#000000" stroke-width="1.6"/>
+<polygon points="140,69.0 131,64.0 131,74.0" fill="#000000"/>
+<rect x="142" y="38" width="104" height="62" rx="8" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="194.0" y="65.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">× 환율</text>
+<text x="194.0" y="85.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">원화로 바뀜</text>
+<line x1="248" y1="69.0" x2="255" y2="69.0" stroke="#000000" stroke-width="1.6"/>
+<polygon points="262,69.0 253,64.0 253,74.0" fill="#000000"/>
+<rect x="264" y="38" width="104" height="62" rx="8" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="316.0" y="65.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">정유, 유통</text>
+<text x="316.0" y="85.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">공급 가격</text>
+<line x1="370" y1="69.0" x2="377" y2="69.0" stroke="#000000" stroke-width="1.6"/>
+<polygon points="384,69.0 375,64.0 375,74.0" fill="#000000"/>
+<rect x="386" y="38" width="104" height="62" rx="8" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="438.0" y="65.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">+ 세금</text>
+<text x="438.0" y="85.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">유류세 등</text>
+<line x1="492" y1="69.0" x2="499" y2="69.0" stroke="#000000" stroke-width="1.6"/>
+<polygon points="506,69.0 497,64.0 497,74.0" fill="#000000"/>
+<rect x="508" y="38" width="104" height="62" rx="8" fill="#d9d9d9" stroke="#000000" stroke-width="1.4"/>
+<text x="560.0" y="65.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">주유소 값</text>
+<text x="560.0" y="85.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">휘발유, 경유</text>
+<text x="560.0" y="118" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">보통 한두 달 안에</text>
+<text x="20" y="176" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#000000">곡물</text>
+<rect x="20" y="188" width="104" height="62" rx="8" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="72.0" y="215.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">국제 곡물값</text>
+<text x="72.0" y="235.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">밀, 옥수수, 콩</text>
+<line x1="126" y1="219.0" x2="133" y2="219.0" stroke="#000000" stroke-width="1.6"/>
+<polygon points="140,219.0 131,214.0 131,224.0" fill="#000000"/>
+<rect x="142" y="188" width="104" height="62" rx="8" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="194.0" y="215.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">× 환율</text>
+<text x="194.0" y="235.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">원화로 바뀜</text>
+<line x1="248" y1="219.0" x2="255" y2="219.0" stroke="#000000" stroke-width="1.6"/>
+<polygon points="262,219.0 253,214.0 253,224.0" fill="#000000"/>
+<rect x="264" y="188" width="104" height="62" rx="8" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="316.0" y="215.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">재고 소진</text>
+<text x="316.0" y="235.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">새로 사는 원료</text>
+<line x1="370" y1="219.0" x2="377" y2="219.0" stroke="#000000" stroke-width="1.6"/>
+<polygon points="384,219.0 375,214.0 375,224.0" fill="#000000"/>
+<rect x="386" y="188" width="104" height="62" rx="8" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="438.0" y="215.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">가공, 유통</text>
+<text x="438.0" y="235.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">밀가루, 사료</text>
+<line x1="492" y1="219.0" x2="499" y2="219.0" stroke="#000000" stroke-width="1.6"/>
+<polygon points="506,219.0 497,214.0 497,224.0" fill="#000000"/>
+<rect x="508" y="188" width="104" height="62" rx="8" fill="#d9d9d9" stroke="#000000" stroke-width="1.4"/>
+<text x="560.0" y="215.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">가공식품 값</text>
+<text x="560.0" y="235.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">빵, 라면, 고기</text>
+<text x="560.0" y="268" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">반년에서 1년 뒤</text>
+<path d="M316.0,100 L316.0,144.0 L438.0,144.0 L438.0,179" fill="none" stroke="#000000" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polygon points="438.0,187 433.0,178 443.0,178" fill="#000000"/>
+<text x="324.0" y="138.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4d4d4d">운송비, 포장재값</text>
+</svg>

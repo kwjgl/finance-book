@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330" role="img">
+<title>한미 위기 연표</title>
+<desc>위쪽은 미국, 아래쪽은 한국의 경제 위기. 미국은 1929년 대공황, 1970년대 석유 파동과 스태그플레이션, 1979~1982년 볼커의 금리 인상, 1987년 블랙 먼데이, 2000년 닷컴 버블 붕괴, 2008년 금융위기. 한국은 1997년 외환위기, 2003년 카드 대란, 2008년 금융위기. 2020년 코로나 충격과 2022년 금리 급등은 두 나라가 함께 겪음. 1990년 앞쪽은 가로 간격을 좁게 그림</desc>
+<rect x="0" y="0" width="640" height="330" fill="#ffffff"/>
+<rect x="556.2666666666657" y="125" width="31.733333333334258" height="80" rx="0" fill="#d9d9d9"/>
+<line x1="24" y1="165" x2="275" y2="165" stroke="#000000" stroke-width="1.4"/>
+<line x1="285" y1="165" x2="616" y2="165" stroke="#000000" stroke-width="1.4"/>
+<line x1="271" y1="171" x2="277" y2="159" stroke="#000000" stroke-width="1.2"/>
+<line x1="283" y1="171" x2="289" y2="159" stroke="#000000" stroke-width="1.2"/>
+<line x1="43.69230769230769" y1="161" x2="43.69230769230769" y2="169" stroke="#000000" stroke-width="1"/>
+<text x="43.69230769230769" y="183" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">1930</text>
+<line x1="122.46153846153847" y1="161" x2="122.46153846153847" y2="169" stroke="#000000" stroke-width="1"/>
+<text x="122.46153846153847" y="183" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">1950</text>
+<line x1="201.23076923076923" y1="161" x2="201.23076923076923" y2="169" stroke="#000000" stroke-width="1"/>
+<text x="201.23076923076923" y="183" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">1970</text>
+<line x1="280.0" y1="161" x2="280.0" y2="169" stroke="#000000" stroke-width="1"/>
+<text x="280.0" y="183" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">1990</text>
+<line x1="373.3333333333333" y1="161" x2="373.3333333333333" y2="169" stroke="#000000" stroke-width="1"/>
+<text x="373.3333333333333" y="183" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">2000</text>
+<line x1="466.66666666666663" y1="161" x2="466.66666666666663" y2="169" stroke="#000000" stroke-width="1"/>
+<text x="466.66666666666663" y="183" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">2010</text>
+<line x1="560.0" y1="161" x2="560.0" y2="169" stroke="#000000" stroke-width="1"/>
+<text x="560.0" y="183" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">2020</text>
+<text x="616" y="22" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13.5" font-weight="bold" text-anchor="end" fill="#000000">미국</text>
+<text x="616" y="318" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13.5" font-weight="bold" text-anchor="end" fill="#000000">한국</text>
+<line x1="39.753846153846155" y1="165" x2="39.753846153846155" y2="43" stroke="#4d4d4d" stroke-width="0.9"/>
+<circle cx="39.753846153846155" cy="165" r="3.6" fill="#000000"/>
+<text x="43.753846153846155" y="27" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="start" fill="#000000">1929 대공황</text>
+<text x="43.753846153846155" y="41" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#4d4d4d">주가 폭락, 은행 도산</text>
+<line x1="213.04615384615386" y1="165" x2="213.04615384615386" y2="115" stroke="#4d4d4d" stroke-width="0.9"/>
+<circle cx="213.04615384615386" cy="165" r="3.6" fill="#000000"/>
+<text x="209.04615384615386" y="99" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="end" fill="#000000">1973, 1979 석유 파동</text>
+<text x="209.04615384615386" y="113" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#4d4d4d">스태그플레이션</text>
+<line x1="244.55384615384617" y1="165" x2="244.55384615384617" y2="79" stroke="#4d4d4d" stroke-width="0.9"/>
+<circle cx="244.55384615384617" cy="165" r="3.6" fill="#000000"/>
+<text x="240.55384615384617" y="63" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="end" fill="#000000">1979~1982 볼커</text>
+<text x="240.55384615384617" y="77" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#4d4d4d">금리 19%대까지</text>
+<line x1="268.1846153846154" y1="165" x2="268.1846153846154" y2="43" stroke="#4d4d4d" stroke-width="0.9"/>
+<circle cx="268.1846153846154" cy="165" r="3.6" fill="#000000"/>
+<text x="272.1846153846154" y="27" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="start" fill="#000000">1987 블랙 먼데이</text>
+<text x="272.1846153846154" y="41" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#4d4d4d">하루 22.6% 하락</text>
+<line x1="373.3333333333333" y1="165" x2="373.3333333333333" y2="115" stroke="#4d4d4d" stroke-width="0.9"/>
+<circle cx="373.3333333333333" cy="165" r="3.6" fill="#000000"/>
+<text x="373.3333333333333" y="99" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">2000 닷컴 버블</text>
+<text x="373.3333333333333" y="113" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">기술주 폭락</text>
+<line x1="448.0" y1="165" x2="448.0" y2="79" stroke="#4d4d4d" stroke-width="0.9"/>
+<circle cx="448.0" cy="165" r="3.6" fill="#000000"/>
+<text x="448.0" y="63" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">2008 금융위기</text>
+<text x="448.0" y="77" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">집값 하락, 금융 불안</text>
+<line x1="345.3333333333333" y1="165" x2="345.3333333333333" y2="239" stroke="#4d4d4d" stroke-width="0.9"/>
+<circle cx="345.3333333333333" cy="165" r="3.6" fill="#000000"/>
+<text x="345.3333333333333" y="253" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">1997 외환위기</text>
+<text x="345.3333333333333" y="267" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">환율 2배, 실업 급증</text>
+<line x1="401.3333333333333" y1="165" x2="401.3333333333333" y2="209" stroke="#4d4d4d" stroke-width="0.9"/>
+<circle cx="401.3333333333333" cy="165" r="3.6" fill="#000000"/>
+<text x="401.3333333333333" y="223" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">2003 카드 대란</text>
+<text x="401.3333333333333" y="237" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">신용불량자 급증</text>
+<line x1="448.0" y1="165" x2="448.0" y2="269" stroke="#4d4d4d" stroke-width="0.9"/>
+<circle cx="448.0" cy="165" r="3.6" fill="#000000"/>
+<text x="448.0" y="283" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">2008 금융위기</text>
+<text x="448.0" y="297" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">환율 급등, 수출 감소</text>
+<rect x="556.0" y="161" width="8" height="8" rx="0" fill="#000000"/>
+<rect x="574.6666666666667" y="161" width="8" height="8" rx="0" fill="#000000"/>
+<text x="572.133333333333" y="103" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">2020 코로나</text>
+<text x="572.133333333333" y="117" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">두 나라 함께</text>
+<text x="572.133333333333" y="221" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">2022 금리 급등</text>
+<text x="572.133333333333" y="235" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">두 나라 함께</text>
+</svg>

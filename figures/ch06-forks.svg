@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img">
+<title>오늘 서 있는 자리에서 본 파동</title>
+<desc>왼쪽 실선은 지금까지 지나온 길이고, 오늘이라고 적힌 세로선 오른쪽으로 점선 세 갈래가 뻗습니다. 위로: 5파가 이어진다는 해석, 옆으로: 4파가 진행 중이라는 해석, 아래로: 이미 A파가 시작되었다는 해석.</desc>
+<rect x="0" y="0" width="640" height="300" fill="#ffffff"/>
+<path d="M 30.0 250.0 L 90.0 200.0 L 120.0 222.0 L 220.0 110.0 L 250.0 135.0 L 300.0 95.0 L 340.0 140.0" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="340" y1="30" x2="340" y2="270" stroke="#4d4d4d" stroke-width="1.0"/>
+<text x="340" y="22" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">오늘</text>
+<text x="185" y="285" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4d4d4d">지나온 길(이미 아는 것)</text>
+<text x="490" y="285" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4d4d4d">앞으로의 길(아무도 모르는 것)</text>
+<path d="M 340.0 140.0 L 380.0 120.0 L 400.0 130.0 L 470.0 55.0" fill="none" stroke="#4d4d4d" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text x="490" y="64" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#000000">해석 1: 5파가 남았다</text>
+<path d="M 340.0 140.0 L 380.0 160.0 L 410.0 130.0 L 450.0 160.0 L 480.0 145.0" fill="none" stroke="#4d4d4d" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text x="490" y="154" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#000000">해석 2: 4파가 진행 중</text>
+<path d="M 340.0 140.0 L 390.0 200.0 L 420.0 180.0 L 470.0 250.0" fill="none" stroke="#4d4d4d" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text x="490" y="244" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#000000">해석 3: A파가 시작됨</text>
+<circle cx="340" cy="140" r="5" fill="#000000"/>
+</svg>

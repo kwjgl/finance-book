@@ -1,0 +1,1846 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko" xml:lang="ko"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>4&nbsp; 미국 달러와 환율 – 살림의 경제학</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/05_cycle.html" rel="next">
+<link href="../chapters/03_prices.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c10138048a8ca24865a7d148cb7a9d54.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-7e7e1a5dd2f3751b0751f49ec1ad0359.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "일치 없음",
+    "search-matching-documents-text": "일치된 문서",
+    "search-copy-link-title": "검색 링크 복사",
+    "search-hide-matches-text": "추가 검색 결과 숨기기",
+    "search-more-match-text": "추가 검색결과",
+    "search-more-matches-text": "추가 검색결과",
+    "search-clear-button-title": "제거",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "취소",
+    "search-submit-button-title": "검색",
+    "search-label": "검색"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="도구 모음">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="사이드바 전환" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="사이트 이동 경로"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/01_news.html">1부. 경제 숫자 읽기</a></li><li class="breadcrumb-item"><a href="../chapters/04_dollar.html"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">미국 달러와 환율</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="검색" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="웹사이트">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">살림의 경제학</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="검색"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">머리말</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../about.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">이 책에 대하여</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">1부. 경제 숫자 읽기</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/01_news.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">경제 뉴스를 우리 집 말로 읽기</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/02_interest.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">금리: 돈의 가격</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/03_prices.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">물가: 월급의 진짜 크기</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/04_dollar.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">미국 달러와 환율</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">2부. 경기와 시장의 파도</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/05_cycle.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">경기의 리듬</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/06_crowd.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">사람의 마음이 만드는 파도</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/07_crises.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">거품과 위기의 역사: 미국과 한국</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">3부. 우리 집 돈 계획</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/08_assets.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">자산의 지도</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/09_before_investing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">투자를 시작하기 전에</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/10_home.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">집, 그리고 우리 집 계획</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/11_weekly_report.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">AI와 함께 쓰는 우리 집 경제 주간 보고서</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">부록</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/a_glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">부록 A. 용어집</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/b_data_sources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">부록 B. 데이터 찾는 곳</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/c_report_templates.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">부록 C. 주간 보고서 양식과 지시문</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">목차</h2>
+   
+  <ul>
+  <li><a href="#sec-ch4-history" id="toc-sec-ch4-history" class="nav-link active" data-scroll-target="#sec-ch4-history"><span class="header-section-number">4.1</span> 달러는 어떻게 세계의 돈이 되었나</a>
+  <ul class="collapse">
+  <li><a href="#sec-ch4-bretton" id="toc-sec-ch4-bretton" class="nav-link" data-scroll-target="#sec-ch4-bretton"><span class="header-section-number">4.1.1</span> 금본위제와 브레턴우즈 체제</a></li>
+  <li><a href="#sec-ch4-nixon" id="toc-sec-ch4-nixon" class="nav-link" data-scroll-target="#sec-ch4-nixon"><span class="header-section-number">4.1.2</span> 닉슨 쇼크와 오일 달러</a></li>
+  </ul></li>
+  <li><a href="#sec-ch4-reading" id="toc-sec-ch4-reading" class="nav-link" data-scroll-target="#sec-ch4-reading"><span class="header-section-number">4.2</span> 환율 읽는 법</a>
+  <ul class="collapse">
+  <li><a href="#sec-ch4-krw" id="toc-sec-ch4-krw" class="nav-link" data-scroll-target="#sec-ch4-krw"><span class="header-section-number">4.2.1</span> 원/달러 환율이 오른다는 말의 뜻</a></li>
+  <li><a href="#sec-ch4-dxy" id="toc-sec-ch4-dxy" class="nav-link" data-scroll-target="#sec-ch4-dxy"><span class="header-section-number">4.2.2</span> 달러 인덱스</a></li>
+  </ul></li>
+  <li><a href="#sec-ch4-fed" id="toc-sec-ch4-fed" class="nav-link" data-scroll-target="#sec-ch4-fed"><span class="header-section-number">4.3</span> 미국 연준과 세계의 돈줄</a>
+  <ul class="collapse">
+  <li><a href="#sec-ch4-fomc" id="toc-sec-ch4-fomc" class="nav-link" data-scroll-target="#sec-ch4-fomc"><span class="header-section-number">4.3.1</span> 연준의 금리 결정이 왜 우리 뉴스에 나오나</a></li>
+  <li><a href="#sec-ch4-liquidity" id="toc-sec-ch4-liquidity" class="nav-link" data-scroll-target="#sec-ch4-liquidity"><span class="header-section-number">4.3.2</span> 유동성: 세계에 풀린 돈의 양</a></li>
+  </ul></li>
+  <li><a href="#sec-ch4-em" id="toc-sec-ch4-em" class="nav-link" data-scroll-target="#sec-ch4-em"><span class="header-section-number">4.4</span> 달러가 강해질 때 신흥국에 생기는 일</a></li>
+  <li><a href="#sec-ch4-smile" id="toc-sec-ch4-smile" class="nav-link" data-scroll-target="#sec-ch4-smile"><span class="header-section-number">4.5</span> 달러 스마일</a></li>
+  <li><a href="#sec-ch4-home" id="toc-sec-ch4-home" class="nav-link" data-scroll-target="#sec-ch4-home"><span class="header-section-number">4.6</span> 환율이 장바구니, 여행, 유학에 오는 길</a></li>
+  <li><a href="#sec-ch4-summary" id="toc-sec-ch4-summary" class="nav-link" data-scroll-target="#sec-ch4-summary"><span class="header-section-number">4.7</span> 장 정리</a>
+  <ul class="collapse">
+  <li><a href="#배운-것" id="toc-배운-것" class="nav-link" data-scroll-target="#배운-것">배운 것</a></li>
+  <li><a href="#흔한-실수-모음" id="toc-흔한-실수-모음" class="nav-link" data-scroll-target="#흔한-실수-모음">흔한 실수 모음</a></li>
+  <li><a href="#친구에게-설명해-보기" id="toc-친구에게-설명해-보기" class="nav-link" data-scroll-target="#친구에게-설명해-보기">친구에게 설명해 보기</a></li>
+  </ul></li>
+  <li><a href="#sec-ch4-quiz" id="toc-sec-ch4-quiz" class="nav-link" data-scroll-target="#sec-ch4-quiz"><span class="header-section-number">4.8</span> 마무리 퀴즈</a>
+  <ul class="collapse">
+  <li><a href="#ox-문제" id="toc-ox-문제" class="nav-link" data-scroll-target="#ox-문제">OX 문제</a></li>
+  <li><a href="#객관식" id="toc-객관식" class="nav-link" data-scroll-target="#객관식">객관식</a></li>
+  <li><a href="#그래프와-표-해석" id="toc-그래프와-표-해석" class="nav-link" data-scroll-target="#그래프와-표-해석">그래프와 표 해석</a></li>
+  </ul></li>
+  <li><a href="#정답과-해설" id="toc-정답과-해설" class="nav-link" data-scroll-target="#정답과-해설">정답과 해설</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="사이트 이동 경로"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/01_news.html">1부. 경제 숫자 읽기</a></li><li class="breadcrumb-item"><a href="../chapters/04_dollar.html"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">미국 달러와 환율</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-ch4" class="quarto-section-identifier"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">미국 달러와 환율</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<!--
+이 파일이 하는 일: 4장 "미국 달러와 환율"
+부제: 세계의 돈은 어떻게 우리 집 장바구니에 닿나
+무대: 해외 직구 결제 금액이 늘었다
+절: 4.1 달러의 역사 / 4.2 환율 읽는 법 / 4.3 연준과 세계의 돈줄 / 4.4 신흥국 / 4.5 달러 스마일(노트) / 4.6 우리 집으로 오는 길
+그림: 통계 그래프는 book/tools/figs/ch04.py, 개념도는 book/tools/figs/ch04_concepts.py (python3 book/tools/make_charts.py 04)
+자료: book/data/ 의 FRED, ECOS CSV(2026-12-04 받음). 본문과 퀴즈의 통계 숫자는 이 CSV에서 확인한 값입니다.
+작성 원칙은 book/WRITING_GUIDE.md. 쓰고 나면 python3 book/tools/check_chapter.py 로 검사합니다.
+-->
+<p class="chapter-scene">해외 직구 결제 금액이 늘었다</p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span>이 장에서 배울 것
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>달러가 세계의 기축통화가 된 과정을 설명할 수 있습니다.</li>
+<li>원/달러 환율이 오른다는 말의 뜻을 정확히 말하고, 달러 인덱스를 읽을 수 있습니다.</li>
+<li>미국 연준의 금리 결정과 세계에 풀린 돈의 양이 우리 경제 뉴스에 나오는 이유를 설명할 수 있습니다.</li>
+<li>달러가 강해질 때 신흥국이 어려워지는 이유를 말할 수 있습니다.</li>
+<li>환율 변화가 장바구니, 여행, 유학 비용에 오는 경로를 그릴 수 있습니다.</li>
+</ul>
+</div>
+</div>
+<p>토요일 저녁, 수아가 휴대전화의 카드 앱을 열어 놓고 고개를 갸웃했습니다. 작년 이맘때 미국 쇼핑몰에서 산 겨울 코트와 똑같은 제품을 올해도 장바구니에 담았는데, 결제 예정 금액이 눈에 띄게 달랐습니다. 가격표는 두 해 모두 180달러였습니다. 작년 카드 청구서에는 23만 4천 원이 찍혔는데, 올해는 26만 1천 원이 나온다는 안내가 떠 있었습니다.</p>
+<p>“가격은 그대로인데 왜 2만 7천 원이나 더 내야 하지?” 수아가 묻자 현우가 화면을 들여다봤습니다. “작년엔 1달러가 1,300원쯤이었고, 지금은 1,450원 근처래. 뉴스에서 환율이 올랐다고 하던데, 그게 이거구나.”</p>
+<p>수아는 하나가 더 마음에 걸렸습니다. 내년 결혼기념일에 미국 서부로 여행을 가자고 둘이서 경비를 3천 달러로 잡아 두었는데, 원화로 따지면 그사이 45만 원이 늘어난 셈이었습니다. 회사 선배는 아이를 미국으로 연수 보내려다 비용이 너무 올라 미뤘다고 했습니다. 단톡방에는 “미국 금리 때문에 달러가 오른다”, “환율이 또 위기 수준이다” 같은 말이 오갔지만, 두 사람 모두 그 말이 정확히 무슨 뜻인지 설명할 수는 없었습니다.</p>
+<p>이 장에서는 수아의 코트 값이 왜 달라졌는지에서 시작합니다. 달러가 어떻게 세계의 돈이 되었는지, 환율 숫자는 어떻게 읽는지, 바다 건너 미국 중앙은행의 결정이 왜 우리 집 카드 청구서까지 오는지를 차례로 봅니다. 2장에서 금리가 돈의 값이라는 것을, 3장에서 물가가 월급의 진짜 크기를 정한다는 것을 배웠습니다. 이 장은 그 두 이야기를 나라 밖으로 넓힙니다.</p>
+<section id="sec-ch4-history" class="level2" data-number="4.1">
+<h2 data-number="4.1" class="anchored" data-anchor-id="sec-ch4-history"><span class="header-section-number">4.1</span> 달러는 어떻게 세계의 돈이 되었나</h2>
+<p>한국 사람은 원으로, 일본 사람은 엔으로, 유럽 사람은 유로로 물건을 삽니다. 그런데 한국 회사가 브라질에서 철광석을 사거나 중동에서 원유를 살 때는 대개 원도 헤알도 아닌 미국 달러로 값을 치릅니다. 각 나라 중앙은행도 위기에 대비해 모아 두는 돈의 상당 부분을 달러로 갖고 있습니다. 국제통화기금(IMF)이 각국 중앙은행의 외환보유액을 통화별로 모아 발표하는 자료에 따르면, 2026년 6월 말 기준으로 전 세계 외환보유액 가운데 달러의 비중은 56.7%였습니다. 둘째인 유로(20.6%)의 두 배를 훌쩍 넘습니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 기축통화
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>기축통화</strong>는 나라와 나라 사이의 무역, 금융 거래, 중앙은행의 외환보유액에 가장 널리 쓰이는 통화입니다. 지금은 미국 달러가 이 자리에 있습니다.</p>
+</div>
+</div>
+<p>달러가 처음부터 이 자리에 있었던 것은 아닙니다. 20세기 초까지 세계 무역의 중심 통화는 영국 파운드였습니다. 달러가 기축통화가 된 과정은 크게 세 장면으로 나눌 수 있습니다. 금에 묶인 달러(1944~1971), 금에서 풀린 달러(1971~1973), 석유와 금융으로 다시 자리를 굳힌 달러(1970년대 중반 이후)입니다.</p>
+<div id="fig-ch04-timeline" class="quarto-float quarto-figure quarto-figure-center anchored" alt="1944년 브레턴우즈 협정부터 1971년 닉슨 쇼크, 1973년 변동환율제, 1974년 무렵 오일 달러, 1985년 플라자 합의, 1997년 아시아 외환위기, 1999년 유로 출범, 2008년 금융위기, 2020년 코로나 충격, 2022년 연준의 급한 금리 인상까지를 정리한 가로 연표">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch04-timeline-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch04-timeline.svg" class="img-fluid figure-img" style="width:100.0%" alt="1944년 브레턴우즈 협정부터 1971년 닉슨 쇼크, 1973년 변동환율제, 1974년 무렵 오일 달러, 1985년 플라자 합의, 1997년 아시아 외환위기, 1999년 유로 출범, 2008년 금융위기, 2020년 코로나 충격, 2022년 연준의 급한 금리 인상까지를 정리한 가로 연표">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch04-timeline-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;4.1: 달러 역사 연표(1944~현재)
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch04-timeline" class="quarto-xref">그림&nbsp;<span>4.1</span></a>의 가로 띠는 두 시대로 나뉩니다. 1944년부터 1971년까지 음영 띠는 달러가 금과 고정된 비율로 바뀌던 시대이고, 1973년 이후 흰 띠는 환율을 시장이 정하는 시대입니다. 띠 위아래의 사건을 보면 1971년 이후에도 달러의 자리를 흔든 일은 여러 번 있었지만, 위기 때마다 세계가 오히려 달러를 더 찾았다는 점이 눈에 띕니다. 1997년, 2008년, 2020년이 그런 해입니다. 이 장의 4.4절과 4.5절에서 그 이유를 봅니다.</p>
+<section id="sec-ch4-bretton" class="level3" data-number="4.1.1">
+<h3 data-number="4.1.1" class="anchored" data-anchor-id="sec-ch4-bretton"><span class="header-section-number">4.1.1</span> 금본위제와 브레턴우즈 체제</h3>
+<p>옛날 돈은 금이나 은 그 자체였습니다. 지폐가 널리 쓰인 뒤에도 한동안은 “이 종이를 가져오면 정해진 양의 금으로 바꿔 준다”는 약속이 지폐의 가치를 받쳐 주었습니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 금본위제
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>금본위제</strong>는 나라가 자기 돈의 가치를 일정한 양의 금에 묶어 두고, 원하는 사람에게 그 비율대로 금을 내주는 제도입니다. 돈을 마음대로 찍을 수 없다는 장점이 있지만, 금이 늘어나는 속도보다 경제가 빨리 크면 돈이 모자라는 문제가 생깁니다.</p>
+</div>
+</div>
+<p>제2차 세계대전이 끝나 갈 무렵인 1944년 7월, 44개 연합국 대표가 미국 뉴햄프셔주의 브레턴우즈에 모여 전쟁 뒤의 국제 통화 질서를 정했습니다. 전쟁을 치르며 세계 금의 상당량이 미국으로 모였기 때문에, 새 질서의 한가운데에는 달러가 놓였습니다. 미국은 다른 나라 중앙은행이 달러를 가져오면 <strong>금 1온스당 35달러</strong>의 비율로 금을 내주기로 약속했습니다. 다른 나라들은 자기 통화를 달러에 고정된 비율로 묶었습니다. 이때 국제통화기금(IMF)과 세계은행의 전신도 함께 만들어졌습니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 고정환율제와 변동환율제
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>고정환율제</strong>는 정부나 중앙은행이 자기 통화와 다른 통화의 교환 비율을 정해 두고 지키는 제도입니다. <strong>변동환율제</strong>는 그 비율을 외환시장에서 사고파는 사람들의 수요와 공급에 맡기는 제도입니다.</p>
+</div>
+</div>
+<div id="fig-ch04-bretton-woods" class="quarto-float quarto-figure quarto-figure-center anchored" alt="왼쪽은 금에 달러가 1온스당 35달러로 고정되고 파운드, 마르크, 프랑, 엔이 달러에 고정된 구조, 오른쪽은 금과 달러의 연결이 끊기고 유로, 엔, 위안, 원과 달러의 비율이 시장에서 바뀌는 구조">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch04-bretton-woods-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch04-bretton-woods.svg" class="img-fluid figure-img" style="width:100.0%" alt="왼쪽은 금에 달러가 1온스당 35달러로 고정되고 파운드, 마르크, 프랑, 엔이 달러에 고정된 구조, 오른쪽은 금과 달러의 연결이 끊기고 유로, 엔, 위안, 원과 달러의 비율이 시장에서 바뀌는 구조">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch04-bretton-woods-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;4.2: 브레턴우즈 체제와 변동환율제
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch04-bretton-woods" class="quarto-xref">그림&nbsp;<span>4.2</span></a>왼쪽의 화살표는 모두 한 방향입니다. 금에서 달러로, 달러에서 각국 통화로 비율이 고정되어 있어서, 달러만 금과 이어지고 나머지 통화는 달러를 거쳐 금과 이어집니다. 오른쪽에서는 금 상자가 점선으로 바뀌고 연결이 끊겼습니다. 달러와 다른 통화를 잇는 선도 점선이어서, 비율이 정해져 있지 않고 시장에서 매일 바뀐다는 뜻입니다.</p>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">힌트</span>팁: 손으로 해 보기, 엔화로 산 금
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>브레턴우즈 체제에서 일본 엔화는 1949년부터 1971년까지 1달러 = 360엔에 고정되어 있었습니다. 금 1온스는 35달러였으니 엔화로는 <span class="math inline">\(35 \times 360 = 12{,}600\)</span>엔입니다. 일본 중앙은행은 엔화를 달러로 바꾸고, 그 달러를 미국에 가져가 금으로 바꿀 수 있었습니다. 달러가 금과 각국 통화를 잇는 다리였던 셈입니다.</p>
+</div>
+</div>
+<p>이 제도에는 처음부터 고민이 하나 있었습니다. 세계 경제가 커질수록 무역에 쓸 달러가 더 많이 필요합니다. 세계에 달러가 넉넉히 돌려면 미국이 수입을 많이 하거나 해외에 돈을 많이 빌려주어 달러를 밖으로 내보내야 합니다. 그런데 바깥에 쌓인 달러가 미국이 가진 금보다 훨씬 많아지면, “정말 35달러에 금을 내줄 수 있나?” 하는 의심이 커집니다. 경제학자 로버트 트리핀(Robert Triffin)이 1960년에 낸 책 『금과 달러의 위기(Gold and the Dollar Crisis)』에서 이 모순을 지적했고, 그래서 이 문제를 <strong>트리핀의 딜레마</strong>라고 부릅니다.</p>
+</section>
+<section id="sec-ch4-nixon" class="level3" data-number="4.1.2">
+<h3 data-number="4.1.2" class="anchored" data-anchor-id="sec-ch4-nixon"><span class="header-section-number">4.1.2</span> 닉슨 쇼크와 오일 달러</h3>
+<p>1960년대에 미국은 베트남 전쟁과 사회 복지 지출로 돈을 많이 썼고, 물가도 올랐습니다. 해외에 쌓인 달러는 계속 늘었고, 여러 나라가 달러를 금으로 바꿔 달라고 요구했습니다. 미국의 금은 빠르게 줄었습니다.</p>
+<p>1971년 8월 15일, 리처드 닉슨 미국 대통령은 텔레비전 연설에서 달러를 금으로 바꿔 주는 일을 멈춘다고 발표했습니다. 이 발표를 <strong>닉슨 쇼크</strong>라고 부릅니다. 그해 12월 주요국은 금값을 1온스당 38달러로 올리고 환율을 다시 맞추는 합의(스미스소니언 협정)를 맺었지만 오래가지 못했습니다. 1973년 봄부터 주요 선진국 통화는 달러에 고정되지 않고 시장에서 값이 정해지는 변동환율제로 넘어갔습니다.</p>
+<p>금이라는 받침이 사라졌는데도 달러는 기축통화 자리를 잃지 않았습니다. 여러 이유가 겹쳤습니다. 미국 경제와 금융시장이 가장 크고, 미국 국채는 언제든 팔아 현금으로 바꿀 수 있을 만큼 거래가 많습니다. 그리고 1970년대 중반부터 석유가 달러로 거래되는 관행이 굳어졌습니다. 1973년 석유 파동으로 유가가 크게 오르자 중동 산유국에는 달러가 쏟아져 들어왔습니다. 1974년 미국과 사우디아라비아는 경제 협력에 합의했고, 산유국들은 석유 대금을 달러로 받아 그 돈의 상당 부분을 미국 국채 같은 달러 자산에 다시 맡겼습니다. 이렇게 석유를 판 돈이 달러로 돌아 다시 미국 금융시장으로 들어오는 흐름을 <strong>오일 달러</strong>(페트로달러)라고 부릅니다.</p>
+<p>석유를 사려면 달러가 있어야 하니, 석유를 수입하는 나라는 모두 달러를 모아야 했습니다. 한국도 마찬가지입니다. 이것이 오늘날 국제 유가 뉴스와 환율 뉴스가 함께 나오는 이유이고, 4.6절에서 볼 장바구니 이야기와도 이어집니다.</p>
+<div id="fig-ch04-dollar-long" class="quarto-float quarto-figure quarto-figure-center anchored" alt="1973년부터 2019년까지 주요 통화 대비 달러 지수와 2006년부터의 선진국 통화 대비 달러 지수를 이어 붙인 선 그래프. 1985년 3월 143.9로 가장 높고, 2002년 2월 112.2, 2011년 8월 69.1">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch04-dollar-long-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch04-dollar-long.svg" class="img-fluid figure-img" style="width:100.0%" alt="1973년부터 2019년까지 주요 통화 대비 달러 지수와 2006년부터의 선진국 통화 대비 달러 지수를 이어 붙인 선 그래프. 1985년 3월 143.9로 가장 높고, 2002년 2월 112.2, 2011년 8월 69.1">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch04-dollar-long-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;4.3: 달러 가치의 장기 흐름(1973~)
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch04-dollar-long" class="quarto-xref">그림&nbsp;<span>4.3</span></a>의 실선은 미국 연방준비제도(연준)가 계산한 “주요 통화 대비 달러 지수”로, 1973년 3월을 100으로 놓고 유로(그전에는 마르크, 프랑 등), 엔, 파운드 같은 선진국 통화에 비해 달러 값이 얼마나 변했는지를 보여 줍니다. 이 지수는 2019년까지만 계산되었기 때문에, 2006년부터는 비슷한 통화 묶음으로 만든 “선진국 통화 대비 달러 지수”(점선)를 2006년 1월 값에 맞춰 이어 붙였습니다. 세 가지를 읽을 수 있습니다. 첫째, 변동환율제 이후에도 달러 값은 크게 오르내렸습니다. 1985년 3월에는 143.9까지 올랐다가 2011년 8월에는 69.1까지 내려갔습니다. 둘째, 1985년 9월 주요 5개국이 뉴욕 플라자 호텔에서 달러 강세를 함께 되돌리기로 합의(플라자 합의)한 뒤 달러는 2년 남짓 동안 빠르게 내려갔습니다. 셋째, 달러 값이 반으로 줄었다 다시 오르는 동안에도 달러는 기축통화 자리를 지켰습니다. 값이 오르내리는 것과 세계가 그 돈을 쓰는 것은 다른 문제라는 뜻입니다.</p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span>직접 찾아보기: 달러 지수와 외환보유액의 통화 구성
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>FRED(fred.stlouisfed.org)에 들어가 맨 위 검색 창에 <code>TWEXMMTH</code>를 입력하면 1973~2019년의 주요 통화 대비 달러 지수가 나옵니다. 2006년 이후 자료는 <code>DTWEXAFEGS</code>(선진국 통화 대비)로 찾습니다.</li>
+<li>그래프 오른쪽 위의 기간 버튼에서 “Max”를 누르면 전체 기간이 보이고, “Download”를 누르면 CSV로 받을 수 있습니다.</li>
+<li>외환보유액의 통화별 비중은 국제통화기금 자료 사이트(data.imf.org)에서 <code>COFER</code>(Currency Composition of Official Foreign Exchange Reserves)를 검색합니다. 분기마다 갱신되고 석 달쯤 늦게 발표됩니다.</li>
+</ol>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-ch4-reading" class="level2" data-number="4.2">
+<h2 data-number="4.2" class="anchored" data-anchor-id="sec-ch4-reading"><span class="header-section-number">4.2</span> 환율 읽는 법</h2>
+<section id="sec-ch4-krw" class="level3" data-number="4.2.1">
+<h3 data-number="4.2.1" class="anchored" data-anchor-id="sec-ch4-krw"><span class="header-section-number">4.2.1</span> 원/달러 환율이 오른다는 말의 뜻</h3>
+<p>“환율이 올랐다”는 말은 처음 들으면 헷갈립니다. 무엇이 오른 것인지, 그게 좋은 일인지 나쁜 일인지 바로 떠오르지 않습니다. 정의부터 정리합시다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 환율
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>환율</strong>은 두 나라 돈을 바꾸는 비율입니다. 뉴스에서 “원/달러 환율 1,450원”이라고 하면 <strong>1달러를 사는 데 1,450원이 든다</strong>는 뜻입니다. 기준이 되는 돈은 달러이고, 그 값을 원으로 적은 것입니다.</p>
+</div>
+</div>
+<p>이렇게 적으면 환율은 달러의 원화 가격입니다. 사과 한 개가 1,300원에서 1,450원이 되면 사과가 비싸진 것이듯, 원/달러 환율이 1,300원에서 1,450원이 되면 <strong>달러가 비싸진 것</strong>입니다. 같은 일을 원화 쪽에서 보면, 같은 원화로 살 수 있는 달러가 줄었으니 <strong>원화 값이 내려간 것</strong>입니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 원화 약세와 원화 강세
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>원/달러 환율이 오르면 원화의 가치가 내려간 것이므로 <strong>원화 약세</strong>(달러 강세)라고 합니다. 환율이 내리면 원화의 가치가 올라간 것이므로 <strong>원화 강세</strong>(달러 약세)라고 합니다.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">힌트</span>팁: 손으로 해 보기, 수아의 코트
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>수아의 코트는 두 해 모두 180달러였습니다.</p>
+<ul>
+<li>작년: <span class="math inline">\(180 \times 1{,}300 = 234{,}000\)</span>원</li>
+<li>올해: <span class="math inline">\(180 \times 1{,}450 = 261{,}000\)</span>원</li>
+</ul>
+<p>환율은 <span class="math inline">\((1{,}450 \div 1{,}300 - 1) \times 100 \approx 11.5\%\)</span> 올랐고, 원화로 낸 코트 값도 똑같이 11.5% 늘었습니다. 이번에는 10만 원을 들고 달러로 바꾼다고 해 봅시다. 작년에는 <span class="math inline">\(100{,}000 \div 1{,}300 \approx 76.9\)</span>달러, 올해는 <span class="math inline">\(100{,}000 \div 1{,}450 \approx 69.0\)</span>달러입니다. 원화 1원으로 살 수 있는 달러는 <span class="math inline">\((69.0 \div 76.9 - 1) \times 100 \approx -10.3\%\)</span> 줄었습니다.</p>
+</div>
+</div>
+<div id="fig-ch04-quote" class="quarto-float quarto-figure quarto-figure-center anchored" alt="왼쪽 막대: 1달러를 사는 데 드는 원화가 1,300원에서 1,450원으로 늘어남. 오른쪽 막대: 10만 원으로 살 수 있는 달러가 76.9달러에서 69.0달러로 줄어듦">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch04-quote-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch04-quote.svg" class="img-fluid figure-img" style="width:100.0%" alt="왼쪽 막대: 1달러를 사는 데 드는 원화가 1,300원에서 1,450원으로 늘어남. 오른쪽 막대: 10만 원으로 살 수 있는 달러가 76.9달러에서 69.0달러로 줄어듦">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch04-quote-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;4.4: 환율 상승의 두 얼굴
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch04-quote" class="quarto-xref">그림&nbsp;<span>4.4</span></a>의 두 막대 묶음은 같은 사건을 두 방향에서 본 것입니다. 왼쪽은 달러의 원화 값으로, 막대가 길어졌습니다. 오른쪽은 원화의 달러 값으로, 막대가 짧아졌습니다. 왼쪽이 11.5% 길어지는 동안 오른쪽은 10.3% 짧아져서, 두 변화율의 크기가 같지 않다는 것도 확인할 수 있습니다.</p>
+<div class="callout callout-style-default callout-warning no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">경고</span>주의: 환율 상승률과 원화 가치 하락률은 다릅니다
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>환율이 11.5% 올랐다고 원화 가치가 11.5% 떨어진 것은 아닙니다. 기준이 되는 값이 다르기 때문입니다. 환율이 크게 움직일수록 차이도 커집니다. 환율이 1,000원에서 2,000원으로 두 배(100% 상승)가 되면, 원화 가치는 절반(50% 하락)이 됩니다. 뉴스에서 “원화 가치가 몇 % 떨어졌다”는 말과 “환율이 몇 % 올랐다”는 말을 같은 숫자로 읽지 않습니다.</p>
+</div>
+</div>
+<div id="fig-ch04-krw-usd" class="quarto-float quarto-figure quarto-figure-center anchored" alt="1997년 1월부터 2026년 11월까지 원/달러 환율 월평균 선 그래프. 외환위기, 금융위기, 코로나, 금리 급등 구간에 음영. 1998년 1월 1,707원, 2009년 3월 1,450원, 2022년 10월 1,426원, 2026년 6월 1,529원, 2026년 11월 1,342원">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch04-krw-usd-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch04-krw-usd.svg" class="img-fluid figure-img" style="width:100.0%" alt="1997년 1월부터 2026년 11월까지 원/달러 환율 월평균 선 그래프. 외환위기, 금융위기, 코로나, 금리 급등 구간에 음영. 1998년 1월 1,707원, 2009년 3월 1,450원, 2022년 10월 1,426원, 2026년 6월 1,529원, 2026년 11월 1,342원">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch04-krw-usd-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;4.5: 원/달러 환율(1997~최근)
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch04-krw-usd" class="quarto-xref">그림&nbsp;<span>4.5</span></a>는 1997년 1월부터 2026년 11월까지 원/달러 환율의 월평균입니다. 음영은 환율이 크게 뛴 네 번의 시기입니다. 1997년 외환위기 때는 1997년 10월 929원이던 월평균이 1998년 1월 1,707원까지 뛰어 석 달 만에 80% 넘게 올랐습니다. 2008년 금융위기 때는 2007년 10월 915원(1997년 이후 가장 낮은 월평균)에서 2009년 3월 1,450원까지 올랐습니다. 2020년 코로나 충격 때는 오른 폭이 작았고, 2022년 금리 급등 때는 10월 월평균이 1,426원이었습니다. 그 뒤 환율은 1,000원 아래로 돌아가지 않고 1,300~1,500원대에서 오르내렸고, 2026년 6월 월평균 1,529원을 지나 11월에는 1,342원이었습니다. 위기 때 오른 환율이 위기가 지나면 상당 부분 되돌아왔다는 점, 그리고 같은 1,400원대라도 1998년과 2022년은 오른 속도와 이유가 달랐다는 점을 함께 읽어야 합니다.</p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span>직접 찾아보기: 원/달러 환율
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>한국은행 경제통계시스템 ECOS(ecos.bok.or.kr)에 들어가 통계 검색 창에 “주요국 통화의 대원화환율”을 입력합니다(통계표 3.1.1.1).</li>
+<li>항목에서 “원/미국달러(매매기준율)”를 고르고 기간을 정해 조회합니다. 이 표는 일별 값입니다. 월평균이 필요하면 통계표 3.1.2.1 “주요국 통화의 대원화환율”에서 “평균자료”를 고릅니다.</li>
+<li>FRED에서는 <code>EXKOUS</code>(월평균), <code>DEXKOUS</code>(일별)로 찾습니다. FRED의 일별 값은 뉴욕 시간 정오 기준이라 서울 외환시장 마감 값과 몇 원씩 다를 수 있습니다. 이 장의 그림은 FRED 값을 썼습니다.</li>
+</ol>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">힌트</span>팁: 은행 창구의 환율은 하나가 아닙니다
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>은행 누리집의 환율표에는 “매매기준율”, “현찰 사실 때”, “현찰 파실 때”, “송금 보내실 때” 같은 값이 나란히 나옵니다. 뉴스의 환율은 대개 매매기준율에 가깝고, 실제로 달러를 살 때는 은행의 환전 수수료가 붙은 “사실 때” 값을 냅니다. 여행 경비를 계산할 때는 매매기준율보다 조금 높게 잡아 둡니다.</p>
+</div>
+</div>
+</section>
+<section id="sec-ch4-dxy" class="level3" data-number="4.2.2">
+<h3 data-number="4.2.2" class="anchored" data-anchor-id="sec-ch4-dxy"><span class="header-section-number">4.2.2</span> 달러 인덱스</h3>
+<p>원/달러 환율이 올랐을 때 이유는 둘 중 하나일 수 있습니다. 달러가 세계 모든 통화에 비해 강해졌거나, 원화만 유독 약해졌거나. 둘을 나누려면 달러가 다른 여러 통화에 비해 얼마나 강한지를 한 숫자로 보는 지표가 필요합니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 달러 인덱스
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>달러 인덱스</strong>는 여러 나라 통화에 비해 달러 값이 얼마나 변했는지를 기준 시점을 100으로 놓고 한 숫자로 나타낸 지수입니다. 숫자가 오르면 달러가 다른 통화들에 비해 강해졌다는 뜻입니다.</p>
+</div>
+</div>
+<p>뉴스에서 가장 자주 나오는 달러 인덱스(흔히 DXY라고 씁니다)는 1973년 3월을 100으로 놓고 6개 통화에 비중을 매겨 계산합니다. 비중은 유로 57.6%, 엔 13.6%, 파운드 11.9%, 캐나다 달러 9.1%, 스웨덴 크로나 4.2%, 스위스 프랑 3.6%이고, 1999년 유로가 생긴 뒤로 바뀌지 않았습니다. 유로 비중이 절반을 넘고 원화와 위안화는 들어 있지 않아서, 사실상 “유로에 비한 달러 값”에 가깝습니다.</p>
+<p>그래서 이 책은 미국 연준이 계산하는 <strong>넓은 범위의 달러 인덱스</strong>(Nominal Broad U.S. Dollar Index)를 씁니다. 2006년 1월을 100으로 놓고, 미국과 무역을 많이 하는 26개 통화(원화와 위안화 포함)에 무역 비중만큼 가중치를 매깁니다. 무역 비중이 해마다 바뀌면 가중치도 고칩니다.</p>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">힌트</span>팁: 손으로 해 보기, 세 통화로 만든 달러 인덱스
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>계산을 단순하게 하려고 통화 셋만으로 달러 인덱스를 만들어 봅시다. 비중은 유로 60%, 엔 25%, 파운드 15%입니다. 한 달 동안 달러가 유로에 비해 5%, 엔에 비해 10% 강해지고, 파운드에 비해서는 2% 약해졌습니다.</p>
+<p><span class="math display">\[
+0.60 \times 5 + 0.25 \times 10 + 0.15 \times (-2) = 3.0 + 2.5 - 0.3 = 5.2\%
+\]</span></p>
+<p>지수가 100이었다면 약 105.2가 됩니다. 실제 지수는 곱셈으로 평균을 내는 방식(기하평균)을 쓰기 때문에 숫자가 조금 다르지만, 비중이 큰 통화가 지수를 좌우한다는 점은 같습니다. 이 기간에 원/달러 환율이 2% 올랐다면, 원화는 달러에 비해 약해졌어도 다른 통화들보다는 덜 약해진 것입니다.</p>
+</div>
+</div>
+<p>달러 인덱스와 원/달러 환율을 함께 보면 뉴스를 한 번 더 걸러 읽을 수 있습니다. 둘이 같이 올랐다면 “달러가 세계적으로 강해서” 원화도 약해진 것이고, 달러 인덱스는 그대로인데 원/달러 환율만 올랐다면 한국 안의 사정(수출 부진, 외국인 자금 유출 등)을 먼저 찾아봐야 합니다. 4.3절의 <a href="#fig-ch04-fed-dxy" class="quarto-xref">그림&nbsp;<span>4.7</span></a>에서 실제 숫자를 봅니다.</p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span>직접 찾아보기: 넓은 범위의 달러 인덱스
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>FRED 검색 창에 <code>DTWEXBGS</code>를 입력합니다. 이름은 “Nominal Broad U.S. Dollar Index”이고 일별 자료입니다.</li>
+<li>그래프 위의 “Edit Graph”를 누르고 “Modify frequency”에서 “Monthly”를 고르면 월평균으로 바뀝니다.</li>
+<li>같은 화면의 “Add Line”에서 <code>DEXKOUS</code>를 더하면 원/달러 환율을 한 그래프에 겹쳐 볼 수 있습니다. 두 숫자의 단위가 다르므로 오른쪽 축을 따로 쓰도록 설정합니다.</li>
+</ol>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-ch4-fed" class="level2" data-number="4.3">
+<h2 data-number="4.3" class="anchored" data-anchor-id="sec-ch4-fed"><span class="header-section-number">4.3</span> 미국 연준과 세계의 돈줄</h2>
+<section id="sec-ch4-fomc" class="level3" data-number="4.3.1">
+<h3 data-number="4.3.1" class="anchored" data-anchor-id="sec-ch4-fomc"><span class="header-section-number">4.3.1</span> 연준의 금리 결정이 왜 우리 뉴스에 나오나</h3>
+<p>2장에서 본 것처럼 기준금리는 돈의 값입니다. 한국은행이 기준금리를 올리면 대출 이자와 예금 이자가 따라 오릅니다. 미국에서 이 일을 하는 곳이 연방준비제도, 줄여서 연준입니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 연준과 연방공개시장위원회
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>연준</strong>(연방준비제도, Federal Reserve System)은 미국의 중앙은행 제도입니다. 워싱턴의 연준 이사회와 지역 연방준비은행 12곳으로 구성됩니다. 금리를 정하는 회의는 <strong>연방공개시장위원회</strong>(FOMC)로, 정기 회의는 1년에 여덟 번 열립니다. 연준이 정하는 정책금리는 은행끼리 하루 동안 돈을 빌리는 금리인 <strong>연방기금금리</strong>의 목표 범위입니다(예: 3.75~4.00%).</p>
+</div>
+</div>
+<p>미국의 금리 결정이 한국 뉴스의 맨 앞에 나오는 이유는 세계의 돈이 금리가 높은 쪽으로 움직이려 하기 때문입니다. 미국 금리가 오르면 미국 예금과 채권에서 받는 이자가 늘어납니다. 세계의 투자자들은 다른 나라 자산을 팔고 달러 자산을 사려 하고, 그러려면 먼저 달러를 사야 합니다. 달러를 사려는 사람이 많아지면 달러 값이 오릅니다.</p>
+<div id="fig-ch04-fed-channel" class="quarto-float quarto-figure quarto-figure-center anchored" alt="연준 기준금리 인상, 미국 예금과 채권 금리 상승, 세계의 돈이 달러 자산으로 이동, 원/달러 환율 상승, 수입물가와 장바구니, 한국은행의 고민으로 이어지는 여섯 칸 흐름도">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch04-fed-channel-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch04-fed-channel.svg" class="img-fluid figure-img" style="width:100.0%" alt="연준 기준금리 인상, 미국 예금과 채권 금리 상승, 세계의 돈이 달러 자산으로 이동, 원/달러 환율 상승, 수입물가와 장바구니, 한국은행의 고민으로 이어지는 여섯 칸 흐름도">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch04-fed-channel-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;4.6: 연준 금리가 우리 환율로 오는 길
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch04-fed-channel" class="quarto-xref">그림&nbsp;<span>4.6</span></a>은 윗줄 왼쪽에서 시작해 오른쪽으로 갔다가, 아랫줄에서 다시 왼쪽으로 돌아옵니다. 음영 칸 둘은 시작(연준의 결정)과 우리가 뉴스에서 보는 결과(원/달러 환율 상승)입니다. 마지막 칸이 점선인 것은 한국은행이 꼭 따라 움직이는 것이 아니라, 미국과의 금리차와 국내 물가, 국내 경기 사이에서 판단해야 한다는 뜻입니다.</p>
+<div id="fig-ch04-fed-dxy" class="quarto-float quarto-figure quarto-figure-center anchored" alt="2006년부터 2026년까지 위는 미국 실효 연방기금금리 월평균, 아래는 넓은 범위의 달러 인덱스 월평균. 2022년 금리 급등기에 금리가 0.08%에서 5%대로 오르고 달러 인덱스가 2022년 10월 127.5, 2025년 1월 128.8까지 오름. 최근 금리 3.88%, 달러 인덱스 122.7">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch04-fed-dxy-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch04-fed-dxy.svg" class="img-fluid figure-img" style="width:100.0%" alt="2006년부터 2026년까지 위는 미국 실효 연방기금금리 월평균, 아래는 넓은 범위의 달러 인덱스 월평균. 2022년 금리 급등기에 금리가 0.08%에서 5%대로 오르고 달러 인덱스가 2022년 10월 127.5, 2025년 1월 128.8까지 오름. 최근 금리 3.88%, 달러 인덱스 122.7">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch04-fed-dxy-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;4.7: 연준 기준금리와 달러 인덱스
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch04-fed-dxy" class="quarto-xref">그림&nbsp;<span>4.7</span></a>의 위는 미국의 실효 연방기금금리(실제로 거래된 금리의 월평균), 아래는 넓은 범위의 달러 인덱스입니다. 음영은 2008년 금융위기, 2020년 코로나 충격, 2022년 금리 급등기입니다. 2022년 2월 0.08%이던 금리가 2023년 8월 5.33%까지 오르는 동안 달러 인덱스는 2022년 10월 127.5로 뛰었습니다. 금리를 올리기 전인 2021년 5월(111.2)보다 15% 가까이 높습니다. 그런데 금리와 달러가 늘 같이 움직이지는 않습니다. 2008년 말에는 금리를 0 근처로 내렸는데도 달러 인덱스가 올랐고, 2014~2015년에는 금리가 0 근처에 머무는 동안 달러가 크게 강해졌습니다. 금리는 달러 값을 움직이는 여러 힘 가운데 하나라는 뜻입니다. 2008년 말의 움직임은 4.5절의 달러 스마일로 설명할 수 있습니다.</p>
+<p>연준의 결정이 한국에 오는 또 하나의 경로는 <strong>두 나라 금리의 차이</strong>입니다. 한국 기준금리가 미국보다 낮으면, 다른 조건이 같을 때 한국에 돈을 둘 이유가 줄어듭니다.</p>
+<div id="fig-ch04-rate-gap" class="quarto-float quarto-figure quarto-figure-center anchored" alt="1999년부터 2026년까지 한국은행 기준금리(실선)와 미국 연방기금금리 목표 범위 위쪽 끝(점선) 계단 그래프. 미국이 더 높은 기간에 음영. 최근 미국 4.00%, 한국 3.25%">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch04-rate-gap-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch04-rate-gap.svg" class="img-fluid figure-img" style="width:100.0%" alt="1999년부터 2026년까지 한국은행 기준금리(실선)와 미국 연방기금금리 목표 범위 위쪽 끝(점선) 계단 그래프. 미국이 더 높은 기간에 음영. 최근 미국 4.00%, 한국 3.25%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch04-rate-gap-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;4.8: 한국과 미국의 기준금리
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch04-rate-gap" class="quarto-xref">그림&nbsp;<span>4.8</span></a>의 실선은 한국은행 기준금리, 점선은 미국 연방기금금리 목표 범위의 위쪽 끝입니다. 음영은 미국 금리가 한국보다 높았던 기간으로 네 번 있었습니다. 1999~2000년, 2005~2007년, 2018~2020년, 그리고 2022년 여름부터 지금까지입니다. 차이가 가장 컸던 때는 2023년 7월부터 2024년 9월까지로, 미국 5.50%와 한국 3.50%의 차이가 2%p였습니다. 2026년 11월 말에는 미국 4.00%, 한국 3.25%로 0.75%p 차이입니다. 2018~2020년에도 미국 금리가 더 높았지만 <a href="#fig-ch04-krw-usd" class="quarto-xref">그림&nbsp;<span>4.5</span></a>에서 그때 환율은 1,100~1,200원대에 머물렀습니다. 금리차가 뒤집혔다고 환율이 곧바로 뛰는 것은 아닙니다.</p>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">힌트</span>팁: 손으로 해 보기, 달러 예금의 이자와 환율
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>현우가 1,400만 원을 1달러 = 1,400원에 바꿔 1만 달러를 연 4% 달러 예금에 1년 넣는다고 해 봅시다(세금과 수수료는 빼고 계산합니다). 1년 뒤에는 <span class="math inline">\(10{,}000 \times 1.04 = 10{,}400\)</span>달러가 됩니다.</p>
+<ul>
+<li>1년 뒤 환율이 그대로 1,400원이면: <span class="math inline">\(10{,}400 \times 1{,}400 = 1{,}456\)</span>만 원(원화로 4% 이익)</li>
+<li>1년 뒤 환율이 1,330원으로 5% 내리면: <span class="math inline">\(10{,}400 \times 1{,}330 = 1{,}383.2\)</span>만 원(원화로 약 1.2% 손해)</li>
+</ul>
+<p>같은 돈을 연 3% 원화 예금에 넣었다면 1,442만 원입니다. 이자율은 달러 쪽이 1%p 높아도, 환율이 5% 움직이면 결과가 뒤집힙니다. 금리차보다 환율 변화가 훨씬 클 수 있다는 것이 금리차만으로 환율을 설명하기 어려운 이유입니다.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-warning no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">경고</span>주의: 금리차 하나로 환율을 맞힐 수 없습니다
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>환율은 금리차 말고도 무역수지, 경기 전망, 세계 투자자의 불안감, 정부와 중앙은행의 시장 대응 같은 여러 힘이 함께 정합니다. 2018~2020년처럼 금리차가 뒤집혀도 환율이 조용했던 때가 있고, 금리차가 그대로인데 환율이 크게 움직인 때도 있습니다. “미국이 금리를 올렸으니 환율이 얼마까지 간다” 같은 말은 원리를 설명하는 말이 아니라 예측이고, 예측은 자주 틀립니다.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span>직접 찾아보기: 두 나라의 기준금리
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>한국 기준금리: ECOS 통계 검색 창에 “한국은행 기준금리”를 입력하고 통계표 1.3.1 “한국은행 기준금리 및 여수신금리”에서 “한국은행 기준금리” 항목을 고릅니다. 한국은행 누리집 첫 화면에도 현재 기준금리와 바뀐 날이 나옵니다.</li>
+<li>미국 정책금리: FRED 검색 창에 <code>DFEDTARU</code>(목표 범위 위쪽 끝, 2008년 12월부터), <code>DFEDTAR</code>(그전의 단일 목표치), <code>FEDFUNDS</code>(실효 금리 월평균)를 입력합니다.</li>
+<li>다음 FOMC 날짜는 연준 누리집(federalreserve.gov)의 “Monetary Policy” 메뉴에서 “Meeting calendars”를 찾으면 1년치가 나옵니다.</li>
+</ol>
+</div>
+</div>
+</section>
+<section id="sec-ch4-liquidity" class="level3" data-number="4.3.2">
+<h3 data-number="4.3.2" class="anchored" data-anchor-id="sec-ch4-liquidity"><span class="header-section-number">4.3.2</span> 유동성: 세계에 풀린 돈의 양</h3>
+<p>금리가 돈의 값이라면, 유동성은 돈의 양입니다. 금리를 0 근처까지 내렸는데도 경기가 살아나지 않으면 중앙은행은 금리 말고 다른 수단을 꺼냅니다. 시장에서 국채 같은 채권을 대량으로 사들이고 그 값을 새로 만든 돈으로 치르는 것입니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 유동성, 양적완화와 양적긴축
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>유동성</strong>은 경제 안에서 쉽게 쓸 수 있는 돈이 얼마나 넉넉한지를 말합니다. 중앙은행이 채권을 사들여 시장에 돈을 직접 공급하는 것을 <strong>양적완화</strong>(QE), 사 둔 채권을 줄여 돈을 거두는 것을 <strong>양적긴축</strong>(QT)이라고 합니다. 중앙은행이 채권을 사면 그만큼 중앙은행의 자산이 늘어나므로, 연준의 <strong>총자산</strong>을 보면 얼마나 돈을 풀었는지 짐작할 수 있습니다.</p>
+</div>
+</div>
+<p>달러는 세계의 돈이라서 연준이 푼 돈은 미국 안에만 머물지 않습니다. 달러가 넉넉하고 이자가 낮으면 세계의 투자자들은 더 높은 수익을 찾아 신흥국의 주식과 채권까지 삽니다. 반대로 연준이 돈을 거두기 시작하면 그 돈이 미국으로 돌아갑니다. 이 때문에 뉴스는 “세계에 풀린 돈” 또는 “글로벌 유동성”이라는 말로 연준의 움직임을 전합니다.</p>
+<div id="fig-ch04-liquidity" class="quarto-float quarto-figure quarto-figure-center anchored" alt="위는 2002년 말부터 2026년 12월까지 연준 총자산(조 달러), 아래는 2005년부터 미국 M2 통화량의 전년 같은 달 대비 증가율. 총자산은 2022년 4월 8.97조 달러로 가장 크고 최근 6.74조 달러. M2 증가율은 2021년 2월 26.8%, 2023년 4월 -4.7%, 최근 5.9%">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch04-liquidity-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch04-liquidity.svg" class="img-fluid figure-img" style="width:100.0%" alt="위는 2002년 말부터 2026년 12월까지 연준 총자산(조 달러), 아래는 2005년부터 미국 M2 통화량의 전년 같은 달 대비 증가율. 총자산은 2022년 4월 8.97조 달러로 가장 크고 최근 6.74조 달러. M2 증가율은 2021년 2월 26.8%, 2023년 4월 -4.7%, 최근 5.9%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch04-liquidity-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;4.9: 연준 총자산과 미국 통화량 증가율
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch04-liquidity" class="quarto-xref">그림&nbsp;<span>4.9</span></a>의 위는 연준의 총자산입니다. 2007년 말 약 0.9조 달러이던 총자산은 2008년 금융위기 뒤 2008년 말 2.24조 달러로 1년이 안 되어 두 배를 훌쩍 넘었고, 양적완화를 몇 차례 거쳐 2014년 말 4.50조 달러가 되었습니다. 2020년 코로나 충격 때는 3월 초 4.24조 달러에서 6월 초 7.17조 달러로 석 달 만에 3조 달러 가까이 늘었고, 2022년 4월 8.97조 달러로 가장 커졌습니다. 그 뒤 양적긴축으로 줄어 2026년 12월 초에는 6.74조 달러입니다. 아래는 미국 시중에 도는 돈인 M2 통화량(현금, 예금, 단기 금융상품 등)이 1년 전보다 몇 % 늘었는지입니다. 금융위기 뒤 몇 해를 빼면 대체로 4~8%이던 증가율이 2021년 2월 26.8%까지 치솟았다가, 2023년 4월에는 -4.7%로 통화량이 오히려 줄었습니다. 위 그래프의 2022년 꺾임과 <a href="#fig-ch04-fed-dxy" class="quarto-xref">그림&nbsp;<span>4.7</span></a>의 2022년 달러 급등을 함께 놓으면, 돈을 풀던 연준이 거두는 쪽으로 돌아선 때 달러가 강해졌다는 것을 확인할 수 있습니다.</p>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">힌트</span>팁: 손으로 해 보기, 통화량 증가율
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>FRED의 미국 M2는 2020년 2월 15조 4,928억 달러, 1년 뒤인 2021년 2월 19조 6,414억 달러였습니다. 증가율은 <span class="math inline">\((19{,}641.4 \div 15{,}492.8 - 1) \times 100 \approx 26.8\%\)</span>입니다. 1년 만에 미국에 도는 돈이 4분의 1 넘게 늘었다는 뜻입니다. 3장에서 본 2021~2022년의 물가 상승과 이 숫자를 함께 기억해 둡시다.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span>직접 찾아보기: 연준 총자산과 M2
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>FRED 검색 창에 <code>WALCL</code>을 입력합니다. 연준이 매주 목요일 발표하는 총자산(단위 백만 달러)입니다.</li>
+<li><code>M2SL</code>은 계절 요인을 없앤 미국 M2 월별 자료입니다(단위 십억 달러). “Edit Graph”에서 “Units”를 “Percent Change from Year Ago”로 바꾸면 전년 같은 달 대비 증가율이 바로 계산됩니다.</li>
+<li>한국의 통화량은 ECOS에서 “M2”를 검색하면 나오는 통화 및 유동성 통계표에서 찾습니다.</li>
+</ol>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-ch4-em" class="level2" data-number="4.4">
+<h2 data-number="4.4" class="anchored" data-anchor-id="sec-ch4-em"><span class="header-section-number">4.4</span> 달러가 강해질 때 신흥국에 생기는 일</h2>
+<p>미국 금리가 오르고 달러가 강해지면 미국 바깥의 모든 나라가 영향을 받지만, 특히 크게 흔들리는 곳은 신흥국입니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 신흥국
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>신흥국</strong>은 소득 수준과 금융시장의 크기가 선진국보다 작지만 빠르게 성장하고 있는 나라를 가리키는 말입니다. 브라질, 멕시코, 인도, 인도네시아, 튀르키예 등이 흔히 꼽힙니다. 한국은 국제기구마다 분류가 다르지만, 외국 투자자의 자금이 빠르게 드나든다는 점에서 신흥국과 비슷한 영향을 받기도 합니다.</p>
+</div>
+</div>
+<p>신흥국이 달러 강세에 약한 이유는 세 가지입니다. 첫째, 신흥국의 정부와 기업은 자기 나라 돈보다 달러로 빌린 빚이 많은 경우가 흔합니다. 자국 통화로는 빌려주려는 사람이 적거나 이자가 너무 비싸기 때문입니다. 달러가 강해지면 같은 달러 빚도 자국 돈으로는 더 커집니다. 둘째, 외국 투자자의 돈이 들어와 있는 경우가 많은데, 미국 금리가 오르면 이 돈이 빠져나갑니다. 셋째, 원유와 곡물처럼 달러로 사는 수입품의 값이 올라 물가가 뛰고, 물가를 잡으려고 금리를 올리면 경기가 식습니다.</p>
+<div id="fig-ch04-em-loop" class="quarto-float quarto-figure quarto-figure-center anchored" alt="달러 강세에서 달러 빚 부담 증가, 외국 자금 유출, 신흥국 통화 약세로 이어지고 다시 달러 강세로 돌아오는 네 칸 고리. 가운데에 고리를 끊는 장치로 외환보유액과 통화스와프">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch04-em-loop-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch04-em-loop.svg" class="img-fluid figure-img" style="width:100.0%" alt="달러 강세에서 달러 빚 부담 증가, 외국 자금 유출, 신흥국 통화 약세로 이어지고 다시 달러 강세로 돌아오는 네 칸 고리. 가운데에 고리를 끊는 장치로 외환보유액과 통화스와프">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch04-em-loop-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;4.10: 신흥국의 되먹임 고리
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch04-em-loop" class="quarto-xref">그림&nbsp;<span>4.10</span></a>의 네 칸은 시계 방향으로 이어지고, 마지막 칸이 다시 첫 칸으로 돌아옵니다. 자국 통화가 약해지면 달러 빚이 더 커지고, 그 소식에 외국 자금이 더 빠져나가는 식으로 같은 고리가 반복될 수 있다는 뜻입니다. 가운데 점선 상자는 이 고리를 중간에 끊을 수 있는 장치입니다. 위기 때 쓸 수 있는 달러를 미리 모아 두는 외환보유액과, 다른 나라 중앙은행에서 달러를 빌려 올 수 있는 통화스와프가 그것입니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 외환보유액과 통화스와프
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>외환보유액</strong>은 중앙은행과 정부가 위기에 대비해 갖고 있는 외국 돈과 금, 외국 국채 같은 자산입니다. <strong>통화스와프</strong>는 두 나라 중앙은행이 정해진 한도 안에서 필요할 때 서로의 돈을 맞바꾸기로 한 약속입니다. 한국은행은 2008년 10월과 2020년 3월에 미국 연준과 각각 300억 달러, 600억 달러 규모의 통화스와프를 맺었습니다.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">힌트</span>팁: 손으로 해 보기, 달러 빚의 무게
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>어느 신흥국 회사가 100만 달러를 연 5%에 빌렸습니다. 빌릴 때 환율은 1달러 = 1,200(그 나라 돈 단위)이었습니다.</p>
+<ul>
+<li>빚 원금: <span class="math inline">\(1{,}000{,}000 \times 1{,}200 = 12\)</span>억</li>
+<li>1년 이자 5만 달러: <span class="math inline">\(50{,}000 \times 1{,}200 = 6{,}000\)</span>만</li>
+</ul>
+<p>그런데 달러가 강해져 환율이 1,440으로 20% 올랐습니다. 달러로 적힌 빚은 그대로인데, 자국 돈으로 따진 원금은 <span class="math inline">\(1{,}000{,}000 \times 1{,}440 = 14.4\)</span>억, 이자는 <span class="math inline">\(50{,}000 \times 1{,}440 = 7{,}200\)</span>만이 됩니다. 회사의 매출이 자국 돈으로 들어온다면, 아무 일도 하지 않았는데 빚이 2억 4천만 늘어난 셈입니다.</p>
+</div>
+</div>
+<p>한국은 이 고리를 1997년에 직접 겪었습니다. 그때 한국 금융회사와 기업은 해외에서 짧은 기간으로 달러를 많이 빌려 두었고, 동남아시아에서 시작된 위기로 외국 금융회사가 돈을 거둬들이자 갚을 달러가 모자랐습니다. 한국 정부는 1997년 11월 21일 국제통화기금에 구제금융을 신청했고, 그해 12월 16일에는 환율의 하루 변동 폭 제한을 없애고 자유변동환율제로 넘어갔습니다.</p>
+<div id="fig-ch04-crisis-1997" class="quarto-float quarto-figure quarto-figure-center anchored" alt="1997년 1월부터 1998년 12월까지 위는 원/달러 환율 일별, 아래는 한국 외환보유액(금 제외) 월말 값. 환율은 858원에서 1997년 12월 23일 1,960원까지 오르고, 외환보유액은 317억 달러에서 1997년 12월 204억 달러로 줄었다가 1998년 12월 520억 달러로 늘어남">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch04-crisis-1997-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch04-crisis-1997.svg" class="img-fluid figure-img" style="width:100.0%" alt="1997년 1월부터 1998년 12월까지 위는 원/달러 환율 일별, 아래는 한국 외환보유액(금 제외) 월말 값. 환율은 858원에서 1997년 12월 23일 1,960원까지 오르고, 외환보유액은 317억 달러에서 1997년 12월 204억 달러로 줄었다가 1998년 12월 520억 달러로 늘어남">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch04-crisis-1997-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;4.11: 1997~1998년 원/달러 환율과 외환보유액
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch04-crisis-1997" class="quarto-xref">그림&nbsp;<span>4.11</span></a>의 음영은 구제금융을 신청한 1997년 11월 21일부터 그해 말까지입니다. 위의 환율은 1997년 1월 초 858원 안팎에서 10월까지 850~930원 사이에 머물다가, 11월부터 가파르게 올라 12월 23일 1,960원을 찍었습니다(FRED의 뉴욕 정오 기준 값). 1년이 안 되어 두 배가 넘게 뛴 것입니다. 아래의 외환보유액은 1997년 1월 317억 달러에서 12월 204억 달러로 줄었습니다. 이 숫자는 국제통화기금 기준으로 금을 빼고 집계한 것으로, 당시 바로 쓸 수 있는 돈은 이보다 적었다는 평가가 많습니다. 1998년에 들어 구제금융 자금이 들어오고 수출이 늘면서 외환보유액은 1998년 12월 520억 달러로 회복되었고, 환율도 1,200원대로 내려왔습니다. 고리를 끊는 장치가 바닥났을 때 환율이 얼마나 빠르게 움직이는지를 보여 주는 장면입니다.</p>
+<p>달러 강세가 늘 위기로 이어지는 것은 아닙니다. 2022년에는 미국이 1980년대 이후 가장 빠른 속도로 금리를 올렸고 달러는 세계 거의 모든 통화에 비해 강해졌지만, 나라마다 흔들린 정도는 크게 달랐습니다.</p>
+<div id="fig-ch04-em-2022" class="quarto-float quarto-figure quarto-figure-center anchored" alt="2021년 말 대비 2022년 10월 말 각 통화의 달러 값 변화 가로 막대. 엔 -22.5%, 원 -16.6%, 파운드 -14.7%, 위안 -12.8%, 유로 -12.7%, 인도 루피 -10.1%, 멕시코 페소 +3.4%, 브라질 헤알 +6.3%">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch04-em-2022-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch04-em-2022.svg" class="img-fluid figure-img" style="width:100.0%" alt="2021년 말 대비 2022년 10월 말 각 통화의 달러 값 변화 가로 막대. 엔 -22.5%, 원 -16.6%, 파운드 -14.7%, 위안 -12.8%, 유로 -12.7%, 인도 루피 -10.1%, 멕시코 페소 +3.4%, 브라질 헤알 +6.3%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch04-em-2022-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;4.12: 2022년 각국 통화의 달러 대비 가치 변화
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch04-em-2022" class="quarto-xref">그림&nbsp;<span>4.12</span></a>는 2021년 말부터 2022년 10월 말까지 각 통화 1단위의 달러 값이 몇 % 변했는지입니다. 검은 막대가 원화로, 16.6% 떨어졌습니다. 엔화(-22.5%)와 파운드(-14.7%)처럼 선진국 통화도 크게 떨어졌고, 원화는 선진국 통화와 비슷한 무리에 있습니다. 눈여겨볼 곳은 맨 아래 두 막대입니다. 멕시코 페소와 브라질 헤알은 같은 기간에 오히려 달러보다 강해졌습니다. 두 나라 중앙은행은 미국보다 1년 가까이 앞선 2021년부터 기준금리를 크게 올리기 시작했고, 원자재 수출국이라 원자재 값이 오를 때 달러 수입도 늘었습니다. “신흥국 통화는 달러 강세 때 무조건 약하다”는 말이 늘 맞지는 않는다는 뜻입니다.</p>
+<div class="callout callout-style-default callout-warning no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">경고</span>주의: 환율이 오른다고 모두 1997년은 아닙니다
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>2022년 원/달러 환율이 1,400원을 넘자 “외환위기 때 수준”이라는 말이 많이 나왔습니다. 그러나 1997년과 2022년은 환율 숫자만 비슷했을 뿐 사정이 달랐습니다. 1997년 말 외환보유액은 204억 달러였지만, 2026년 9월 말에는 같은 기준으로 4,346억 달러입니다. 1997년에는 기업과 금융회사의 짧은 달러 빚이 문제였지만, 한국은 2014년부터 해외에 가진 금융자산이 해외에 진 빚보다 많은 나라가 되었습니다(한국은행 국제투자대조표). 환율 숫자만 보고 위기를 판정하지 말고, 외환보유액과 대외 빚, 경상수지 같은 숫자를 함께 봅니다.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span>직접 찾아보기: 외환보유액
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>ECOS 통계 검색 창에 “외환보유액”을 입력하고 통계표 3.5 “외환보유액”을 엽니다. 월말 기준이며, 한국은행은 매달 초에 전월 말 숫자를 보도자료로 발표합니다.</li>
+<li>한국은행 발표 숫자는 금을 포함하므로, 이 장 그림에 쓴 국제통화기금 기준(FRED <code>TRESEGKRM052N</code>, 금 제외)과 조금 다릅니다. 비교할 때는 같은 기준끼리 봅니다.</li>
+<li>각국 환율은 FRED에서 <code>DEXJPUS</code>(엔), <code>DEXUSEU</code>(유로), <code>DEXCHUS</code>(위안), <code>DEXBZUS</code>(헤알), <code>DEXMXUS</code>(페소)처럼 <code>DEX</code> 뒤에 나라 기호를 붙여 찾습니다. <code>DEXUSEU</code>와 <code>DEXUSUK</code>는 “1유로(1파운드)당 달러”로 적혀 있어 방향이 반대입니다.</li>
+</ol>
+</div>
+</div>
+</section>
+<section id="sec-ch4-smile" class="level2" data-number="4.5">
+<h2 data-number="4.5" class="anchored" data-anchor-id="sec-ch4-smile"><span class="header-section-number">4.5</span> 달러 스마일</h2>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span>노트: 위기 때도, 호황 때도 달러가 강한 이유
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><a href="#fig-ch04-fed-dxy" class="quarto-xref">그림&nbsp;<span>4.7</span></a>에서 2008년 말과 2020년 3월에는 연준이 금리를 0 근처로 내렸는데도 달러 인덱스가 올랐습니다. 금리가 내렸는데 왜 달러가 강해졌을까? 이 물음에 답하는 생각 가운데 하나가 <strong>달러 스마일</strong>입니다. 국제통화기금 출신의 외환 분석가 스티븐 젠(Stephen Jen)이 2000년대 초에 내놓은 설명으로, 세계 경제 상황에 따른 달러 값을 그리면 웃는 입 모양(U자)이 된다는 것입니다. 아래 그림은 이 생각을 이 책에서 새로 그린 것입니다.</p>
+<div id="fig-ch04-smile" class="quarto-float quarto-figure quarto-figure-center anchored" alt="가로축은 세계 경제 상황(세계 위기, 고른 성장, 미국 홀로 강함), 세로축은 달러 가치인 U자 곡선. 왼쪽 끝은 안전한 달러로 몰릴 때, 가운데는 달러 밖으로 돈이 나갈 때, 오른쪽 끝은 미국에 투자하려 몰릴 때">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch04-smile-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch04-smile.svg" class="img-fluid figure-img" style="width:100.0%" alt="가로축은 세계 경제 상황(세계 위기, 고른 성장, 미국 홀로 강함), 세로축은 달러 가치인 U자 곡선. 왼쪽 끝은 안전한 달러로 몰릴 때, 가운데는 달러 밖으로 돈이 나갈 때, 오른쪽 끝은 미국에 투자하려 몰릴 때">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch04-smile-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;4.13: 달러 스마일
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch04-smile" class="quarto-xref">그림&nbsp;<span>4.13</span></a>의 곡선 위 세 점이 세 가지 상황입니다.</p>
+<ul>
+<li><strong>왼쪽 끝(세계가 불안할 때)</strong>: 위기가 오면 세계의 투자자들은 위험한 자산을 팔고 가장 안전하고 언제든 팔 수 있는 자산을 찾습니다. 그 자리에 미국 국채와 달러 현금이 있습니다. 게다가 세계의 많은 빚이 달러로 되어 있어서, 위기 때는 빚을 갚을 달러를 구하려는 수요도 몰립니다. 미국 경제가 위기의 한가운데 있어도 달러가 오를 수 있습니다.</li>
+<li><strong>가운데(미국 경기가 미지근하고 세계가 고르게 성장할 때)</strong>: 다른 나라들의 성장이 더 매력적이면 돈이 달러 밖으로 나갑니다. 달러가 약해집니다. 넓은 범위의 달러 인덱스는 일별 값으로 2006년 1월 2일 101.4에서 2007년 11월 7일 88.1까지 내려갔는데, 세계 여러 나라가 고르게 성장하던 시기였습니다.</li>
+<li><strong>오른쪽 끝(미국 경제가 홀로 강할 때)</strong>: 미국의 성장률과 금리가 다른 나라보다 높으면, 미국 주식과 채권에 투자하려는 돈이 몰려 달러가 오릅니다.</li>
+</ul>
+<p>2020년 봄은 왼쪽 끝을 보여 주는 장면입니다.</p>
+<div id="fig-ch04-smile-2020" class="quarto-float quarto-figure quarto-figure-center anchored" alt="2020년 1월부터 6월까지 위는 넓은 범위의 달러 인덱스, 아래는 원/달러 환율 일별. 두 선 모두 3월에 급등해 3월 23일 각각 126.1, 1,267원으로 가장 높고, 3월 19일 한미 통화스와프 발표에 세로 점선">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch04-smile-2020-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch04-smile-2020.svg" class="img-fluid figure-img" style="width:100.0%" alt="2020년 1월부터 6월까지 위는 넓은 범위의 달러 인덱스, 아래는 원/달러 환율 일별. 두 선 모두 3월에 급등해 3월 23일 각각 126.1, 1,267원으로 가장 높고, 3월 19일 한미 통화스와프 발표에 세로 점선">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch04-smile-2020-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;4.14: 2020년 봄 달러 인덱스와 원/달러 환율
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch04-smile-2020" class="quarto-xref">그림&nbsp;<span>4.14</span></a>에서 1월 2일 115.0이던 달러 인덱스는 코로나 충격이 세계로 번진 3월에 가파르게 올라 3월 23일 126.1을 찍었습니다. 같은 기간 원/달러 환율도 1,158원에서 1,267원으로 올랐습니다. 연준은 3월 15일 금리를 0~0.25%로 내렸지만 달러는 그 뒤에도 일주일 넘게 더 올랐습니다. 세로 점선은 한국은행과 미국 연준이 600억 달러 통화스와프를 발표한 3월 19일입니다. 달러를 구할 길이 열리자 원/달러 환율은 며칠 사이에 꺾였고, 달러 인덱스도 5월 이후 내려갔습니다.</p>
+<div class="callout callout-style-default callout-warning no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">경고</span>주의: 달러 스마일은 설명의 틀이지 예측 도구가 아닙니다
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>달러 스마일은 지나간 달러의 움직임을 이해하는 데 쓸모 있는 그림이지만, 지금 세계가 곡선의 어디에 있는지 알려 주지는 않습니다. 같은 상황을 두고도 사람마다 “왼쪽 끝”이라거나 “가운데”라고 다르게 읽을 수 있고, 곡선 모양대로 움직이지 않은 시기도 있습니다. 이 그림으로 달러가 오를지 내릴지 점치지 않습니다.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="sec-ch4-home" class="level2" data-number="4.6">
+<h2 data-number="4.6" class="anchored" data-anchor-id="sec-ch4-home"><span class="header-section-number">4.6</span> 환율이 장바구니, 여행, 유학에 오는 길</h2>
+<p>이제 수아의 코트로 돌아옵시다. 환율이 우리 집에 닿는 길은 하나가 아닙니다. 어떤 길은 카드 청구서처럼 바로 오고, 어떤 길은 몇 달에 걸쳐 장바구니 물가로 오며, 어떤 길은 반대 방향으로 월급과 일자리에 닿습니다.</p>
+<div id="fig-ch04-basket" class="quarto-float quarto-figure quarto-figure-center anchored" alt="원/달러 환율 상승에서 네 갈래 경로. 달러로 사는 직구, 여행, 유학은 결제 금액이 바로 늘어남. 수입 식품과 곡물은 몇 달에 걸쳐 장바구니 물가로. 원유와 원자재는 더 오래 걸려 전기, 가스, 공산품 값으로. 수출 기업의 원화 매출 증가는 반대로 회사 이익, 월급, 일자리로">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch04-basket-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch04-basket.svg" class="img-fluid figure-img" style="width:100.0%" alt="원/달러 환율 상승에서 네 갈래 경로. 달러로 사는 직구, 여행, 유학은 결제 금액이 바로 늘어남. 수입 식품과 곡물은 몇 달에 걸쳐 장바구니 물가로. 원유와 원자재는 더 오래 걸려 전기, 가스, 공산품 값으로. 수출 기업의 원화 매출 증가는 반대로 회사 이익, 월급, 일자리로">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch04-basket-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;4.15: 환율이 우리 집으로 오는 길
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch04-basket" class="quarto-xref">그림&nbsp;<span>4.15</span></a>의 네 갈래는 위에서 아래로 갈수록 우리 집에 닿기까지 오래 걸립니다. 맨 위 줄은 달러로 값을 치르는 것이라 환율이 바뀐 날 바로 영향을 받습니다. 둘째 줄과 셋째 줄은 수입 업체와 제조 업체를 거치면서 재고가 바뀌고 가격표가 고쳐지는 시간이 필요합니다. 맨 아래 점선 줄은 방향이 반대입니다. 원화 약세는 수출 기업이 해외에서 번 달러를 원화로 바꿀 때 더 많은 원화를 받게 해 주므로, 회사 이익과 월급에는 도움이 될 수도 있습니다. 현우가 다니는 제조회사처럼 수출을 많이 하는 회사라면 환율 상승이 꼭 나쁜 소식만은 아닙니다. 다만 원자재를 수입해 쓰는 회사라면 비용도 함께 오르므로, 업종과 회사마다 결과가 다릅니다.</p>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">힌트</span>팁: 손으로 해 보기, 우리 집 달러 지출표
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>환율이 1달러 = 1,300원에서 1,450원으로 올랐을 때(11.5% 상승), 현우와 수아의 달러 지출이 원화로 얼마나 늘어나는지 계산해 봅시다.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 28%">
+<col style="width: 15%">
+<col style="width: 18%">
+<col style="width: 18%">
+<col style="width: 18%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>지출</th>
+<th>달러 금액</th>
+<th>1,300원일 때</th>
+<th>1,450원일 때</th>
+<th>늘어난 금액</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>수아의 코트(직구)</td>
+<td>180달러</td>
+<td>23만 4천 원</td>
+<td>26만 1천 원</td>
+<td>2만 7천 원</td>
+</tr>
+<tr class="even">
+<td>결혼기념일 여행 경비</td>
+<td>3,000달러</td>
+<td>390만 원</td>
+<td>435만 원</td>
+<td>45만 원</td>
+</tr>
+<tr class="odd">
+<td>선배 아이의 1년 연수비</td>
+<td>30,000달러</td>
+<td>3,900만 원</td>
+<td>4,350만 원</td>
+<td>450만 원</td>
+</tr>
+</tbody>
+</table>
+<p>달러 금액이 클수록 같은 환율 변화가 만드는 차이도 커집니다. 유학이나 연수처럼 큰돈을 몇 년에 걸쳐 내야 하는 집이라면, 환율이 낮을 때 한꺼번에 바꾸는 것보다 몇 달에 나눠 바꿔 두어 평균 환율로 맞추는 방법을 쓰는 경우가 많습니다. 어느 쪽이 유리할지는 미리 알 수 없지만, 나눠 바꾸면 한 번에 가장 높은 환율로 바꾸는 일은 피할 수 있습니다.</p>
+</div>
+</div>
+<p>해외 직구에는 하나가 더 있습니다. 관세청 기준으로 2026년 현재 자기가 쓰려고 사는 물건은 물품 가격이 150달러 이하(미국에서 보내는 물건은 목록통관 대상일 때 200달러 이하)이면 관세와 부가가치세를 내지 않습니다. 면세 한도가 <strong>달러로</strong> 정해져 있다는 점이 중요합니다. 환율이 올라도 한도는 그대로 200달러이므로, 원화로 더 비싸진 물건도 면세 여부는 달러 가격으로 판단합니다. 한도와 대상 품목은 바뀔 수 있으니 결제 전에 관세청 누리집의 예상세액 조회로 확인합니다.</p>
+<p>장바구니로 오는 길은 수입물가로 확인할 수 있습니다. 3장에서 본 소비자물가가 우리가 가게에서 내는 값이라면, 수입물가는 그보다 앞 단계에서 수입 업체가 외국에 내는 값입니다.</p>
+<div class="callout callout-style-default callout-important no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">중요</span>정의: 수입물가지수(계약통화 기준과 원화 기준)
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>수입물가지수</strong>는 한국은행이 수입품의 가격 변화를 매달 조사해 기준 연도를 100으로 놓고 나타낸 지수입니다. 수입 계약에 쓴 통화(대부분 달러)로 잰 것이 <strong>계약통화 기준</strong>, 그 값을 원화로 바꿔 잰 것이 <strong>원화 기준</strong>입니다. 두 숫자의 차이는 대체로 환율이 만든 차이입니다.</p>
+</div>
+</div>
+<div id="fig-ch04-import-price" class="quarto-float quarto-figure quarto-figure-center anchored" alt="2015년부터 2026년 10월까지 수입물가지수 총지수의 전년 같은 달 대비 상승률. 실선은 원화 기준, 점선은 계약통화 기준. 2022년 5월 원화 기준 36.5%, 계약통화 기준 23.3%. 최근 원화 기준 13.5%, 계약통화 기준 20.5%">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch04-import-price-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch04-import-price.svg" class="img-fluid figure-img" style="width:100.0%" alt="2015년부터 2026년 10월까지 수입물가지수 총지수의 전년 같은 달 대비 상승률. 실선은 원화 기준, 점선은 계약통화 기준. 2022년 5월 원화 기준 36.5%, 계약통화 기준 23.3%. 최근 원화 기준 13.5%, 계약통화 기준 20.5%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch04-import-price-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;4.16: 수입물가: 원화 기준과 계약통화 기준
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch04-import-price" class="quarto-xref">그림&nbsp;<span>4.16</span></a>의 실선은 원화 기준, 점선은 계약통화 기준 수입물가가 1년 전보다 몇 % 올랐는지입니다. 음영 친 2022년에는 실선이 점선보다 줄곧 위에 있습니다. 2022년 5월에는 외국에서 매긴 값(계약통화 기준)이 23.3% 올랐는데 원화로 낸 값은 36.5% 올랐습니다. 그 차이 약 13%p는 대부분 원화 약세가 더한 몫입니다. 반대로 2026년 10월에는 계약통화 기준이 20.5%, 원화 기준이 13.5%로 실선이 점선 아래에 있습니다. 1년 전보다 원화가 강해져서 수입품 값이 오른 충격을 일부 덜어 준 것입니다. 환율은 수입물가를 밀어 올리기도 하고 눌러 주기도 합니다.</p>
+<p>수입품 가운데 가장 큰 몫은 원유 같은 에너지입니다. 국제 유가는 달러로 매겨지므로, 우리가 실제로 내는 기름값은 유가와 환율 두 가지가 함께 정합니다.</p>
+<div id="fig-ch04-oil-won" class="quarto-float quarto-figure quarto-figure-center anchored" alt="2019년부터 2026년 10월까지 두바이유 1배럴 월평균 가격을 2021년 1월 = 100으로 놓은 지수. 실선은 원화로 낸 값, 점선은 달러 값. 2022년 6월 원화 238, 달러 205. 최근 원화 248, 달러 203">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch04-oil-won-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/ch04-oil-won.svg" class="img-fluid figure-img" style="width:100.0%" alt="2019년부터 2026년 10월까지 두바이유 1배럴 월평균 가격을 2021년 1월 = 100으로 놓은 지수. 실선은 원화로 낸 값, 점선은 달러 값. 2022년 6월 원화 238, 달러 205. 최근 원화 248, 달러 203">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch04-oil-won-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;4.17: 두바이유 가격: 달러 값과 원화 값
+</figcaption>
+</figure>
+</div>
+<p><strong>그림 읽기.</strong> <a href="#fig-ch04-oil-won" class="quarto-xref">그림&nbsp;<span>4.17</span></a>은 한국이 많이 사 오는 중동산 두바이유 1배럴의 값을 2021년 1월을 100으로 놓고 그렸습니다. 점선은 달러로 매긴 값, 실선은 그 달 평균 환율을 곱해 원화로 바꾼 값입니다. 2021년 1월 두바이유는 1배럴에 54.6달러, 원화로 약 6만 원이었습니다. 2022년 6월에는 111.9달러로 달러 값이 두 배(지수 205)가 되었는데, 같은 기간 환율도 1,098원에서 1,277원으로 올라 원화 값은 약 14만 3천 원(지수 238)이 되었습니다. 실선과 점선 사이가 벌어진 만큼이 환율 몫입니다. 2026년 10월에는 달러 값 지수가 203으로 2022년 6월과 비슷하지만, 원화 값 지수는 248로 더 높습니다. 그사이 환율이 더 올라 있었기 때문입니다.</p>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">힌트</span>팁: 해외 카드 결제에서 확인할 두 가지
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>해외에서 카드로 결제하면 결제한 날이 아니라 카드사가 대금을 정산하는 날의 환율로 원화 금액이 정해지는 경우가 많아서, 결제 화면에서 본 금액과 청구서 금액이 조금 다를 수 있습니다. 여기에 카드사의 해외 이용 수수료가 붙습니다. 또 해외 사이트나 현지 가게에서 “원화로 결제”를 고르면 환전이 한 번 더 일어나 수수료가 늘어나는 경우가 많으므로, 현지 통화나 달러로 결제하는 편이 대체로 낫습니다. 카드사마다 조건이 다르니 쓰는 카드의 안내를 확인합니다.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span>직접 찾아보기: 수입물가지수
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>ECOS 통계 검색 창에 “수입물가지수”를 입력하고 통계표 4.3.2.1 “수입물가지수(기본분류)”를 엽니다.</li>
+<li>항목에서 “총지수”를 고르고, 둘째 항목에서 “원화기준”과 “계약통화기준”을 함께 고릅니다. 주기는 월(M)로 둡니다.</li>
+<li>조회 결과 화면의 “전년동기대비” 같은 변환 기능을 쓰거나, 받은 숫자로 (이번 달 ÷ 1년 전 같은 달 − 1) × 100을 직접 계산합니다. 한국은행은 매달 중순에 전월 수출입물가지수를 보도자료로 발표합니다.</li>
+<li>두바이유 가격은 FRED에서 <code>POILDUBUSDM</code>(국제통화기금 집계 월평균)으로 찾을 수 있고, 국내 자료는 한국석유공사의 유가 정보 사이트(오피넷)에서 볼 수 있습니다.</li>
+</ol>
+</div>
+</div>
+<p>다시 토요일 저녁입니다. 수아는 코트를 장바구니에서 빼지 않았지만, 결제 버튼을 누르기 전에 계산을 한 번 더 해 보았습니다. 2만 7천 원은 180달러 코트 값의 11.5%이고, 정확히 환율이 오른 만큼이었습니다. 현우는 결혼기념일 여행 경비 3천 달러를 한꺼번에 바꾸지 않고 앞으로 여섯 달 동안 매달 500달러씩 나눠 바꾸자고 했습니다. 환율이 어디로 갈지는 둘 다 알 수 없으니, 한 번에 가장 비싼 값에 바꾸는 일만은 피하자는 생각이었습니다.</p>
+<p>“그런데 미국 금리가 왜 우리 코트 값을 바꾸는지는 이제 알 것 같아.” 수아가 말했습니다. “달러가 세계의 돈이라서, 미국이 돈값을 올리면 세계의 돈이 달러로 가고, 달러가 비싸지면 내 카드 청구서도 비싸지는 거잖아.” 현우가 고개를 끄덕였습니다. “그 대신 우리 회사 수출 물건은 해외에서 더 잘 팔릴 수도 있고. 같은 환율인데 우리 집에는 좋은 소식과 나쁜 소식이 같이 오는 셈이네.” 다음 장에서는 두 사람이 수아 회사의 채용 동결 소식을 듣고, 경기가 좋아지고 나빠지는 리듬을 따라가 봅니다.</p>
+</section>
+<section id="sec-ch4-summary" class="level2" data-number="4.7">
+<h2 data-number="4.7" class="anchored" data-anchor-id="sec-ch4-summary"><span class="header-section-number">4.7</span> 장 정리</h2>
+<section id="배운-것" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="배운-것">배운 것</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 46%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>개념</th>
+<th>뜻</th>
+<th>기억할 점</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>기축통화</td>
+<td>무역, 금융, 외환보유액에 가장 널리 쓰이는 통화</td>
+<td>2026년 6월 말 외환보유액의 56.7%가 달러</td>
+</tr>
+<tr class="even">
+<td>브레턴우즈 체제</td>
+<td>금 1온스 = 35달러, 다른 통화는 달러에 고정(1944~1971)</td>
+<td>1971년 닉슨 쇼크로 끝남</td>
+</tr>
+<tr class="odd">
+<td>오일 달러</td>
+<td>석유를 달러로 거래하고 그 돈이 다시 달러 자산으로 들어오는 흐름</td>
+<td>석유 수입국은 달러가 필요</td>
+</tr>
+<tr class="even">
+<td>원/달러 환율</td>
+<td>1달러를 사는 데 드는 원화</td>
+<td>오르면 원화 약세, 달러 강세</td>
+</tr>
+<tr class="odd">
+<td>달러 인덱스</td>
+<td>여러 통화에 비한 달러 값을 한 숫자로 나타낸 지수</td>
+<td>뉴스의 DXY는 유로 비중이 57.6%</td>
+</tr>
+<tr class="even">
+<td>연준과 FOMC</td>
+<td>미국 중앙은행 제도와 금리 결정 회의</td>
+<td>정기 회의는 1년에 여덟 번</td>
+</tr>
+<tr class="odd">
+<td>유동성</td>
+<td>경제 안에서 쉽게 쓸 수 있는 돈의 양</td>
+<td>연준 총자산과 M2로 확인</td>
+</tr>
+<tr class="even">
+<td>외환보유액, 통화스와프</td>
+<td>위기 때 쓸 달러를 모아 두거나 빌려 오는 장치</td>
+<td>1997년 말 204억 달러, 2026년 9월 말 4,346억 달러(금&nbsp;제외)</td>
+</tr>
+<tr class="odd">
+<td>달러 스마일</td>
+<td>세계 위기 때와 미국 홀로 강할 때 달러가 강하다는 설명</td>
+<td>스티븐 젠의 생각, 예측 도구가 아님</td>
+</tr>
+<tr class="even">
+<td>수입물가지수</td>
+<td>수입품 값의 변화, 원화 기준과 계약통화 기준</td>
+<td>두 숫자의 차이가 환율 몫</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="흔한-실수-모음" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="흔한-실수-모음">흔한 실수 모음</h3>
+<ul>
+<li><strong>“환율이 올랐으니 원화가 강해졌다.”</strong> 원/달러 환율이 오르면 1달러를 사는 데 원화가 더 든다는 뜻이므로 원화가 약해진 것입니다.</li>
+<li><strong>“환율이 10% 오르면 원화 가치도 10% 떨어진다.”</strong> 기준이 달라 두 숫자는 다릅니다. 1,300원에서 1,450원으로 11.5% 오르면 원화 가치는 10.3% 떨어집니다.</li>
+<li><strong>“뉴스의 달러 인덱스에는 원화도 들어 있다.”</strong> 흔히 말하는 DXY에는 원화와 위안화가 없습니다. 원화가 들어간 지수를 보려면 연준의 넓은 범위 달러 인덱스를 봅니다.</li>
+<li><strong>“미국 금리가 한국보다 높으면 환율이 반드시 오른다.”</strong> 2018~2020년처럼 금리차가 뒤집혀도 환율이 조용했던 때가 있습니다.</li>
+<li><strong>“환율 1,400원은 외환위기 수준이다.”</strong> 같은 숫자라도 외환보유액, 대외 빚, 경상수지에 따라 뜻이 다릅니다.</li>
+<li><strong>“달러 스마일을 보면 달러가 오를지 알 수 있다.”</strong> 지나간 움직임을 설명하는 틀일 뿐, 지금 곡선의 어디에 있는지는 알려 주지 않습니다.</li>
+</ul>
+</section>
+<section id="친구에게-설명해-보기" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="친구에게-설명해-보기">친구에게 설명해 보기</h3>
+<p>아래 질문에 대해, 경제 뉴스를 잘 보지 않는 친구에게 말하듯 두세 문장으로 답해 봅시다.</p>
+<ol type="1">
+<li>금과의 연결이 끊긴 뒤에도 달러가 세계의 돈으로 남은 이유를 설명하세요.</li>
+<li>미국 연준이 금리를 올리면 한국 사람의 해외 직구 결제 금액이 늘어나는 경로를 설명하세요.</li>
+<li>같은 원화 약세가 우리 집에 좋은 소식이 될 수도 있는 경우를 하나 들어 설명하세요.</li>
+</ol>
+</section>
+</section>
+<section id="sec-ch4-quiz" class="level2" data-number="4.8">
+<h2 data-number="4.8" class="anchored" data-anchor-id="sec-ch4-quiz"><span class="header-section-number">4.8</span> 마무리 퀴즈</h2>
+<section id="ox-문제" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="ox-문제">OX 문제</h3>
+<div class="callout callout-style-default callout-caution no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">주의</span>퀴즈: OX
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>1.</strong> 브레턴우즈 체제에서는 다른 나라 중앙은행이 미국에 달러를 가져가면 금 1온스당 35달러의 비율로 금을 받을 수 있었습니다. ( )</p>
+<p><strong>2.</strong> 원/달러 환율이 1,200원에서 1,300원으로 오르면 원화 강세라고 합니다. ( )</p>
+<p><strong>3.</strong> 뉴스에서 흔히 말하는 달러 인덱스(DXY)는 원화와 위안화를 포함한 26개 통화로 계산합니다. ( )</p>
+<p><strong>4.</strong> 연준이 채권을 대량으로 사들여 시장에 돈을 공급하는 것을 양적완화라고 하고, 이때 연준의 총자산은 늘어납니다. ( )</p>
+</div>
+</div>
+</section>
+<section id="객관식" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="객관식">객관식</h3>
+<div class="callout callout-style-default callout-caution no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">주의</span>퀴즈: 객관식
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>5.</strong> 1달러 = 1,250원일 때 200달러짜리 물건을 사고, 환율이 1,400원이 된 뒤 같은 물건을 다시 샀습니다. 두 번째에 더 낸 원화를 고르세요.</p>
+<p>① 1만 5천 원 ② 2만 5천 원 ③ 3만 원 ④ 4만 원</p>
+<p><strong>6.</strong> 1971년 8월 미국이 달러를 금으로 바꿔 주는 일을 멈춘 사건을 고르세요.</p>
+<p>① 플라자 합의 ② 닉슨 쇼크 ③ 스미스소니언 협정 ④ 브레턴우즈 협정</p>
+<p><strong>7.</strong> 달러 스마일 곡선의 왼쪽 끝(세계가 불안할 때) 달러가 강해지는 이유로 가장 알맞은 것을 고르세요.</p>
+<p>① 미국의 성장률이 다른 나라보다 높아서 ② 위기 때 투자자들이 안전하고 언제든 팔 수 있는 달러 자산으로 몰려서 ③ 미국이 금리를 반드시 올려서 ④ 다른 나라들이 고르게 성장해서</p>
+<p><strong>8.</strong> 신흥국이 달러 강세에 약한 이유로 알맞지 않은 것을 고르세요.</p>
+<p>① 정부와 기업이 달러로 빌린 빚이 많은 경우가 흔해서 ② 미국 금리가 오르면 외국 투자자의 돈이 빠져나가서 ③ 달러로 사는 원유와 곡물 값이 자국 돈으로 올라서 ④ 달러가 강해지면 달러로 적힌 빚의 달러 금액이 줄어들어서</p>
+</div>
+</div>
+</section>
+<section id="그래프와-표-해석" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="그래프와-표-해석">그래프와 표 해석</h3>
+<div class="callout callout-style-default callout-caution no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">주의</span>퀴즈: 그래프와 표 해석
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>9.</strong> <a href="#fig-ch04-krw-usd" class="quarto-xref">그림&nbsp;<span>4.5</span></a>를 보고 답하세요.</p>
+<ol type="1">
+<li><p>1997년 10월 원/달러 환율 월평균은 929원, 1998년 1월은 1,707원이었습니다. 석 달 동안 환율이 몇 % 올랐는지 소수 첫째 자리까지 계산하세요.</p></li>
+<li><p>2007년 10월 915원이던 월평균 환율이 2009년 3월 1,450원이 되었습니다. 이 기간에 원화 1원의 달러 값은 몇 % 변했는지 소수 첫째 자리까지 계산하세요.</p></li>
+</ol>
+<p><strong>10.</strong> <a href="#fig-ch04-rate-gap" class="quarto-xref">그림&nbsp;<span>4.8</span></a>을 보고 답하세요.</p>
+<ol type="1">
+<li><p>미국 금리가 한국보다 가장 많이 높았던 때 두 나라 기준금리와 그 차이를 쓰세요.</p></li>
+<li><p>2018~2020년에 미국 금리가 한국보다 높았는데도 원/달러 환율이 크게 오르지 않은 사실이 무엇을 뜻하는지 한 문장으로 쓰세요.</p></li>
+</ol>
+<p><strong>11.</strong> <a href="#fig-ch04-import-price" class="quarto-xref">그림&nbsp;<span>4.16</span></a>에서 2022년 5월 수입물가 상승률은 원화 기준 36.5%, 계약통화 기준 23.3%였습니다. 두 숫자의 차이를 계산하고, 그 차이가 주로 무엇 때문인지 쓰세요.</p>
+<p><strong>12.</strong> <a href="#fig-ch04-em-2022" class="quarto-xref">그림&nbsp;<span>4.12</span></a>에서 2021년 말부터 2022년 10월 말까지 달러에 비해 가치가 오른 통화 둘을 고르고, 그 이유로 본문에서 든 것을 쓰세요.</p>
+<p><strong>13.</strong> <a href="#fig-ch04-crisis-1997" class="quarto-xref">그림&nbsp;<span>4.11</span></a>에서 한국 외환보유액(금 제외)은 1997년 1월 317억 달러, 1997년 12월 204억 달러였습니다. 이 기간에 몇 % 줄었는지 정수로 계산하세요.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="정답과-해설" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="정답과-해설">정답과 해설</h2>
+<div class="callout callout-style-default callout-caution no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-37-contents" aria-controls="callout-37" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">주의</span>정답 보기
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-37" class="callout-37-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><strong>1.</strong> O. 미국은 다른 나라 중앙은행에 금 1온스당 35달러로 금을 내주기로 약속했고, 1971년 닉슨 쇼크로 이 약속을 멈췄습니다.</p>
+<p><strong>2.</strong> X. 1달러를 사는 데 원화가 더 들게 되었으므로 원화 약세(달러 강세)입니다.</p>
+<p><strong>3.</strong> X. DXY는 유로, 엔, 파운드, 캐나다 달러, 스웨덴 크로나, 스위스 프랑 6개 통화로 계산하고 원화와 위안화는 없습니다. 26개 통화로 계산하는 것은 연준의 넓은 범위 달러 인덱스입니다.</p>
+<p><strong>4.</strong> O. 연준이 채권을 사면 그만큼 연준의 자산이 늘어나므로, 총자산으로 돈을 얼마나 풀었는지 짐작할 수 있습니다.</p>
+<p><strong>5.</strong> ③. <span class="math inline">\(200 \times 1{,}250 = 250{,}000\)</span>원, <span class="math inline">\(200 \times 1{,}400 = 280{,}000\)</span>원이므로 3만 원을 더 냈습니다.</p>
+<p><strong>6.</strong> ②. 플라자 합의는 1985년 달러 강세를 되돌리려는 합의, 스미스소니언 협정은 1971년 12월 환율을 다시 맞춘 합의, 브레턴우즈 협정은 1944년 체제를 만든 합의입니다.</p>
+<p><strong>7.</strong> ②. ①은 오른쪽 끝, ④는 가운데의 설명입니다. ③은 틀린 말로, 2020년 3월에는 연준이 금리를 내렸는데도 달러가 강해졌습니다.</p>
+<p><strong>8.</strong> ④. 달러로 적힌 빚의 달러 금액은 그대로이고, 자국 돈으로 따진 금액이 커집니다.</p>
+<p><strong>9.</strong> (1) <span class="math inline">\((1{,}707 \div 929 - 1) \times 100 \approx 83.7\%\)</span> 올랐습니다. (2) 원화 1원의 달러 값은 환율의 역수이므로 <span class="math inline">\((915 \div 1{,}450 - 1) \times 100 \approx -36.9\%\)</span>, 약 36.9% 떨어졌습니다. 같은 기간 환율 상승률 <span class="math inline">\((1{,}450 \div 915 - 1) \times 100 \approx 58.5\%\)</span>와 크기가 다르다는 점을 확인합니다.</p>
+<p><strong>10.</strong> (1) 2023년 7월부터 2024년 9월까지 미국 5.50%, 한국 3.50%로 차이는 2%p였습니다. (2) 두 나라의 금리차는 환율을 움직이는 여러 힘 가운데 하나일 뿐이어서, 금리차만으로 환율을 맞힐 수는 없다는 뜻입니다.</p>
+<p><strong>11.</strong> <span class="math inline">\(36.5 - 23.3 = 13.2\%\)</span>p입니다. 외국에서 매긴 값보다 원화로 낸 값이 더 많이 오른 것은 주로 원화 약세(원/달러 환율 상승) 때문입니다.</p>
+<p><strong>12.</strong> 멕시코 페소(+3.4%)와 브라질 헤알(+6.3%)입니다. 두 나라 중앙은행이 미국보다 1년 가까이 앞선 2021년부터 기준금리를 크게 올렸고, 원자재 수출국이라 원자재 값이 오를 때 달러 수입도 늘었습니다.</p>
+<p><strong>13.</strong> <span class="math inline">\((204 \div 317 - 1) \times 100 \approx -36\%\)</span>, 약 36% 줄었습니다.</p>
+</div>
+</div>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script>
+// 캡션과 상호참조를 "[그림 1-1]" 형식으로 바꾼다(Quarto 기본은 "그림 1.1:").
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll("figcaption, caption").forEach(function (el) {
+    var n = el.firstChild;
+    while (n && n.nodeType !== 3) n = n.firstChild;   // 첫 글자 노드
+    if (!n) return;
+    n.nodeValue = n.nodeValue.replace(/^\s*(그림|표)[\s ]*(\d+)\.(\d+):\s*/, "[$1 $2-$3] ");
+  });
+  document.querySelectorAll("a.quarto-xref").forEach(function (a) {
+    a.textContent = a.textContent.replace(/(그림|표)[\s ]*(\d+)\.(\d+)/, "[$1 $2-$3]");
+  });
+});
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "복사완료!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "복사완료!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"스크롤 가능한 코드","output":"스크롤 가능한 출력"};
+  </script>
+<nav class="page-navigation" aria-label="페이지">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/03_prices.html" class="pagination-link" aria-label="물가: 월급의 진짜 크기">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">물가: 월급의 진짜 크기</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/05_cycle.html" class="pagination-link" aria-label="경기의 리듬">
+        <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">경기의 리듬</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
