@@ -15,11 +15,8 @@ name: render-book
 #   - 다른 브랜치에 올리기만 하면 돌지 않는다(PR을 열면 그때 돈다).
 on:
   push:
+    # main에 합칠 때만 돈다(12-23 지은이: 작업 브랜치에 올릴 때마다 돌아 Actions 사용량이 쌓임). 작업 중 PDF는 직접 렌더해 확인한다.
     branches: [main]
-    paths:
-      - "book/**"
-      - ".github/workflows/render-book.yml"
-  pull_request:
     paths:
       - "book/**"
       - ".github/workflows/render-book.yml"
