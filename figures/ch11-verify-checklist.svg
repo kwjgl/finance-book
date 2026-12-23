@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" width="640" height="470" role="img">
+<title>AI 글 검증 점검표</title>
+<desc>네 묶음의 점검 항목이 네모 칸과 함께 있습니다. 숫자 대조 네 항목, 출처 확인 두 항목, 지어낸 사실 두 항목, 선을 넘는 말 두 항목입니다.</desc>
+<rect x="0" y="0" width="640" height="470" fill="#ffffff"/>
+<rect x="20" y="8" width="600" height="454" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="40" y="44" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13.5" font-weight="bold" text-anchor="start" fill="#000000">숫자 대조</text>
+<rect x="52" y="65" width="15" height="15" rx="2" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="80" y="78" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#000000">글에 나온 숫자가 모두 숫자 표에 있는가</text>
+<rect x="52" y="91" width="15" height="15" rx="2" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="80" y="104" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#000000">단위(%, %p, 원)가 맞는가</text>
+<rect x="52" y="117" width="15" height="15" rx="2" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="80" y="130" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#000000">오름과 내림의 방향이 맞는가</text>
+<rect x="52" y="143" width="15" height="15" rx="2" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="80" y="156" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#000000">비교 기간(지난주, 지난달, 1년 전)이 맞는가</text>
+<line x1="40" y1="166" x2="600" y2="166" stroke="#d9d9d9" stroke-width="1.0"/>
+<text x="40" y="188" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13.5" font-weight="bold" text-anchor="start" fill="#000000">출처 확인</text>
+<rect x="52" y="209" width="15" height="15" rx="2" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="80" y="222" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#000000">문단마다 자료 기관과 기준 날짜가 있는가</text>
+<rect x="52" y="235" width="15" height="15" rx="2" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="80" y="248" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#000000">표에 없는 기관, 보고서, 기사를 끌어오지 않았는가</text>
+<line x1="40" y1="258" x2="600" y2="258" stroke="#d9d9d9" stroke-width="1.0"/>
+<text x="40" y="280" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13.5" font-weight="bold" text-anchor="start" fill="#000000">지어낸 사실</text>
+<rect x="52" y="301" width="15" height="15" rx="2" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="80" y="314" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#000000">사람 이름, 발언, 인용이 들어 있지 않은가</text>
+<rect x="52" y="327" width="15" height="15" rx="2" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="80" y="340" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#000000">원인을 단정하지 않고 '~때문일 수 있습니다'로 썼는가</text>
+<line x1="40" y1="350" x2="600" y2="350" stroke="#d9d9d9" stroke-width="1.0"/>
+<text x="40" y="372" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13.5" font-weight="bold" text-anchor="start" fill="#000000">선을 넘는 말</text>
+<rect x="52" y="393" width="15" height="15" rx="2" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="80" y="406" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#000000">'오를 것', '내릴 것' 같은 전망이 없는가</text>
+<rect x="52" y="419" width="15" height="15" rx="2" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="80" y="432" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#000000">'사라', '팔라', '지금이 기회' 같은 권유가 없는가</text>
+<line x1="40" y1="442" x2="600" y2="442" stroke="#d9d9d9" stroke-width="1.0"/>
+</svg>

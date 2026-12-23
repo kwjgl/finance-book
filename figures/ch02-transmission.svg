@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 275" width="640" height="275" role="img">
+<title>기준금리가 살림까지 오는 길</title>
+<desc>금융통화위원회가 기준금리를 정하면 하루짜리 콜금리와 CD 같은 단기 시장금리가 먼저 따라 움직이고, 국고채 같은 장기 금리와 은행의 자금조달비용을 거쳐 예금금리와 대출금리가 바뀝니다. 그 뒤 소비, 투자, 집값을 거쳐 몇 분기에 걸쳐 물가에 닿습니다.</desc>
+<rect x="0" y="0" width="640" height="275" fill="#ffffff"/>
+<rect x="20" y="40" width="180" height="70" rx="8" fill="#d9d9d9" stroke="#000000" stroke-width="1.4"/>
+<text x="110.0" y="71.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000000">기준금리 결정</text>
+<text x="110.0" y="90.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">금융통화위원회</text>
+<text x="110.0" y="105.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">연 8회 회의</text>
+<rect x="230" y="40" width="180" height="70" rx="8" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="320.0" y="71.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000000">단기 시장금리</text>
+<text x="320.0" y="90.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">콜금리, CD 91일</text>
+<text x="320.0" y="105.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">며칠 안에 따라감</text>
+<rect x="440" y="40" width="180" height="70" rx="8" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="530.0" y="71.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000000">장기 시장금리</text>
+<text x="530.0" y="90.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">국고채, 은행채</text>
+<text x="530.0" y="105.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">앞날 예상이 먼저 반영</text>
+<rect x="20" y="190" width="180" height="70" rx="8" fill="#ffffff" stroke="#000000" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="110.0" y="221.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000000">물가</text>
+<text x="110.0" y="240.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">몇 분기에서</text>
+<text x="110.0" y="255.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">1~2년에 걸쳐</text>
+<rect x="230" y="190" width="180" height="70" rx="8" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="320.0" y="221.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000000">소비, 투자, 집값</text>
+<text x="320.0" y="240.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">이자 부담과</text>
+<text x="320.0" y="255.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">저축 유인이 바뀜</text>
+<rect x="440" y="190" width="180" height="70" rx="8" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="530.0" y="221.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000000">예금, 대출 금리</text>
+<text x="530.0" y="240.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">지표금리(COFIX 등)</text>
+<text x="530.0" y="255.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">+ 가산금리</text>
+<line x1="204" y1="75" x2="219" y2="75" stroke="#000000" stroke-width="1.6"/>
+<polygon points="226,75 217,70 217,80" fill="#000000"/>
+<line x1="414" y1="75" x2="429" y2="75" stroke="#000000" stroke-width="1.6"/>
+<polygon points="436,75 427,70 427,80" fill="#000000"/>
+<line x1="530.0" y1="114" x2="530.0" y2="179" stroke="#000000" stroke-width="1.6"/>
+<polygon points="530.0,186 525.0,177 535.0,177" fill="#000000"/>
+<line x1="436" y1="225" x2="421" y2="225" stroke="#000000" stroke-width="1.6"/>
+<polygon points="414,225 423,220 423,230" fill="#000000"/>
+<line x1="226" y1="225" x2="211" y2="225" stroke="#000000" stroke-width="1.6"/>
+<polygon points="204,225 213,220 213,230" fill="#000000"/>
+<text x="520.0" y="155" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="end" fill="#4d4d4d">은행이 돈을 구하는 비용에 반영</text>
+</svg>

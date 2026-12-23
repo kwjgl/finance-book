@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img">
+<title>현우의 월급이 가는 곳</title>
+<desc>세전 월급 405만 원에서 세금과 4대 보험 65만 원이 빠지고 실수령 340만 원이 생활비, 대출 이자, 저축, 기타로 나뉘는 그림</desc>
+<rect x="0" y="0" width="640" height="400" fill="#ffffff"/>
+<text x="65" y="30" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">회사에서</text>
+<text x="225" y="30" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">공제 뒤</text>
+<text x="385" y="30" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">쓰는 곳</text>
+<rect x="30" y="45" width="70" height="303.75" rx="0" fill="#999999" stroke="#000000" stroke-width="1.2"/>
+<text x="65" y="188.875" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#ffffff">세전</text>
+<text x="65" y="208.875" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#ffffff">405</text>
+<rect x="190" y="45" width="70" height="48.75" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="225" y="74.375" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#000000">공제 65</text>
+<rect x="190" y="101.75" width="70" height="255.0" rx="0" fill="#d9d9d9" stroke="#000000" stroke-width="1.2"/>
+<text x="225" y="221.25" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">실수령</text>
+<text x="225" y="241.25" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">340</text>
+<path d="M100,45 L190,45 L190,93.75 L100,93.75 Z" fill="#d9d9d9" stroke="None" stroke-width="1.0" stroke-linejoin="round"/>
+<path d="M100,93.75 L190,101.75 L190,356.75 L100,348.75 Z" fill="#d9d9d9" stroke="None" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="270" y="74.375" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#000000">세금과 4대 보험 → 정부</text>
+<path d="M260,101.75 L350,101.75 L350,214.25 L260,214.25 Z" fill="#d9d9d9" stroke="None" stroke-width="1.0" stroke-linejoin="round"/>
+<rect x="350" y="101.75" width="70" height="112.5" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="430" y="155.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#000000">생활비 150</text>
+<text x="430" y="172.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4d4d4d">→ 기업(가게, 식당, 회사)</text>
+<path d="M260,214.25 L350,218.25 L350,240.75 L260,236.75 Z" fill="#d9d9d9" stroke="None" stroke-width="1.0" stroke-linejoin="round"/>
+<rect x="350" y="218.25" width="70" height="22.5" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="430" y="233.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">대출 이자 30  → 은행</text>
+<path d="M260,236.75 L350,244.75 L350,334.75 L260,326.75 Z" fill="#d9d9d9" stroke="None" stroke-width="1.0" stroke-linejoin="round"/>
+<rect x="350" y="244.75" width="70" height="90.0" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="430" y="286.75" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#000000">저축 120</text>
+<text x="430" y="303.75" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4d4d4d">→ 은행 → 돈이 필요한 기업과 가계</text>
+<path d="M260,326.75 L350,338.75 L350,368.75 L260,356.75 Z" fill="#d9d9d9" stroke="None" stroke-width="1.0" stroke-linejoin="round"/>
+<rect x="350" y="338.75" width="70" height="30.0" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="430" y="350.75" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#000000">기타 40</text>
+<text x="430" y="367.75" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4d4d4d">→ 통신, 보험, 경조사</text>
+<text x="30" y="392" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#4d4d4d">단위: 만 원, 한 달. 모두 가상의 숫자</text>
+</svg>

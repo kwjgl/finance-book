@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img">
+<title>파동 안의 파동</title>
+<desc>왼쪽: 작게 그린 큰 파동 1~5와 A~C. 1파를 점선 네모로 둘렀습니다. 오른쪽: 그 1파를 크게 늘려 보면 그 안에 i, ii, iii, iv, v의 작은 다섯 파동이 있습니다.</desc>
+<rect x="0" y="0" width="640" height="300" fill="#ffffff"/>
+<path d="M 26.8 233.4 L 60.4 199.8 L 79.3 215.8 L 131.8 158.6 L 150.7 178.8 L 186.4 141.0" fill="none" stroke="#000000" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M 186.4 141.0 L 211.6 174.6 L 229.2 162.0 L 262.0 208.2" fill="none" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="5 3"/>
+<text x="60.4" y="192.8" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">1</text>
+<text x="79.3" y="230.76" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">2</text>
+<text x="131.8" y="151.64" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">3</text>
+<text x="150.7" y="193.8" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">4</text>
+<text x="186.4" y="134.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">5</text>
+<text x="211.6" y="189.6" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">A</text>
+<text x="229.23999999999998" y="155.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">B</text>
+<text x="262.0" y="223.2" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">C</text>
+<rect x="20.8" y="181.8" width="47.599999999999994" height="59.599999999999966" rx="0" fill="none" stroke="#4d4d4d" stroke-width="1.0" stroke-dasharray="4 3"/>
+<text x="140" y="270" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">큰 파동(몇 년)</text>
+<line x1="70.4" y1="241.39999999999998" x2="301.0045808450712" y2="249.74679880163137" stroke="#4d4d4d" stroke-width="1.1" stroke-dasharray="4 3"/>
+<polygon points="308.0,250.0 299.2,244.7 298.8,254.7" fill="#4d4d4d"/>
+<path d="M 320.0 250.0 L 380.0 180.0 L 410.0 210.0 L 500.0 90.0 L 530.0 120.0 L 610.0 40.0" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="320" cy="250" r="3.2" fill="#000000"/>
+<circle cx="380" cy="180" r="3.2" fill="#000000"/>
+<text x="380" y="170" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">i</text>
+<circle cx="410" cy="210" r="3.2" fill="#000000"/>
+<text x="410" y="230" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">ii</text>
+<circle cx="500" cy="90" r="3.2" fill="#000000"/>
+<text x="500" y="80" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">iii</text>
+<circle cx="530" cy="120" r="3.2" fill="#000000"/>
+<text x="530" y="140" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">iv</text>
+<circle cx="610" cy="40" r="3.2" fill="#000000"/>
+<text x="610" y="30" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">v</text>
+<text x="470" y="280" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">그 1파 하나를 늘려 보면(몇 달)</text>
+</svg>

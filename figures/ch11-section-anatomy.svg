@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 362" width="640" height="362" role="img">
+<title>한 꼭지의 구성</title>
+<desc>한 꼭지는 위에서부터 질문형 제목, 숫자 세 개, 그래프, 해설 세 문장, 우리 집에 주는 뜻 한 줄, 용어 주석과 출처로 구성됩니다. 오른쪽에는 각 칸을 만드는 손이 프로그램, AI 초안과 사람 확인, 사람으로 적혀 있습니다.</desc>
+<rect x="0" y="0" width="640" height="362" fill="#ffffff"/>
+<rect x="30" y="14" width="420" height="40" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="44" y="39.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#000000">질문형 제목</text>
+<text x="190" y="39.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4d4d4d">이번 주 대출 금리는 왜 올랐나</text>
+<line x1="458" y1="34.0" x2="478" y2="34.0" stroke="#999999" stroke-width="1.0" stroke-dasharray="3 3"/>
+<rect x="480" y="21.0" width="132" height="26" rx="13" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="546.0" y="38.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">사람이 정함</text>
+<rect x="30" y="64" width="420" height="40" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="44" y="89.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#000000">숫자 세 개</text>
+<text x="190" y="89.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4d4d4d">이번 주 | 지난주 | 4주 전</text>
+<line x1="458" y1="84.0" x2="478" y2="84.0" stroke="#999999" stroke-width="1.0" stroke-dasharray="3 3"/>
+<rect x="480" y="71.0" width="132" height="26" rx="13" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="546.0" y="88.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#000000">프로그램</text>
+<rect x="30" y="114" width="420" height="74" rx="6" fill="#f2f2f2" stroke="#000000" stroke-width="1.2"/>
+<text x="44" y="156.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#000000">그래프 한 장</text>
+<text x="190" y="156.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4d4d4d">매주 같은 양식, 같은 기간</text>
+<line x1="458" y1="151.0" x2="478" y2="151.0" stroke="#999999" stroke-width="1.0" stroke-dasharray="3 3"/>
+<rect x="480" y="138.0" width="132" height="26" rx="13" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="546.0" y="155.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#000000">프로그램</text>
+<rect x="30" y="198" width="420" height="52" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="44" y="229.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#000000">해설 세 문장</text>
+<text x="190" y="229.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4d4d4d">무엇이 바뀌었나, 왜, 얼마나</text>
+<line x1="458" y1="224.0" x2="478" y2="224.0" stroke="#999999" stroke-width="1.0" stroke-dasharray="3 3"/>
+<rect x="480" y="211.0" width="132" height="26" rx="13" fill="#d9d9d9" stroke="#000000" stroke-width="1.4"/>
+<text x="546.0" y="228.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#000000">AI 초안 → 사람 확인</text>
+<rect x="30" y="260" width="420" height="40" rx="6" fill="#d9d9d9" stroke="#000000" stroke-width="1.2"/>
+<text x="44" y="285.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#000000">우리 집에 주는 뜻</text>
+<text x="190" y="285.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4d4d4d">우리 대출 이자는 한 달 얼마?</text>
+<line x1="458" y1="280.0" x2="478" y2="280.0" stroke="#999999" stroke-width="1.0" stroke-dasharray="3 3"/>
+<rect x="480" y="267.0" width="132" height="26" rx="13" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="546.0" y="284.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">사람</text>
+<rect x="30" y="310" width="420" height="40" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="44" y="335.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#000000">용어 주석과 출처</text>
+<text x="190" y="335.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4d4d4d">가산금리: 은행이 더하는 금리 | 자료: ECOS</text>
+<line x1="458" y1="330.0" x2="478" y2="330.0" stroke="#999999" stroke-width="1.0" stroke-dasharray="3 3"/>
+<rect x="480" y="317.0" width="132" height="26" rx="13" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="546.0" y="334.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#000000">프로그램</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 226" width="640" height="226" role="img">
+<title>자료에서 PDF까지</title>
+<desc>자료 받기, 계산과 그래프, AI 해설 초안, 사람 검증, PDF로 묶기의 다섯 단계가 왼쪽에서 오른쪽으로 이어집니다. 검증에서 틀린 곳이 나오면 해설 초안으로 돌아가 고칩니다. 칸 아래에는 맡는 손과 예약 시각의 예가 있습니다.</desc>
+<rect x="0" y="0" width="640" height="226" fill="#ffffff"/>
+<rect x="20.0" y="44" width="104" height="86" rx="8" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="72.0" y="75.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">자료 받기</text>
+<text x="72.0" y="93.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">ECOS, FRED</text>
+<text x="72.0" y="108.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">공개 통계</text>
+<text x="72.0" y="152" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#000000">프로그램</text>
+<line x1="127.0" y1="87.0" x2="134.0" y2="87.0" stroke="#000000" stroke-width="1.6"/>
+<polygon points="141.0,87.0 132.0,82.0 132.0,92.0" fill="#000000"/>
+<rect x="144.0" y="44" width="104" height="86" rx="8" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="196.0" y="75.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">계산과 그래프</text>
+<text x="196.0" y="93.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">변화량, 판정</text>
+<text x="196.0" y="108.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">같은 양식</text>
+<text x="196.0" y="152" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#000000">프로그램</text>
+<line x1="251.0" y1="87.0" x2="258.0" y2="87.0" stroke="#000000" stroke-width="1.6"/>
+<polygon points="265.0,87.0 256.0,82.0 256.0,92.0" fill="#000000"/>
+<rect x="268.0" y="44" width="104" height="86" rx="8" fill="#d9d9d9" stroke="#000000" stroke-width="1.4"/>
+<text x="320.0" y="75.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">해설 초안</text>
+<text x="320.0" y="93.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">지시문 +</text>
+<text x="320.0" y="108.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">숫자 표</text>
+<text x="320.0" y="152" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#000000">대화형 AI</text>
+<line x1="375.0" y1="87.0" x2="382.0" y2="87.0" stroke="#000000" stroke-width="1.6"/>
+<polygon points="389.0,87.0 380.0,82.0 380.0,92.0" fill="#000000"/>
+<rect x="392.0" y="44" width="104" height="86" rx="8" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<text x="444.0" y="75.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">검증</text>
+<text x="444.0" y="93.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">숫자 대조</text>
+<text x="444.0" y="108.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">출처 확인</text>
+<text x="444.0" y="152" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#000000">사람</text>
+<line x1="499.0" y1="87.0" x2="506.0" y2="87.0" stroke="#000000" stroke-width="1.6"/>
+<polygon points="513.0,87.0 504.0,82.0 504.0,92.0" fill="#000000"/>
+<rect x="516.0" y="44" width="104" height="86" rx="8" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="568.0" y="75.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">PDF로 묶기</text>
+<text x="568.0" y="93.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">첫 장 +</text>
+<text x="568.0" y="108.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">여섯 꼭지</text>
+<text x="568.0" y="152" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#000000">프로그램</text>
+<path d="M 444.0 44 L 444.0 22 L 320.0 22 L 320.0 35" fill="none" stroke="#4d4d4d" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<line x1="320.0" y1="30" x2="320.0" y2="35.0" stroke="#4d4d4d" stroke-width="1.2"/>
+<polygon points="320.0,43.0 325.0,33.0 315.0,33.0" fill="#4d4d4d"/>
+<text x="382.0" y="16" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">틀린 곳이 있으면 고쳐 쓰기</text>
+<line x1="30" y1="186" x2="610" y2="186" stroke="#d9d9d9" stroke-width="1.0"/>
+<text x="30" y="210" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4d4d4d">예약 실행의 예: 금요일 밤 자료 받기와 그래프 → 토요일 7시 해설 초안과 PDF → 토요일 9시 검증하며 읽기</text>
+</svg>

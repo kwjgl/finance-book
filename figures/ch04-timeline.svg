@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img">
+<title>달러 역사 연표</title>
+<desc>1944년 브레턴우즈 협정부터 1971년 닉슨 쇼크, 1973년 변동환율제, 1974년 무렵 오일 달러, 1985년 플라자 합의, 1997년 아시아 외환위기, 1999년 유로 출범, 2008년 금융위기, 2020년 코로나 충격, 2022년 연준의 급한 금리 인상까지를 가로 연표로 정리한 그림</desc>
+<rect x="0" y="0" width="640" height="300" fill="#ffffff"/>
+<rect x="55.77777777777778" y="161" width="174.0" height="18" rx="0" fill="#d9d9d9"/>
+<rect x="242.66666666666666" y="161" width="367.33333333333337" height="18" rx="0" fill="#ffffff" stroke="#999999" stroke-width="0.8"/>
+<text x="142.77777777777777" y="174.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">금에 묶인 달러(고정환율)</text>
+<text x="468.2222222222222" y="174.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">금에서 풀린 달러(변동환율)</text>
+<line x1="30" y1="179" x2="610" y2="179" stroke="#000000" stroke-width="1.2"/>
+<line x1="30.0" y1="179" x2="30.0" y2="185" stroke="#000000" stroke-width="1"/>
+<text x="30.0" y="199" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">1940</text>
+<line x1="94.44444444444444" y1="179" x2="94.44444444444444" y2="185" stroke="#000000" stroke-width="1"/>
+<text x="94.44444444444444" y="199" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">1950</text>
+<line x1="158.88888888888889" y1="179" x2="158.88888888888889" y2="185" stroke="#000000" stroke-width="1"/>
+<text x="158.88888888888889" y="199" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">1960</text>
+<line x1="223.33333333333334" y1="179" x2="223.33333333333334" y2="185" stroke="#000000" stroke-width="1"/>
+<text x="223.33333333333334" y="199" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">1970</text>
+<line x1="287.77777777777777" y1="179" x2="287.77777777777777" y2="185" stroke="#000000" stroke-width="1"/>
+<text x="287.77777777777777" y="199" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">1980</text>
+<line x1="352.22222222222223" y1="179" x2="352.22222222222223" y2="185" stroke="#000000" stroke-width="1"/>
+<text x="352.22222222222223" y="199" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">1990</text>
+<line x1="416.6666666666667" y1="179" x2="416.6666666666667" y2="185" stroke="#000000" stroke-width="1"/>
+<text x="416.6666666666667" y="199" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">2000</text>
+<line x1="481.1111111111111" y1="179" x2="481.1111111111111" y2="185" stroke="#000000" stroke-width="1"/>
+<text x="481.1111111111111" y="199" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">2010</text>
+<line x1="545.5555555555555" y1="179" x2="545.5555555555555" y2="185" stroke="#000000" stroke-width="1"/>
+<text x="545.5555555555555" y="199" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">2020</text>
+<line x1="610.0" y1="179" x2="610.0" y2="185" stroke="#000000" stroke-width="1"/>
+<text x="610.0" y="199" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">2030</text>
+<line x1="55.77777777777778" y1="161" x2="55.77777777777778" y2="103" stroke="#4d4d4d" stroke-width="0.9"/>
+<circle cx="55.77777777777778" cy="161" r="3.2" fill="#000000"/>
+<text x="70" y="85" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">1944 브레턴우즈 협정</text>
+<text x="70" y="99" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">금 1온스 = 35달러</text>
+<line x1="229.77777777777777" y1="161" x2="229.77777777777777" y2="135" stroke="#4d4d4d" stroke-width="0.9"/>
+<circle cx="229.77777777777777" cy="161" r="3.2" fill="#000000"/>
+<text x="229.77777777777777" y="117" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">1971 닉슨 쇼크</text>
+<text x="229.77777777777777" y="131" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">달러와 금 교환 중지</text>
+<line x1="242.66666666666666" y1="185" x2="242.66666666666666" y2="256" stroke="#4d4d4d" stroke-width="0.9"/>
+<text x="236.66666666666666" y="240" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="end" fill="#000000">1973 변동환율제</text>
+<text x="236.66666666666666" y="254" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#4d4d4d">환율을 시장이 정함</text>
+<line x1="249.11111111111111" y1="185" x2="249.11111111111111" y2="256" stroke="#4d4d4d" stroke-width="0.9"/>
+<text x="255.11111111111111" y="240" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="start" fill="#000000">1974 무렵 오일 달러</text>
+<text x="255.11111111111111" y="254" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#4d4d4d">석유 대금은 달러로</text>
+<line x1="320.0" y1="161" x2="320.0" y2="71" stroke="#4d4d4d" stroke-width="0.9"/>
+<circle cx="320.0" cy="161" r="3.2" fill="#000000"/>
+<text x="320.0" y="53" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">1985 플라자 합의</text>
+<text x="320.0" y="67" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">달러 강세 되돌리기</text>
+<line x1="397.3333333333333" y1="185" x2="397.3333333333333" y2="256" stroke="#4d4d4d" stroke-width="0.9"/>
+<text x="397.3333333333333" y="270" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">1997 아시아 외환위기</text>
+<text x="397.3333333333333" y="284" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">한국 자유변동환율제</text>
+<line x1="410.22222222222223" y1="161" x2="410.22222222222223" y2="135" stroke="#4d4d4d" stroke-width="0.9"/>
+<circle cx="410.22222222222223" cy="161" r="3.2" fill="#000000"/>
+<text x="410.22222222222223" y="117" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">1999 유로 출범</text>
+<line x1="468.22222222222223" y1="185" x2="468.22222222222223" y2="226" stroke="#4d4d4d" stroke-width="0.9"/>
+<text x="468.22222222222223" y="240" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">2008 세계 금융위기</text>
+<text x="468.22222222222223" y="254" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">한미 통화스와프</text>
+<line x1="545.5555555555555" y1="161" x2="545.5555555555555" y2="103" stroke="#4d4d4d" stroke-width="0.9"/>
+<circle cx="545.5555555555555" cy="161" r="3.2" fill="#000000"/>
+<text x="545.5555555555555" y="85" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">2020 코로나 충격</text>
+<text x="545.5555555555555" y="99" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">통화스와프 다시</text>
+<line x1="558.4444444444445" y1="185" x2="558.4444444444445" y2="256" stroke="#4d4d4d" stroke-width="0.9"/>
+<text x="558.4444444444445" y="270" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000000">2022 연준 급한 인상</text>
+<text x="558.4444444444445" y="284" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">달러 초강세</text>
+</svg>

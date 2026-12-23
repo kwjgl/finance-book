@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img">
+<title>우리 집 재무상태표</title>
+<desc>현우와 수아의 재무상태표(가상). 왼쪽 자산은 전세보증금 3억 원, 예금과 적금 4천만 원, 축의금 2천만 원, 퇴직연금 3,300만 원, 입출금 통장 300만 원으로 합계 3억 9,600만 원입니다. 오른쪽 부채는 전세자금대출 1억 8천만 원과 다음 달 카드 대금 150만 원으로 합계 1억 8,150만 원이고, 그 아래 순자산은 2억 1,450만 원입니다. 높이는 금액에 대략 비례합니다.</desc>
+<rect x="0" y="0" width="640" height="400" fill="#ffffff"/>
+<text x="170.0" y="30" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#000000">자산: 가진 것</text>
+<text x="470.0" y="30" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#000000">부채와 순자산: 갚을 것과 내 몫</text>
+<text x="170.0" y="48" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4d4d4d">3억 9,600만 원</text>
+<text x="470.0" y="48" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4d4d4d">3억 9,600만 원</text>
+<rect x="40" y="58" width="260" height="193.4949494949495" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="52" y="159.74747474747477" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#000000">전세보증금</text>
+<text x="288" y="159.74747474747477" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#4d4d4d">3억 원</text>
+<rect x="40" y="251.4949494949495" width="260" height="30.505050505050505" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="52" y="271.74747474747477" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#000000">예금과 적금</text>
+<text x="288" y="271.74747474747477" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#4d4d4d">4,000만 원</text>
+<rect x="40" y="282.0" width="260" height="26" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="52" y="300.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#000000">퇴직연금</text>
+<text x="288" y="300.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#4d4d4d">3,300만 원(바로 못 꺼냄)</text>
+<rect x="40" y="308.0" width="260" height="26" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="52" y="326.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#000000">축의금</text>
+<text x="288" y="326.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#4d4d4d">2,000만 원</text>
+<rect x="40" y="334.0" width="260" height="26" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="52" y="352.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#000000">입출금 통장</text>
+<text x="288" y="352.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#4d4d4d">300만 원</text>
+<rect x="340" y="58" width="260" height="112.41666666666666" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="352" y="119.20833333333333" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#000000">전세자금대출</text>
+<text x="588" y="119.20833333333333" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#4d4d4d">1억 8,000만 원</text>
+<rect x="340" y="170.41666666666666" width="260" height="26" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="352" y="188.41666666666666" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#000000">카드 대금</text>
+<text x="588" y="188.41666666666666" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#4d4d4d">150만 원</text>
+<rect x="340" y="196.41666666666666" width="260" height="163.58333333333331" rx="0" fill="#d9d9d9" stroke="#000000" stroke-width="1.8"/>
+<text x="352" y="283.2083333333333" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#000000">순자산</text>
+<text x="588" y="283.2083333333333" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#4d4d4d">2억 1,450만 원</text>
+<text x="52" y="382" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4d4d4d">높이는 금액에 대략 비례(작은 칸은 넓혀 그림)</text>
+<text x="352" y="382" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="start" fill="#000000">순자산 = 자산 - 부채</text>
+<text x="620" y="392" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#4d4d4d">숫자는 가상의 예</text>
+</svg>

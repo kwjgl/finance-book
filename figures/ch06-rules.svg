@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330" role="img">
+<title>분위기에 흔들리지 않는 우리 집 원칙</title>
+<desc>맨 위 점선 상자: 단톡방 메시지 '지금 안 사면 늦는다'. 그 아래 하루 기다리기 상자를 거쳐, 세 질문 상자(미리 정한 규칙 안의 일인가, 비상금을 건드리지 않는가, 나눠 담는가)로 이어지고, 맨 아래 상자에 셋 다 예일 때만 정해 둔 만큼 한다고 적혀 있습니다.</desc>
+<rect x="0" y="0" width="640" height="330" fill="#ffffff"/>
+<rect x="170" y="12" width="300" height="46" rx="7" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="320.0" y="30.68" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">단톡방: "지금 안 사면 늦는다"</text>
+<text x="320.0" y="48.68" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">마음이 급해지는 순간</text>
+<line x1="320" y1="58" x2="320.0" y2="77.0" stroke="#000000" stroke-width="1.5"/>
+<polygon points="320.0,84.0 325.0,75.0 315.0,75.0" fill="#000000"/>
+<rect x="200" y="86" width="240" height="40" rx="7" fill="#d9d9d9" stroke="#000000" stroke-width="1.3"/>
+<text x="320.0" y="110.68" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">하루 기다리고, 둘이 함께 봅니다</text>
+<line x1="320" y1="126" x2="121.90566574312247" y2="158.85467007187236" stroke="#000000" stroke-width="1.2"/>
+<polygon points="115.0,160.0 124.7,163.5 123.1,153.6" fill="#000000"/>
+<rect x="20" y="162" width="190" height="76" rx="7" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="115" y="186" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">① 미리 정한 규칙</text>
+<text x="115" y="204" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">안에 있는 일인가?</text>
+<text x="115" y="224" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">(무엇을, 얼마나, 언제)</text>
+<line x1="115" y1="238" x2="313.07377255106127" y2="266.9864057391797" stroke="#000000" stroke-width="1.2"/>
+<polygon points="320.0,268.0 311.8,261.7 310.4,271.6" fill="#000000"/>
+<line x1="320" y1="126" x2="320.0" y2="153.0" stroke="#000000" stroke-width="1.2"/>
+<polygon points="320.0,160.0 325.0,151.0 315.0,151.0" fill="#000000"/>
+<rect x="225" y="162" width="190" height="76" rx="7" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="320" y="186" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">② 비상금은</text>
+<text x="320" y="204" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">그대로 남는가?</text>
+<text x="320" y="224" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">(생활비 몇 달 치)</text>
+<line x1="320" y1="238" x2="320.0" y2="261.0" stroke="#000000" stroke-width="1.2"/>
+<polygon points="320.0,268.0 325.0,259.0 315.0,259.0" fill="#000000"/>
+<line x1="320" y1="126" x2="518.0943342568776" y2="158.85467007187236" stroke="#000000" stroke-width="1.2"/>
+<polygon points="525.0,160.0 516.9,153.6 515.3,163.5" fill="#000000"/>
+<rect x="430" y="162" width="190" height="76" rx="7" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="525" y="186" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">③ 한 번에가 아니라</text>
+<text x="525" y="204" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">나눠 담는가?</text>
+<text x="525" y="224" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">(시기와 종류를 나눔)</text>
+<line x1="525" y1="238" x2="326.92622744893873" y2="266.9864057391797" stroke="#000000" stroke-width="1.2"/>
+<polygon points="320.0,268.0 329.6,271.6 328.2,261.7" fill="#000000"/>
+<rect x="130" y="270" width="380" height="48" rx="7" fill="#ffffff" stroke="#000000" stroke-width="2.0"/>
+<text x="320.0" y="289.68" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000000">셋 다 "예"일 때만, 정해 둔 만큼</text>
+<text x="320.0" y="307.68" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">하나라도 "아니요"이면 이번에는 넘깁니다</text>
+</svg>

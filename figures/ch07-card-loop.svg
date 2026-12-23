@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img">
+<title>카드 대란의 고리</title>
+<desc>1999년 규제 완화에서 출발해 카드 발급 급증, 현금서비스로 생활비, 다른 카드로 돌려막기, 연체 증가와 한도 축소, 신용불량자 증가와 소비 감소로 이어지는 흐름</desc>
+<rect x="0" y="0" width="640" height="320" fill="#ffffff"/>
+<rect x="14" y="22" width="180" height="62" rx="7" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="104.0" y="48.75" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">1999년 규제 완화</text>
+<text x="104.0" y="66.25" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.0" font-weight="normal" text-anchor="middle" fill="#4d4d4d">현금서비스 한도 폐지 등</text>
+<rect x="230" y="22" width="180" height="62" rx="7" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="320.0" y="48.75" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">카드 발급 급증</text>
+<text x="320.0" y="66.25" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.0" font-weight="normal" text-anchor="middle" fill="#4d4d4d">소득 확인 없이도</text>
+<rect x="446" y="22" width="180" height="62" rx="7" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="536.0" y="48.75" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">현금서비스로 생활비</text>
+<text x="536.0" y="66.25" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.0" font-weight="normal" text-anchor="middle" fill="#4d4d4d">카드가 대출 수단이 됨</text>
+<rect x="446" y="130" width="180" height="62" rx="7" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="536.0" y="156.75" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">다른 카드로 돌려막기</text>
+<text x="536.0" y="174.25" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.0" font-weight="normal" text-anchor="middle" fill="#4d4d4d">빚으로 빚을 갚음</text>
+<rect x="446" y="238" width="180" height="62" rx="7" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="536.0" y="264.75" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">연체 늘고 한도 축소</text>
+<text x="536.0" y="282.25" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.0" font-weight="normal" text-anchor="middle" fill="#4d4d4d">2002년부터 규제 강화</text>
+<rect x="230" y="238" width="180" height="62" rx="7" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="320.0" y="264.75" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">돌려막기 끊김</text>
+<text x="320.0" y="282.25" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.0" font-weight="normal" text-anchor="middle" fill="#4d4d4d">한 장이 막히면 모두 막힘</text>
+<rect x="14" y="238" width="180" height="62" rx="7" fill="#d9d9d9" stroke="#000000" stroke-width="1.3"/>
+<text x="104.0" y="264.75" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">신용불량자 급증</text>
+<text x="104.0" y="282.25" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.0" font-weight="normal" text-anchor="middle" fill="#4d4d4d">2003년 말 372만 명</text>
+<line x1="198" y1="53" x2="219.0" y2="53.0" stroke="#000000" stroke-width="1.5"/>
+<polygon points="226.0,53.0 217.0,48.0 217.0,58.0" fill="#000000"/>
+<line x1="414" y1="53" x2="435.0" y2="53.0" stroke="#000000" stroke-width="1.5"/>
+<polygon points="442.0,53.0 433.0,48.0 433.0,58.0" fill="#000000"/>
+<line x1="536" y1="88" x2="536.0" y2="119.0" stroke="#000000" stroke-width="1.5"/>
+<polygon points="536.0,126.0 541.0,117.0 531.0,117.0" fill="#000000"/>
+<line x1="536" y1="196" x2="536.0" y2="227.0" stroke="#000000" stroke-width="1.5"/>
+<polygon points="536.0,234.0 541.0,225.0 531.0,225.0" fill="#000000"/>
+<line x1="442" y1="269" x2="421.0" y2="269.0" stroke="#000000" stroke-width="1.5"/>
+<polygon points="414.0,269.0 423.0,274.0 423.0,264.0" fill="#000000"/>
+<line x1="226" y1="269" x2="205.0" y2="269.0" stroke="#000000" stroke-width="1.5"/>
+<polygon points="198.0,269.0 207.0,274.0 207.0,264.0" fill="#000000"/>
+<rect x="14" y="130" width="180" height="62" rx="7" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="104.0" y="156.75" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">소비 감소</text>
+<text x="104.0" y="174.25" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.0" font-weight="normal" text-anchor="middle" fill="#4d4d4d">2003~2004년 민간소비 감소</text>
+<line x1="104" y1="234" x2="104.0" y2="203.0" stroke="#000000" stroke-width="1.5"/>
+<polygon points="104.0,196.0 99.0,205.0 109.0,205.0" fill="#000000"/>
+</svg>

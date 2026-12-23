@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 345" width="640" height="345" role="img">
+<title>리딩방이 돈을 버는 순서</title>
+<desc>금융감독원 소비자경보에 나온 불법 리딩방 수법을 네 단계로 정리했습니다. 무료 단체방 초대, 수익 인증과 사칭으로 믿음 쌓기, 유료 회원이나 앱 설치와 입금 유도, 출금 거부와 연락 끊기. 단계가 내려갈수록 남는 사람은 줄고 한 사람이 잃는 돈은 커집니다.</desc>
+<rect x="0" y="0" width="640" height="345" fill="#ffffff"/>
+<rect x="20.0" y="20" width="600" height="58" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="320.0" y="44" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000000">1. 미끼</text>
+<text x="320.0" y="64" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#000000">문자, SNS 광고, 링크로 무료 단체방 초대</text>
+<line x1="320.0" y1="80" x2="320.0" y2="89" stroke="#000000" stroke-width="1.3"/>
+<polygon points="320.0,96 315.0,87 325.0,87" fill="#000000"/>
+<rect x="70.0" y="98" width="500" height="58" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="320.0" y="122" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000000">2. 믿음 쌓기</text>
+<text x="320.0" y="142" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#000000">수익 인증 사진, 유명인이나 증권사 직원 사칭</text>
+<line x1="320.0" y1="158" x2="320.0" y2="167" stroke="#000000" stroke-width="1.3"/>
+<polygon points="320.0,174 315.0,165 325.0,165" fill="#000000"/>
+<rect x="120.0" y="176" width="400" height="58" rx="6" fill="#d9d9d9" stroke="#000000" stroke-width="1.3"/>
+<text x="320.0" y="200" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000000">3. 돈 받기</text>
+<text x="320.0" y="220" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#000000">유료 회원 가입, 앱 설치, 개인 계좌로 입금 요구</text>
+<line x1="320.0" y1="236" x2="320.0" y2="245" stroke="#000000" stroke-width="1.3"/>
+<polygon points="320.0,252 315.0,243 325.0,243" fill="#000000"/>
+<rect x="170.0" y="254" width="300" height="58" rx="6" fill="#999999" stroke="#000000" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="320.0" y="278" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000000">4. 사라지기</text>
+<text x="320.0" y="298" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#000000">출금 거부, 추가 수수료 요구, 연락 끊기</text>
+<text x="320.0" y="338" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">초반에는 실제로 작은 수익을 내 주어 경계심을 풀기도 합니다</text>
+</svg>

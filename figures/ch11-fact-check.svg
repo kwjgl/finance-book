@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 356" width="640" height="356" role="img">
+<title>AI 해설과 원자료 대조</title>
+<desc>왼쪽은 AI가 쓴 해설 네 문장, 가운데는 판정, 오른쪽은 원자료 표입니다. 첫 문장은 맞고, 둘째 문장은 환율 방향이 틀렸고, 셋째 문장은 0.08%p를 0.8%p로 쓴 단위 실수이며, 넷째 문장은 자료에 없는 전망이라 지웁니다.</desc>
+<rect x="0" y="0" width="640" height="356" fill="#ffffff"/>
+<text x="30" y="28" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#000000">AI가 쓴 해설 초안</text>
+<text x="610" y="28" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="end" fill="#000000">원자료(ECOS 일별)</text>
+<rect x="420" y="44" width="190" height="150" rx="6" fill="#f2f2f2" stroke="#000000" stroke-width="1.0"/>
+<text x="434" y="68" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#000000">원/달러 환율</text>
+<text x="434" y="90" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4d4d4d">11월 27일  1,342.7원</text>
+<text x="434" y="112" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4d4d4d">12월 4일   1,321.0원</text>
+<text x="434" y="134" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#000000">국고채 3년</text>
+<text x="434" y="156" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4d4d4d">11월 27일  3.685%</text>
+<text x="434" y="178" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4d4d4d">12월 3일   3.766%</text>
+<rect x="30" y="46" width="290" height="62" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="44" y="68" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">① 원/달러 환율은 1,321.0원으로</text>
+<text x="44" y="88" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">한 주 전보다 21.7원 내렸습니다.</text>
+<path d="M 352 76 L 358 83 L 369 66" fill="none" stroke="#000000" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="360" y="102" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000000">맞음</text>
+<rect x="30" y="122" width="290" height="62" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="44" y="144" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">② 환율이 1.6% 올라 해외 결제</text>
+<text x="44" y="164" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">부담이 커졌습니다.</text>
+<line x1="353" y1="143" x2="367" y2="159" stroke="#000000" stroke-width="2.4"/>
+<line x1="367" y1="143" x2="353" y2="159" stroke="#000000" stroke-width="2.4"/>
+<text x="360" y="178" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000000">방향 틀림</text>
+<rect x="30" y="198" width="290" height="62" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="44" y="220" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">③ 국고채 3년 금리는 0.8%p 올라</text>
+<text x="44" y="240" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">3.77%가 되었습니다.</text>
+<line x1="353" y1="219" x2="367" y2="235" stroke="#000000" stroke-width="2.4"/>
+<line x1="367" y1="219" x2="353" y2="235" stroke="#000000" stroke-width="2.4"/>
+<text x="360" y="254" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000000">단위 틀림</text>
+<rect x="30" y="274" width="290" height="62" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.0" stroke-dasharray="5 4"/>
+<text x="44" y="296" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">④ 전문가들은 다음 달에도 금리가</text>
+<text x="44" y="316" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">오를 것으로 봅니다.</text>
+<line x1="40" y1="292" x2="300" y2="292" stroke="#4d4d4d" stroke-width="1.0"/>
+<line x1="40" y1="312" x2="230" y2="312" stroke="#4d4d4d" stroke-width="1.0"/>
+<line x1="353" y1="295" x2="367" y2="311" stroke="#000000" stroke-width="2.4"/>
+<line x1="367" y1="295" x2="353" y2="311" stroke="#000000" stroke-width="2.4"/>
+<text x="360" y="330" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#000000">자료에 없음</text>
+</svg>

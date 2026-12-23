@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img">
+<title>신흥국의 되먹임 고리</title>
+<desc>달러 강세, 신흥국의 달러 빚 부담 증가, 외국 자금 유출, 신흥국 통화 약세가 다시 달러 강세의 부담을 키우는 고리. 가운데에 외환보유액과 통화스와프가 고리를 끊는 장치로 적혀 있음</desc>
+<rect x="0" y="0" width="640" height="300" fill="#ffffff"/>
+<rect x="220.0" y="14" width="200" height="60" rx="7" fill="#d9d9d9" stroke="#000000" stroke-width="1.3"/>
+<text x="320.0" y="39.75" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">달러 강세</text>
+<text x="320.0" y="57.25" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.0" font-weight="normal" text-anchor="middle" fill="#4d4d4d">미국 금리 상승, 위기 때 쏠림</text>
+<rect x="420" y="120.0" width="200" height="60" rx="7" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="520.0" y="145.75" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">달러 빚 부담 증가</text>
+<text x="520.0" y="163.25" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.0" font-weight="normal" text-anchor="middle" fill="#4d4d4d">같은 빚도 자국 돈으로는 커짐</text>
+<rect x="220.0" y="226" width="200" height="60" rx="7" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="320.0" y="251.75" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">외국 자금 빠져나감</text>
+<text x="320.0" y="269.25" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.0" font-weight="normal" text-anchor="middle" fill="#4d4d4d">주식, 채권 팔고 달러로</text>
+<rect x="20" y="120.0" width="200" height="60" rx="7" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="120.0" y="145.75" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">신흥국 통화 약세</text>
+<text x="120.0" y="163.25" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.0" font-weight="normal" text-anchor="middle" fill="#4d4d4d">수입물가 오르고 빚 더 커짐</text>
+<line x1="424.0" y1="44" x2="514.4" y2="111.8" stroke="#000000" stroke-width="1.5"/>
+<polygon points="520.0,116.0 515.8,106.6 509.8,114.6" fill="#000000"/>
+<line x1="520.0" y1="184.0" x2="429.6" y2="251.8" stroke="#000000" stroke-width="1.5"/>
+<polygon points="424.0,256.0 434.2,254.6 428.2,246.6" fill="#000000"/>
+<line x1="216.0" y1="256" x2="125.6" y2="188.2" stroke="#000000" stroke-width="1.5"/>
+<polygon points="120.0,184.0 124.2,193.4 130.2,185.4" fill="#000000"/>
+<line x1="120.0" y1="116.0" x2="210.4" y2="48.2" stroke="#000000" stroke-width="1.5"/>
+<polygon points="216.0,44.0 205.8,45.4 211.8,53.4" fill="#000000"/>
+<rect x="232" y="120" width="176" height="60" rx="7" fill="#ffffff" stroke="#000000" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="320" y="144" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#000000">고리를 끊는 장치</text>
+<text x="320" y="163" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">외환보유액, 통화스와프</text>
+</svg>

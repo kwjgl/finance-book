@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330" role="img">
+<title>탐욕과 공포의 되먹임 고리</title>
+<desc>왼쪽 고리: 값이 오르면 오른 이야기가 퍼지고, 늦을까 봐 사는 사람이 늘어 값이 더 오릅니다. 오른쪽 고리: 값이 내리면 손실 이야기가 퍼지고, 더 잃을까 봐 파는 사람이 늘어 값이 더 내립니다.</desc>
+<rect x="0" y="0" width="640" height="330" fill="#ffffff"/>
+<text x="160" y="24" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000000">오를 때: 탐욕의 고리</text>
+<rect x="85.0" y="47.0" width="150" height="46" rx="7" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="160.0" y="74.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">값이 오른다</text>
+<rect x="163.0" y="137.0" width="150" height="46" rx="7" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="238.0" y="155.75" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">오른 이야기가 퍼진다</text>
+<text x="238.0" y="173.25" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.0" font-weight="normal" text-anchor="middle" fill="#4d4d4d">뉴스, 단톡방, 지인</text>
+<rect x="85.0" y="227.0" width="150" height="46" rx="7" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="160.0" y="245.75" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">늦을까 봐 산다</text>
+<text x="160.0" y="263.25" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.0" font-weight="normal" text-anchor="middle" fill="#4d4d4d">"지금 안 사면 늦는다"</text>
+<rect x="7.0" y="137.0" width="150" height="46" rx="7" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="82.0" y="155.75" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">사는 사람이 늘어</text>
+<text x="82.0" y="173.25" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.0" font-weight="normal" text-anchor="middle" fill="#4d4d4d">값이 더 오른다</text>
+<line x1="200" y1="93" x2="218.81166936980208" y2="129.76826285915863" stroke="#000000" stroke-width="1.5"/>
+<polygon points="222.0,136.0 222.4,125.7 213.4,130.3" fill="#000000"/>
+<line x1="222" y1="184" x2="203.2480489626939" y2="219.79917925303891" stroke="#000000" stroke-width="1.5"/>
+<polygon points="200.0,226.0 208.6,220.3 199.7,215.7" fill="#000000"/>
+<line x1="120" y1="226" x2="101.2480489626939" y2="190.20082074696109" stroke="#000000" stroke-width="1.5"/>
+<polygon points="98.0,184.0 97.7,194.3 106.6,189.7" fill="#000000"/>
+<line x1="98" y1="136" x2="116.81166936980209" y2="99.23173714084137" stroke="#000000" stroke-width="1.5"/>
+<polygon points="120.0,93.0 111.4,98.7 120.4,103.3" fill="#000000"/>
+<text x="480" y="24" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000000">내릴 때: 공포의 고리</text>
+<rect x="405.0" y="47.0" width="150" height="46" rx="7" fill="#d9d9d9" stroke="#000000" stroke-width="1.3"/>
+<text x="480.0" y="74.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">값이 내린다</text>
+<rect x="483.0" y="137.0" width="150" height="46" rx="7" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="558.0" y="155.75" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">손실 이야기가 퍼진다</text>
+<text x="558.0" y="173.25" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.0" font-weight="normal" text-anchor="middle" fill="#4d4d4d">"반 토막 났다"</text>
+<rect x="405.0" y="227.0" width="150" height="46" rx="7" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="480.0" y="245.75" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">더 잃을까 봐 판다</text>
+<text x="480.0" y="263.25" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.0" font-weight="normal" text-anchor="middle" fill="#4d4d4d">"일단 빠지자"</text>
+<rect x="327.0" y="137.0" width="150" height="46" rx="7" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="402.0" y="155.75" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">파는 사람이 늘어</text>
+<text x="402.0" y="173.25" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.0" font-weight="normal" text-anchor="middle" fill="#4d4d4d">값이 더 내린다</text>
+<line x1="520" y1="93" x2="538.8116693698021" y2="129.76826285915863" stroke="#000000" stroke-width="1.5"/>
+<polygon points="542.0,136.0 542.4,125.7 533.4,130.3" fill="#000000"/>
+<line x1="542" y1="184" x2="523.2480489626939" y2="219.79917925303891" stroke="#000000" stroke-width="1.5"/>
+<polygon points="520.0,226.0 528.6,220.3 519.7,215.7" fill="#000000"/>
+<line x1="440" y1="226" x2="421.24804896269393" y2="190.20082074696109" stroke="#000000" stroke-width="1.5"/>
+<polygon points="418.0,184.0 417.7,194.3 426.6,189.7" fill="#000000"/>
+<line x1="418" y1="136" x2="436.8116693698021" y2="99.23173714084137" stroke="#000000" stroke-width="1.5"/>
+<polygon points="440.0,93.0 431.4,98.7 440.4,103.3" fill="#000000"/>
+<line x1="320" y1="40" x2="320" y2="300" stroke="#999999" stroke-width="0.8" stroke-dasharray="4 4"/>
+<text x="320" y="320" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">두 고리 모두 값의 움직임이 사람의 행동을 부르고, 그 행동이 다시 값을 움직입니다</text>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 612" width="640" height="612" role="img">
+<title>지시문 양식</title>
+<desc>지시문은 위에서부터 역할, 자료, 할 일, 지킬 것, 형식의 다섯 블록으로 쌓입니다. 블록마다 핵심 문장의 예가 있고, 자료 블록 안의 점선 칸에는 프로그램이 만든 숫자 표를 붙입니다. 오른쪽 표시는 역할과 자료, 지킬 것과 형식은 모든 꼭지에 같고, 음영과 굵은 테두리의 할 일 블록만 금리, 물가, 환율, 경기와 일자리, 집 꼭지마다 바뀐다는 것을 보여 줍니다.</desc>
+<rect x="0" y="0" width="640" height="612" fill="#ffffff"/>
+<rect x="24" y="14" width="440" height="74" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="38" y="36" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#000000">[역할]</text>
+<text x="38" y="58" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#000000">당신은 우리 집 경제 주간 보고서의 해설을 쓰는 도우미입니다.</text>
+<text x="38" y="77" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#000000">독자는 경제를 따로 배우지 않은 맞벌이 부부입니다.</text>
+<rect x="24" y="100" width="440" height="150" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="38" y="122" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#000000">[자료]</text>
+<text x="38" y="144" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#000000">아래 숫자 표만 사용합니다. 인터넷 검색은 하지 않습니다.</text>
+<rect x="38" y="156" width="412" height="82" rx="4" fill="#f2f2f2" stroke="#000000" stroke-width="1.0" stroke-dasharray="5 4"/>
+<text x="50" y="174" font-family="IBM Plex Mono, IBM Plex Sans KR, Consolas, monospace" font-size="11" font-weight="bold" text-anchor="start" fill="#000000">[숫자 표] 기준일 2026년 12월 4일</text>
+<text x="288" y="174" font-family="IBM Plex Mono, IBM Plex Sans KR, Consolas, monospace" font-size="11" font-weight="normal" text-anchor="end" fill="#000000"></text>
+<text x="358" y="174" font-family="IBM Plex Mono, IBM Plex Sans KR, Consolas, monospace" font-size="11" font-weight="normal" text-anchor="end" fill="#000000"></text>
+<text x="428" y="174" font-family="IBM Plex Mono, IBM Plex Sans KR, Consolas, monospace" font-size="11" font-weight="normal" text-anchor="end" fill="#000000"></text>
+<text x="50" y="192" font-family="IBM Plex Mono, IBM Plex Sans KR, Consolas, monospace" font-size="11" font-weight="bold" text-anchor="start" fill="#000000">지표</text>
+<text x="288" y="192" font-family="IBM Plex Mono, IBM Plex Sans KR, Consolas, monospace" font-size="11" font-weight="bold" text-anchor="end" fill="#000000">이번 주</text>
+<text x="358" y="192" font-family="IBM Plex Mono, IBM Plex Sans KR, Consolas, monospace" font-size="11" font-weight="bold" text-anchor="end" fill="#000000">지난주</text>
+<text x="428" y="192" font-family="IBM Plex Mono, IBM Plex Sans KR, Consolas, monospace" font-size="11" font-weight="bold" text-anchor="end" fill="#000000">4주 전</text>
+<text x="50" y="210" font-family="IBM Plex Mono, IBM Plex Sans KR, Consolas, monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#000000">기준금리(%)</text>
+<text x="288" y="210" font-family="IBM Plex Mono, IBM Plex Sans KR, Consolas, monospace" font-size="11" font-weight="normal" text-anchor="end" fill="#000000">3.25</text>
+<text x="358" y="210" font-family="IBM Plex Mono, IBM Plex Sans KR, Consolas, monospace" font-size="11" font-weight="normal" text-anchor="end" fill="#000000">3.25</text>
+<text x="428" y="210" font-family="IBM Plex Mono, IBM Plex Sans KR, Consolas, monospace" font-size="11" font-weight="normal" text-anchor="end" fill="#000000">3.00</text>
+<text x="50" y="228" font-family="IBM Plex Mono, IBM Plex Sans KR, Consolas, monospace" font-size="11" font-weight="normal" text-anchor="start" fill="#000000">국고채 3년(%)</text>
+<text x="288" y="228" font-family="IBM Plex Mono, IBM Plex Sans KR, Consolas, monospace" font-size="11" font-weight="normal" text-anchor="end" fill="#000000">3.766</text>
+<text x="358" y="228" font-family="IBM Plex Mono, IBM Plex Sans KR, Consolas, monospace" font-size="11" font-weight="normal" text-anchor="end" fill="#000000">3.685</text>
+<text x="428" y="228" font-family="IBM Plex Mono, IBM Plex Sans KR, Consolas, monospace" font-size="11" font-weight="normal" text-anchor="end" fill="#000000">3.613</text>
+<rect x="24" y="262" width="440" height="120" rx="6" fill="#d9d9d9" stroke="#000000" stroke-width="2.4"/>
+<text x="38" y="284" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#000000">[할 일]</text>
+<text x="38" y="306" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="start" fill="#000000">'금리' 꼭지의 해설을 세 문장으로 씁니다.</text>
+<text x="38" y="325" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#000000">1. 이번 주에 무엇이 바뀌었는지</text>
+<text x="38" y="344" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#000000">2. 지난주, 4주 전과 견주어 얼마나 바뀌었는지</text>
+<text x="38" y="363" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#000000">3. 숫자 표 안에서 함께 움직인 숫자</text>
+<rect x="24" y="394" width="440" height="120" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="38" y="416" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#000000">[지킬 것]</text>
+<text x="40" y="438" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">-</text>
+<text x="50" y="438" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#000000">숫자 표에 없는 숫자, 기관, 사람, 발언을 쓰지 않습니다.</text>
+<text x="40" y="457" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">-</text>
+<text x="50" y="457" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#000000">앞으로의 방향을 예상하지 않습니다.</text>
+<text x="40" y="476" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">-</text>
+<text x="50" y="476" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#000000">사거나 팔라는 말을 쓰지 않습니다.</text>
+<text x="40" y="495" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">-</text>
+<text x="50" y="495" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4d4d4d">%p 단위, 원인 단정 금지, "자료에 없음" (모두 여섯 줄)</text>
+<rect x="24" y="526" width="440" height="74" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="38" y="548" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#000000">[형식]</text>
+<text x="38" y="570" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#000000">질문형 제목 후보 두 개, 어려운 낱말은 [[ ]]로 감싸기,</text>
+<text x="38" y="589" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#000000">문장마다 끝에 숫자의 날짜를 괄호로</text>
+<path d="M 478 16 L 486 16 L 486 248 L 478 248" fill="none" stroke="#000000" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="496" y="104.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="start" fill="#000000">공통 앞부분</text>
+<text x="496" y="121.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#4d4d4d">모든 꼭지에 같음</text>
+<text x="496" y="138.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#4d4d4d"></text>
+<text x="496" y="155.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#4d4d4d">점선 칸만 매주</text>
+<text x="496" y="172.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#4d4d4d">프로그램이 붙임</text>
+<path d="M 478 264 L 486 264 L 486 380 L 478 380" fill="none" stroke="#000000" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="496" y="274" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="start" fill="#000000">꼭지마다 바뀌는 곳</text>
+<rect x="496" y="286" width="54" height="19" rx="9.5" fill="#d9d9d9" stroke="#000000" stroke-width="1.0"/>
+<text x="523.0" y="300" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#000000">금리</text>
+<rect x="558" y="286" width="54" height="19" rx="9.5" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="585.0" y="300" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#000000">물가</text>
+<rect x="496" y="311" width="54" height="19" rx="9.5" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="523.0" y="325" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#000000">환율</text>
+<rect x="558" y="311" width="54" height="19" rx="9.5" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="585.0" y="325" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#000000">집</text>
+<rect x="496" y="336" width="116" height="19" rx="9.5" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="554.0" y="350" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#000000">경기와 일자리</text>
+<text x="496" y="374" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#4d4d4d">우리 집 점검은 사람이 씀</text>
+<path d="M 478 396 L 486 396 L 486 598 L 478 598" fill="none" stroke="#000000" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="496" y="469.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="bold" text-anchor="start" fill="#000000">공통 뒷부분</text>
+<text x="496" y="486.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#4d4d4d">모든 꼭지에 같음</text>
+<text x="496" y="503.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#4d4d4d"></text>
+<text x="496" y="520.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#4d4d4d">보고서의 품질을</text>
+<text x="496" y="537.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#4d4d4d">정하는 부분</text>
+</svg>

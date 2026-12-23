@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 284" width="640" height="284" role="img">
+<title>한 달 동안 숫자가 나오는 때</title>
+<desc>한 달을 1일부터 말일까지 가로로 놓고, 매일 나오는 환율과 시장금리, 월초의 소비자물가, 중순의 고용동향과 COFIX, 월말의 산업활동동향(경기종합지수)과 예금은행 대출금리를 표시했습니다. 금통위 기준금리 결정은 1년에 8번, 정해진 달에만 있습니다.</desc>
+<rect x="0" y="0" width="640" height="284" fill="#ffffff"/>
+<line x1="60" y1="150" x2="600" y2="150" stroke="#000000" stroke-width="1.6"/>
+<line x1="60.0" y1="145" x2="60.0" y2="155" stroke="#000000" stroke-width="1.2"/>
+<text x="60.0" y="172" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">1일</text>
+<line x1="132.0" y1="145" x2="132.0" y2="155" stroke="#000000" stroke-width="1.2"/>
+<text x="132.0" y="172" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">5일</text>
+<line x1="222.0" y1="145" x2="222.0" y2="155" stroke="#000000" stroke-width="1.2"/>
+<text x="222.0" y="172" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">10일</text>
+<line x1="312.0" y1="145" x2="312.0" y2="155" stroke="#000000" stroke-width="1.2"/>
+<text x="312.0" y="172" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">15일</text>
+<line x1="402.0" y1="145" x2="402.0" y2="155" stroke="#000000" stroke-width="1.2"/>
+<text x="402.0" y="172" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">20일</text>
+<line x1="492.0" y1="145" x2="492.0" y2="155" stroke="#000000" stroke-width="1.2"/>
+<text x="492.0" y="172" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">25일</text>
+<line x1="582.0" y1="145" x2="582.0" y2="155" stroke="#000000" stroke-width="1.2"/>
+<text x="582.0" y="172" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">30일</text>
+<rect x="60" y="116" width="540" height="18" rx="0" fill="#d9d9d9"/>
+<text x="330.0" y="129" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#000000">매일(영업일): 원/달러 환율, 국고채 금리</text>
+<rect x="60.0" y="146" width="72.0" height="8" rx="0" fill="#000000"/>
+<line x1="96.0" y1="114" x2="96.0" y2="76" stroke="#999999" stroke-width="0.8" stroke-dasharray="2 2"/>
+<text x="96.0" y="64" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#000000">소비자물가동향</text>
+<text x="96.0" y="80" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">지난달 물가</text>
+<rect x="222.0" y="146" width="126.0" height="8" rx="0" fill="#000000"/>
+<line x1="285.0" y1="114" x2="285.0" y2="76" stroke="#999999" stroke-width="0.8" stroke-dasharray="2 2"/>
+<text x="285.0" y="64" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#000000">고용동향</text>
+<text x="285.0" y="80" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">지난달 실업률</text>
+<rect x="294.0" y="146" width="36.0" height="8" rx="0" fill="#000000"/>
+<line x1="312.0" y1="180" x2="312.0" y2="184" stroke="#999999" stroke-width="0.8" stroke-dasharray="2 2"/>
+<text x="312.0" y="210" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#000000">COFIX</text>
+<text x="312.0" y="226" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">변동금리 대출의 지표</text>
+<rect x="528.0" y="146" width="72.0" height="8" rx="0" fill="#000000"/>
+<line x1="564.0" y1="114" x2="564.0" y2="76" stroke="#999999" stroke-width="0.8" stroke-dasharray="2 2"/>
+<text x="564.0" y="64" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#000000">산업활동동향</text>
+<text x="564.0" y="80" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">경기종합지수</text>
+<rect x="492.0" y="146" width="108.0" height="8" rx="0" fill="#000000"/>
+<line x1="546.0" y1="180" x2="546.0" y2="184" stroke="#999999" stroke-width="0.8" stroke-dasharray="2 2"/>
+<text x="546.0" y="210" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#000000">예금은행 금리</text>
+<text x="546.0" y="226" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">지난달 대출금리</text>
+<text x="60" y="270" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#000000">금통위 기준금리 결정: 1년에 8번, 회의가 있는 달에만(날짜는 한 해 전에 공개)</text>
+</svg>

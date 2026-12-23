@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" width="640" height="210" role="img">
+<title>수익률을 이루는 세 조각</title>
+<desc>수익률은 들어오는 돈(이자, 배당, 임대료)과 값의 변화를 더한 것이고, 해외 자산은 여기에 환율 변화가 더해집니다(정확히는 곱해집니다). 이 장의 수익률 표는 예금과 채권의 이자는 넣었지만, 주식의 배당과 아파트의 임대료는 넣지 않았습니다(점선 칸).</desc>
+<rect x="0" y="0" width="640" height="210" fill="#ffffff"/>
+<rect x="10" y="40" width="150" height="92" rx="8" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="85.0" y="74.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#000000">들어오는 돈</text>
+<text x="85.0" y="93.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">이자</text>
+<text x="85.0" y="108.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">배당, 임대료</text>
+<text x="178" y="94.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#000000">+</text>
+<rect x="196" y="40" width="150" height="92" rx="8" fill="#d9d9d9" stroke="#000000" stroke-width="1.4"/>
+<text x="271.0" y="74.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#000000">값의 변화</text>
+<text x="271.0" y="93.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">산 값과</text>
+<text x="271.0" y="108.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">판(잴) 때 값의 차이</text>
+<text x="364" y="94.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#000000">+</text>
+<rect x="382" y="40" width="120" height="92" rx="8" fill="#ffffff" stroke="#000000" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="442.0" y="81.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#000000">환율 변화</text>
+<text x="442.0" y="100.5" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">해외 자산만</text>
+<text x="520" y="94.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#000000">=</text>
+<rect x="538" y="40" width="92" height="92" rx="8" fill="#4d4d4d" stroke="#000000" stroke-width="1.4"/>
+<text x="584.0" y="91.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#ffffff">수익률</text>
+<text x="320.0" y="168" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">이 장의 표: 예금과 국채는 이자를 넣었고, 코스피와 미국 주식은 배당을,</text>
+<text x="320.0" y="186" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">아파트는 임대료(또는 사는 값)를 넣지 않고 값의 변화만 계산했습니다.</text>
+</svg>

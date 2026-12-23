@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" width="640" height="560" role="img">
+<title>보고서 첫 장 예시</title>
+<desc>가상의 한 주를 정리한 보고서 첫 장. 위에는 금리, 물가, 환율, 경기와 일자리, 집의 다섯 줄 요약이 방향 기호와 함께 있고, 아래에는 공개 지표로 만든 계기판 여섯 개(금리 방향, 물가와 목표, 환율 방향, 경기순환시계 칸, 실업률 방향, 대출 금리 방향)가 있습니다.</desc>
+<rect x="0" y="0" width="640" height="560" fill="#ffffff"/>
+<rect x="20" y="10" width="600" height="540" rx="4" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<text x="40" y="44" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="17" font-weight="bold" text-anchor="start" fill="#000000">우리 집 경제 주간 보고서</text>
+<text x="600" y="44" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#4d4d4d">12월 첫째 주(가상의 예)</text>
+<line x1="40" y1="56" x2="600" y2="56" stroke="#000000" stroke-width="1.2"/>
+<text x="40" y="82" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13.5" font-weight="bold" text-anchor="start" fill="#000000">이번 주 경제 날씨</text>
+<rect x="40" y="92" width="560" height="30" rx="4" fill="#f2f2f2" stroke="#999999" stroke-width="0.8"/>
+<text x="56" y="112" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#000000">금리</text>
+<polygon points="170,100 163,111.9 177,111.9" fill="#000000"/>
+<text x="190" y="112" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">기준금리 0.25%p 인상, 국고채 3년 금리도 한 주 사이 올랐습니다</text>
+<rect x="40" y="128" width="560" height="30" rx="4" fill="#ffffff" stroke="#999999" stroke-width="0.8"/>
+<text x="56" y="148" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#000000">물가</text>
+<rect x="163" y="141" width="14" height="4" rx="0" fill="#4d4d4d"/>
+<text x="190" y="148" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">소비자물가 상승률 2%대 후반, 지난달과 비슷합니다</text>
+<rect x="40" y="164" width="560" height="30" rx="4" fill="#f2f2f2" stroke="#999999" stroke-width="0.8"/>
+<text x="56" y="184" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#000000">환율</text>
+<polygon points="170,186 163,174.1 177,174.1" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="190" y="184" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">원/달러 환율이 한 주 사이 1%대 내렸습니다</text>
+<rect x="40" y="200" width="560" height="30" rx="4" fill="#ffffff" stroke="#999999" stroke-width="0.8"/>
+<text x="56" y="220" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#000000">경기와 일자리</text>
+<rect x="163" y="213" width="14" height="4" rx="0" fill="#4d4d4d"/>
+<text x="190" y="220" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">동행지수 순환변동치와 실업률 모두 큰 변화가 없습니다</text>
+<rect x="40" y="236" width="560" height="30" rx="4" fill="#f2f2f2" stroke="#999999" stroke-width="0.8"/>
+<text x="56" y="256" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#000000">집</text>
+<polygon points="170,244 163,255.9 177,255.9" fill="#000000"/>
+<text x="190" y="256" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">전세대출 금리와 전셋값이 함께 올랐습니다</text>
+<text x="40" y="302" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13.5" font-weight="bold" text-anchor="start" fill="#000000">계기판</text>
+<text x="600" y="302" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#4d4d4d">칸은 공개 지표를 미리 정한 규칙으로 읽은 결과</text>
+<path d="M 130 370 L 86.0 370.0 A 44 44 0 0 1 108.0 331.9 Z" fill="#ffffff" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="81.50257738807143" y="346.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#4d4d4d">내림</text>
+<path d="M 130 370 L 108.0 331.9 A 44 44 0 0 1 152.0 331.9 Z" fill="#ffffff" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="130.0" y="318.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">그대로</text>
+<path d="M 130 370 L 152.0 331.9 A 44 44 0 0 1 174.0 370.0 Z" fill="#d9d9d9" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="178.49742261192856" y="346.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#4d4d4d">오름</text>
+<line x1="130" y1="370" x2="162.9089653438087" y2="351.0" stroke="#000000" stroke-width="2.4"/>
+<circle cx="130" cy="370" r="3.5" fill="#000000"/>
+<text x="130" y="390" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#000000">금리 방향(4주)</text>
+<path d="M 320 370 L 276.0 370.0 A 44 44 0 0 1 298.0 331.9 Z" fill="#ffffff" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="271.5025773880714" y="346.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#4d4d4d">2% 아래</text>
+<path d="M 320 370 L 298.0 331.9 A 44 44 0 0 1 342.0 331.9 Z" fill="#ffffff" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="320.0" y="318.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">근처</text>
+<path d="M 320 370 L 342.0 331.9 A 44 44 0 0 1 364.0 370.0 Z" fill="#d9d9d9" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="368.4974226119286" y="346.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#4d4d4d">2% 위</text>
+<line x1="320" y1="370" x2="352.9089653438087" y2="351.0" stroke="#000000" stroke-width="2.4"/>
+<circle cx="320" cy="370" r="3.5" fill="#000000"/>
+<text x="320" y="390" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#000000">물가와 목표</text>
+<path d="M 510 370 L 466.0 370.0 A 44 44 0 0 1 488.0 331.9 Z" fill="#d9d9d9" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="461.5025773880714" y="346.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#4d4d4d">내림</text>
+<path d="M 510 370 L 488.0 331.9 A 44 44 0 0 1 532.0 331.9 Z" fill="#ffffff" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="510.0" y="318.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">그대로</text>
+<path d="M 510 370 L 532.0 331.9 A 44 44 0 0 1 554.0 370.0 Z" fill="#ffffff" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="558.4974226119285" y="346.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#4d4d4d">오름</text>
+<line x1="510" y1="370" x2="477.0910346561913" y2="351.0" stroke="#000000" stroke-width="2.4"/>
+<circle cx="510" cy="370" r="3.5" fill="#000000"/>
+<text x="510" y="390" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#000000">환율 방향(4주)</text>
+<rect x="130.0" y="440" width="48.0" height="30" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="154.0" y="459.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">상승</text>
+<rect x="82.0" y="440" width="48.0" height="30" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="106.0" y="459.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">둔화</text>
+<rect x="82.0" y="470" width="48.0" height="30" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="106.0" y="489.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">하강</text>
+<rect x="130.0" y="470" width="48.0" height="30" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.0"/>
+<text x="154.0" y="489.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">회복</text>
+<circle cx="172.0" cy="446.6" r="4.5" fill="#000000"/>
+<text x="130" y="520" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#000000">경기순환시계 칸</text>
+<path d="M 320 490 L 276.0 490.0 A 44 44 0 0 1 298.0 451.9 Z" fill="#ffffff" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="271.5025773880714" y="466.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#4d4d4d">내림</text>
+<path d="M 320 490 L 298.0 451.9 A 44 44 0 0 1 342.0 451.9 Z" fill="#d9d9d9" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="320.0" y="438.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">그대로</text>
+<path d="M 320 490 L 342.0 451.9 A 44 44 0 0 1 364.0 490.0 Z" fill="#ffffff" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="368.4974226119286" y="466.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#4d4d4d">오름</text>
+<line x1="320" y1="490" x2="320.0" y2="452.0" stroke="#000000" stroke-width="2.4"/>
+<circle cx="320" cy="490" r="3.5" fill="#000000"/>
+<text x="320" y="510" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#000000">실업률 방향</text>
+<path d="M 510 490 L 466.0 490.0 A 44 44 0 0 1 488.0 451.9 Z" fill="#ffffff" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="461.5025773880714" y="466.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#4d4d4d">내림</text>
+<path d="M 510 490 L 488.0 451.9 A 44 44 0 0 1 532.0 451.9 Z" fill="#ffffff" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="510.0" y="438.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4d4d4d">그대로</text>
+<path d="M 510 490 L 532.0 451.9 A 44 44 0 0 1 554.0 490.0 Z" fill="#d9d9d9" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="558.4974226119285" y="466.0" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#4d4d4d">오름</text>
+<line x1="510" y1="490" x2="542.9089653438086" y2="471.0" stroke="#000000" stroke-width="2.4"/>
+<circle cx="510" cy="490" r="3.5" fill="#000000"/>
+<text x="510" y="510" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#000000">대출 금리 방향</text>
+<text x="320" y="540" font-family="IBM Plex Sans KR, Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4d4d4d">자료: 한국은행 ECOS, 국가데이터처   |   이 보고서는 예측이나 매매 신호가 아닙니다</text>
+</svg>
